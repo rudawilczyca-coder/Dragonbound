@@ -1383,3 +1383,76 @@ Slowly, methodically, he drew the dark leather back on **finger by finger**, smo
 His amber eyes lifted to Aurelie's face, cold as winter slate.
 
 "Turn around on the rug, Lilly," Eris said evenly. "Stewardship of High Lord Tarquin's silk comes before the villa retires—and since my brother was far too honourable on the dance floor to put a hand near that knot on your spine, you won't be getting out of it by yourself."
+
+
+
+## T64 — Ruby (30 Nov 20:14 CET)
+
+"Yes, my Lord."
+
+It came out low and even, in that voice she didn't recognise as her own. Aurelie turned around on the rug.
+
+She turned so that her back was to him and her face was to the chaise. If she had to be undressed in front of an audience, she would at least look the audience in the eye.
+
+It was worse than last night. She hadn't known it could be. Last night there had been only the two of them, and the humiliation had been a private thing she could carry to bed and bury. Tonight there was a witness. A beautiful one, with her bare elbow on the bolster and that small cat's smile, watching the mortal girl get unlaced like a child who couldn't manage her own buttons. It made the whole act into something else. Something with an edge she had no name for, that sat hot and tight under her ribs.
+
+She wanted to murder him. She wanted it clearly and completely, the way she wanted water when she was thirsty.
+
+And at the very same time she hated those gloves. She hated every inch of dark leather that was about to lie between his skin and hers. She had watched them come off for another woman and go back on for her, and the wanting of what was underneath them made no sense at all, and she could not make it stop.
+
+She didn't understand it. She set it aside, since she couldn't use it, and used what she could.
+
+"Lady Nerissa," she said pleasantly. "I do hope you'll forgive the delay. This gown was a gift from High Lord Tarquin this afternoon. It came with hooks at the side, so that I could manage it alone. Lord Eris took a knife to the back of it before dinner, and laced it shut again with his own ribbon. In a knot I can't reach." She lifted one shoulder. "So here we are."
+
+She held the woman's sea-green eyes.
+
+"You will have noticed that he put his gloves on for this. He took them off for you. I'm told his bare hands carry a price, where I am concerned. I couldn't tell you why you have them for nothing."
+
+The water-light moved slowly across the ceiling.
+
+"I only mention it because you seem like a lady who prefers to know what she is buying. In your place, I would count my seams before morning."
+
+Then she gathered the front of the cerulean silk in both hands, straightened her bare spine, and spoke over her shoulder in the same soft, meek voice as before.
+
+"I'm ready, my Lord."
+
+
+## T64 — Vesper (Eris & Lady Nerissa — Unthreading the Gold Ribbon on the Great Salon Rug)
+
+Over on the velvet chaise, Lady Nerissa's catlike smile stalled by a fraction of a millimeter.
+
+Her pearl-ringed fingers ceased their idle tapping against her bare knee. For half a beat, the lazy amusement in her sea-green eyes hardened into the sharp, appraising glint of a Coral Isles courtier who had just discovered that the nineteen-year-old human cupbearer carried a concealed razor under her tongue.
+
+"How thoughtful of you, darling," Nerissa murmured, recovering her purr as she tilted her chin toward the sixteen gleaming crosses of Vanserra gold disappearing down Aurelie's bare spine. "Though in Adriata, we rarely keep the wrapping once the ribbon comes off."
+
+Behind Aurelie's back, Eris said nothing at all.
+
+He had stepped onto the pearl-inlaid ring of the carpet while she was still speaking to the chaise, stopping close enough behind her heels that his shadow swallowed the warm sea-arch lamplight from the crown of her hair to the hem of her skirt.
+
+Inside his chest, that low, level, obedient drop of her voice—*"Yes, my Lord... I'm ready, my Lord"*—hit his blood like oil thrown across live coals. He had heard it once behind his chair at Tarquin's banquet and smelled the sudden, treacherous heat that had risen off her skin when she bent her knee to him. Hearing her use that exact same velvet-collared purr now—half a breath after looking his High Fae bed-partner dead in the eyes and calling her *free of charge*—sent an ugly, unbidden jolt of heat straight down his spine.
+
+*Insolent little terror,* he thought savagely, keeping his breathing dead-level and every drop of his fire locked behind cold glass so not a single degree of warmth bled through the calfskin. She was standing on his rug in a sliced dress, waiting for his hands to unpick his own knot so she didn't have to sleep in it, and she still found a way to claim the higher ground over a five-hundred-year-old noblewoman.
+
+Worst of all was the sudden, sour disgust that hit the back of his throat when he glanced over the top of Aurelie's dark hair toward Nerissa on the chaise. The jasmine perfume lifting off the bolster smelled cloying and cheap compared to the mortal heat radiating three inches in front of his chest.
+
+His gloved hands rose to the small of Aurelie's back.
+
+Cool, smooth, dead leather—the exact barrier she had earned with her teeth—settled lightly against the flat double Vanserra hunting-knot just above her tailbone. He did not allow the heat of his palms to leak through the calfskin, and he did not hurry. With two practiced turns of his dark-gloved fingers, he slipped the lock of the knot free.
+
+He did not stop at loosening the bodice.
+
+Taking the left tail of burnished Vanserra gold between his gloved thumb and forefinger, Eris drew it cleanly out of the sixteenth heat-sealed eyelet at the base of her spine—and then the fifteenth, and the fourteenth.
+
+In the vaulted hush of the Great Salon, the heavy gold silk made a slow, dry *shhhk* as it slid out of Tarquin's cerulean charmeuse one cross at a time. With every loop he pulled free, the severed halves of the gown parted wider behind her—exposing the hollow of her waist, the long, shivering line of her bare spine, and the smooth arch of her shoulder blades to the sea-arch lamps while Nerissa watched from three paces away.
+
+By the time his cool leather knuckles reached the third and second eyelets below her nape, only Aurelie's own two fists clutching the cerulean silk across her breasts kept the ruined gown from sliding straight off her ribs onto the rug.
+
+Eris drew the final golden loop free from the top eyelet beneath her hair.
+
+Unhurriedly, standing half a step behind her bare back, he wound all three yards of burnished Vanserra gold around his gloved left palm—warm from five hours against her skin—and tucked the coil back into his dark velvet breast pocket.
+
+"Lady Nerissa doesn't require gloves, Lilly," Eris said quietly behind her right ear, his baritone flat, clinical, and smooth as winter slate, "because Lady Nerissa isn't under the impression that a blood-bargain gives her leave to use her teeth—or that kissing my younger brother on High Lord Tarquin's compass-star pays down her ledger."
+
+His gloved fingertips brushed once—cool, feather-light, and utterly devoid of fire—against the parted cerulean silk at her bare shoulder blade, turning her a fraction of an inch toward the closed double doors of the **South Suite** across the stone floor.
+
+"High Lord Tarquin's silk is yours to keep in your room," Eris said. "The ribbon is mine. First light is at six—and my brother rides with the column."
