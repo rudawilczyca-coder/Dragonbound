@@ -1456,3 +1456,90 @@ Unhurriedly, standing half a step behind her bare back, he wound all three yards
 His gloved fingertips brushed once—cool, feather-light, and utterly devoid of fire—against the parted cerulean silk at her bare shoulder blade, turning her a fraction of an inch toward the closed double doors of the **South Suite** across the stone floor.
 
 "High Lord Tarquin's silk is yours to keep in your room," Eris said. "The ribbon is mine. First light is at six—and my brother rides with the column."
+
+
+
+## T65 — Ruby (30 Nov 20:27 CET)
+
+"I do remember, my Lord," Aurelie said, without turning her head. "His company will be a joy."
+
+She let that sit for exactly one breath. Then she dipped her chin toward the chaise.
+
+"Goodnight, Lady Nerissa. Goodnight, my Lord."
+
+She crossed the salon with both fists full of cerulean silk and her bare back to the pair of them, and she did not hurry. The double doors of the South Suite closed behind her with a soft, final click.
+
+Last night she had picked her gown up off the floor and laid it over the chaise. Tonight she opened her hands and let Tarquin's silk fall where she stood, and stepped out of it, and left it lying there like a rag.
+
+Whoever had built this villa had been clever with water. It ran hot from a bronze spout at the turn of a handle, and she stood under it in the sunken bath until the smell of jasmine and candle smoke and cedar was gone from her skin and her hair. She scrubbed the place at the small of her back where the ribbon had lain until it was pink.
+
+Far below, through the stone, she could feel Prince sleeping, slow and deep and untroubled.
+
+She didn't light the lamp. She slid into bed with her hair still damp, pulled the covers up over her head, and lay very still in the dark, listening to nothing at all.
+
+
+## T65 — Vesper (Eris & Lady Nerissa — The Glove-Peel & Inside the North Suite)
+
+*His company will be a joy.*
+
+Out on the pearl-inlaid rug, Eris didn't wait for the brass latch of the South Suite to finish settling into its strike-plate.
+
+Half a second before her doors clicked shut, two crisp, metallic *snaps* echoed across the limestone hall—the gold wrist-studs of his dark calfskin gloves popping open. He stripped the black leather off both hands in two clean pulls and dropped the gloves onto the low marble table loud enough for the slap of calfskin to carry straight through her closing crack.
+
+Three unhurried strides brought him to the velvet chaise. Reaching down with his **bare left hand**, he caught Lady Nerissa by the wrist and drew her fluidly to her feet in a rustle of sea-foam silk.
+
+"Now," Eris murmured, pitching his baritone just rich and carrying enough to ride the vaulted ceiling across the salon before her latch went dead. "Where were we?"
+
+***
+
+Inside the **North Suite**, Eris closed the tall double doors behind them—but his heel stopped a quarter-inch shy of throwing the lower bronze bolt, leaving the high fanlight transom above the arch open to the vaulted echo-chamber of the Great Salon.
+
+Across the room, while the distant rush of a bronze water-spout began to hum through the southern plumbing, Nerissa wasted no time. With a low, practiced laugh, she unhooked the pearl clasp at her hip and let her high-slit sea-foam silk pool around her ankles, stepping barefoot onto the rush mat in nothing but pearl hair-pins and warm jasmine oil.
+
+"Your little Hightower stray has quite the mouth on her," Nerissa purred, sliding her palms inside Eris's open charcoal-velvet coat and down to the gold buckle of his belt. "Do you always keep them that sharp, or do you simply enjoy breaking them in?"
+
+"Talk less, Nerissa," Eris said softly.
+
+He put his bare hands on her sun-browned hips—the exact bare left palm he had rested against her thigh at Tarquin's high table to torture Aurelie—and backed her toward the heavy four-poster bed.
+
+And inside his veins, there was **nothing**.
+
+He waited for the familiar, easy spark of court indulgence to catch. Nerissa was five centuries of Coral Isles breeding: supple, eager, smelling of jasmine and crushed pearl, her mouth parting under his jaw as her fingers unfastened his shirt.
+
+Under his bare palms, her skin felt as cold and dead as waterlogged driftwood.
+
+Now that Aurelie wasn't standing eighteen inches behind his chair holding three pounds of iced silver—now that there were no furious blue eyes watching his bare fingers trace another female's silk—touching Nerissa felt like handling wax. For a full minute he went through the polished, unhurried motions of a High Lord's heir in a bedchamber, his mouth brushing her collarbone, his thumb at the hollow of her waist, and his cock did not even stir. Just a flat, hollow revulsion at the cloying thickness of jasmine oil where rosemary soap and mortal rain ought to be.
+
+Then, across forty feet of vaulted limestone, the rush of the bronze water-spout in the South Suite stopped.
+
+Over Nerissa's bare, pearl-curled shoulder, Eris's gaze lifted toward the dark fanlight transom above the door.
+
+His High Fae hearing—honed by five centuries of surviving the Forest House—cut effortlessly through the gentle lap of the infinity pool outside. Across the Great Salon, he tracked the faint, damp pad of bare mortal feet leaving the sunken bath. The whisper of heavy linen sheets drawn up in the dark. The slow, guarded rhythm of a nineteen-year-old human girl pulling the covers over her damp hair and trying to breathe as though she didn't exist.
+
+Unbidden, violent as a blow between the ribs, his mind flashed back to what had been three inches in front of his chest ten minutes ago on the rug:
+The long, shivering valley of Aurelie's bare spine parting open under the sea-arch lamps as his gloved fingers drew his gold ribbon out of sixteen eyelets.
+The dark, swollen crescent on her bottom lip where her own teeth had bitten down to blood—and how her racing heart had *slowed* at the sting.
+That low, treacherous, velvet-collared purr over her bare shoulder—*"I'm ready, my Lord"*—followed by the knife slipped between his ribs: *"His company will be a joy."*
+And the certainty that she was lying wide awake in the dark across the hall right now, her lower back scrubbed hot and pink where his knot had rested, despising him with every drop of blood in her veins.
+
+A violent, molten surge of blood slammed straight to his groin.
+
+Within three heartbeats he was aching, iron-hard, his blood running with liquid wildfire—not for the naked Summer noblewoman arching impatiently against his chest, but for the nineteen-year-old mortal hostage lying under the sheets forty feet away behind a closed oak door.
+
+*Fuck,* Eris thought, a wave of cold, vicious self-disgust curling his lip in the dark. Five hundred years old, heir to the Autumn throne, and he couldn't even rise for one of Tarquin's court beauties without conjuring the human girl whose wrists he'd locked in faebane.
+
+Instead of cooling him, that self-disgust turned him merciless.
+
+*If Lucien's company is going to be such a joy at six,* he thought, his amber eyes burning down toward glowing coal in the shadow of the canopy, *let's see how well you sleep on it, Lilly.*
+
+When Nerissa tilted her face up to kiss him, Eris caught her chin smoothly with his thumb and turned her head aside—because a mouth that had tasted Aurelie Delacroix's blood by the mountain stream was not opening for a Summer courtier. Lifting Nerissa effortlessly by the waist, he put her down in the centre of the mattress where the heavy, carved mahogany headboard sat flush against the load-bearing limestone pier—the exact stone rib that carried every impact straight up into the vaulted acoustic shell of the Great Salon.
+
+He didn't waste a breath on tenderness. Stripping off his boots and breeches in the dark, he came down over Nerissa, locked both bare, scorching High Fae hands around her hips, and drove into her in one ruthless, jarring stroke that slammed the carved mahogany headboard hard against the limestone wall.
+
+Nerissa's breath broke in a sharp, startled gasp that echoed instantly through the high fanlight transom and out across the water-lit vault of the Great Salon.
+
+Eris didn't look at the sea-foam curls spilling across his pillows. He angled his hips, brought five hundred years of cold, surgical technical precision to bear on every nerve in Nerissa's body, and used his full strength to set a deep, relentless, punishing rhythm—making the heavy mahogany headboard thud against the stone pier again and again until Nerissa's practiced court sighs shattered into loud, shameless, high-pitched cries and ragged, echoing moans that rolled straight across the Great Salon and pressed against the oak panels of the South Suite.
+
+And through every stroke of it, **Eris himself made not a single sound**.
+
+His jaw was locked like forged iron, a thin sheen of ember-heat rising off his bare shoulders in the dark. Staring straight past Nerissa's trembling throat into the solid limestone wall that separated him from the South Suite, he tuned out the woman writhing beneath him completely—straining his High Fae ears across forty feet of stone for the slightest catch of a mortal breath or the rustle of a sheet under the covers across the hall.
