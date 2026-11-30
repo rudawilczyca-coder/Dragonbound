@@ -1872,7 +1872,7 @@ Underneath the heavy wolf-fur lap-rug, Eris felt the exact instant Aurelie squee
 
 The shift of muscle beneath her thin velvet skirt pressed the warm curve of her lower belly firmer against his bare right palm—and as she refused to look across the aisle at him, fixing her eyes obstinately on Lucien's turned shoulder and forcing her slightly too-high voice to make polite drawing-room conversation, a dark, predatory current of amusement stirred deep in Eris's chest.
 
-*Make conversation all you like, Lilly,* his thumb answered silently, tracing another slow, heavy crescent across the velvet below her navel as she spoke of her three younger sisters. *Your pulse is beating against my palm.*
+*Make conversation all you like, Lilly,* his thumb answered silently, tracing another slow, heavy crescent across the velvet below her navel as she spoke of her three younger brothers. *Your pulse is beating against my palm.*
 
 Then she asked the second question.
 *"From what I understand, you aren't welcome at your father's court, and you answer to the Night Court now. How did a son of Autumn come to that?"*
