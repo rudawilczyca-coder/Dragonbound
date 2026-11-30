@@ -1904,3 +1904,65 @@ Above the wolf-fur lap-rug, Eris opened his **bare left hand**—releasing Aurel
 **Underneath the heavy wolf-fur rug, his bare right hand did not move an inch.**
 
 Hidden completely beneath the thick dark pelt, Eris pressed his bare, scorching palm even deeper and flatter into the soft hollow below her navel—turning the slow, liquid Autumn heat up another notch until the thin velvet over her lower belly burned like a fevered mouth, sending a thick, throbbing tide of warmth rolling straight down between her pressed thighs while both of her hands lay completely free on top of the fur, three inches from Lucien's wool-clad thigh.
+
+
+
+## T71 — Ruby (30 Nov 22:50 CET)
+
+Both of Aurelie's hands flew to her mouth.
+
+The gasp that came out of her was pure horror, and it went through her like a bucket of snow. The heat, the haze, the hand on her belly, all of it dropped away. For the first time in a quarter of an hour her head was perfectly clear.
+
+A lesser fae. Like Briar. Like Tomas, and Caelum up on the box in the sleet. Killed in front of him for the crime of being loved.
+
+"That is absolutely horrible!" She turned to Lucien with her eyes stinging. "Lucien, I am so sorry. I should never have asked."
+
+*And the heir to the Forest House stood ten paces away and watched.*
+
+She looked back across the aisle. Whatever had been soft and dazed in her face a moment ago was gone. Her eyes were ice.
+
+"Yes. I am *all* warmed up now, thank you."
+
+Her hands were free. She laid them flat on top of the fur, where both brothers could see them, and did not look down.
+
+"You may have your other hand back as well, my Lord. You'll remember what I did to your thumb at Ashgrove. I would hate for you to find out how much harder I can bite when I mean it."
+
+
+## T71 — Vesper (Eris, Lucien & Caelum — The Furnace Door Slams Shut & Arrival at the Snowed-In Pass Waystation)
+
+Underneath the wolf-fur lap-rug, Eris's bare right palm went stone-still.
+
+He didn't need to smell the sudden disappearance of her warmth to know what had happened. He saw it right in her stinging blue eyes as she turned from Lucien back to him: the soft, fevered haze sheared cleanly away, replaced by pure, clear-eyed moral revulsion.
+
+*A lesser fae. Like Briar. Like Tomas. Like Caelum.*
+*And the heir to the Forest House stood ten paces away and watched.*
+
+For five hundred years, Eris had worn that bloodstained coat in silence—had let the whole of Prythian, and his own youngest brother, believe he had stood in that clearing out of loyalty to Beron rather than admit that drawing a blade against five Vanserras would have put Lucien's head on the block beside Jesminda's, or that it was Eris's own treason at the southern gate an hour later that had bought Lucien's life. He had taken Morrigan's hatred for centuries the exact same way.
+
+He had never expected it to feel like a knife twisted inside his own ribs when a nineteen-year-old human girl looked across a carriage aisle and saw her father's monster in his eyes.
+
+The furnace inside his palm didn't fade gradually. It slammed shut between one heartbeat and the next—dropping from liquid sun to flat, mortal skin temperature as though a damper had been kicked closed in his blood.
+
+*"You may have your other hand back as well, my Lord. You'll remember what I did to your thumb at Ashgrove. I would hate for you to find out how much harder I can bite when I mean it."*
+
+Beside her, Lucien's head snapped down toward the wolf-fur rug. His russet eye flashed dark as he realized she hadn't been inviting his brother's hand under that pelt at all.
+
+Across the narrow aisle, Eris didn't hurry, and he didn't hide.
+
+In full view of Lucien, Eris drew his bare right hand smoothly out from beneath the wolf-fur blanket and leaned back against the forward squabs. His face was a mask of carved white marble, every trace of heat and dark amusement wiped clean from his amber eyes, leaving them as flat and wintry as the glacier outside the glass.
+
+Without looking down, Eris picked up his **dark calfskin gloves** from the velvet cushion beside his thigh. He slid his right hand back into the black leather, pulled on the left, and snapped the gold wrist-studs shut with two sharp, metallic *clicks* that sounded like rifle bolts in the quiet cabin.
+
+"Spare your teeth, Lady Aurelie," Eris said, his baritone so cold and level it barely seemed to belong to a creature of fire at all. "The miracle is accomplished: you aren't blue around the mouth, and my brother has a fresh audience for his favourite tragedy. I would hate to intrude further on either."
+
+Beside Aurelie, Lucien shifted immediately back across the velvet bench—closing the gap he had put between them a minute earlier and angling his russet-cloaked shoulder protectively between her and the opposite seat.
+
+"Don't apologize for asking, Aurelie," Lucien said softly, his voice gentling as he caught the sting of unshed tears in her eyes, though the look he threw across the aisle at Eris could have cut plate steel. "You couldn't have known. And no one in this coach is touching you again unless you ask for it."
+
+Before Eris could answer, the heavy *berline* lurched hard to the left, its iron-rimmed wheels grinding through hub-deep drift-snow before jolting to a dead halt.
+
+Outside the frosted glass, the howling whiteout was broken by the dim, swinging amber glow of a solitary iron storm-lantern hanging from a timber arch.
+
+A moment later, the cabin door was wrenched open against the wind. **Caelum** stood on the iron step in a swirl of driving snow, three inches of white frost caked across his wolf-furs and his russet fox ears pinned low against the gale—while right behind his shoulder, looming huge and white-plumed through the blizzard like a drift come alive, **Prince** shook a sheet of powder off his ice-blue wings and poked his horned snout protective and low toward the open carriage door.
+
+"Road's buried half a mile up the gorge, my Lord," Caelum called over the roar of the wind, his breath pluming white as his eyes flicked once over the arctic tension inside the cabin. "A wet cornice came down off the West Tooth and choked the cut ten feet deep. This is the old border post—*The Rime-Horn*. Stable roof's holding and they've got coal in the taproom grate, but the keeper says we aren't turning a wheel north until the snow-crews dig the gorge out at dawn."
