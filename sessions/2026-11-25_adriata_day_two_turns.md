@@ -1624,3 +1624,78 @@ He was immaculate in charcoal wool and bronze, his copper-red hair tied back at 
 Lucien turned from Brille's saddle, his russet eye warming instantly as he stepped forward to offer Aurelie his hand at the mounting block—before pausing with a slight, perceptive frown as he caught the dark shadows under her eyes.
 
 "Morning, Lady Aurelie," Lucien said softly, pitching his voice below the clatter of the team's iron shoes. "Wait—tell me you managed at least an hour's sleep before my brother dragged the household out at dawn."
+
+
+
+## T67 — Ruby (30 Nov 21:18 CET)
+
+Aurelie glanced at Eris for a split second, at the straight line of his back and the gloves fastened tight at his wrists, and felt the blood rush to her face. Her left forearm prickled under her sleeve, the way it had been prickling since last night.
+
+She took Lucien's hand, stepped onto the mounting block, and swung herself up onto Brille before she answered.
+
+"Thank you, Lucien. I did have a restless night." She gathered the reins and smoothed the mare's neck. "Adriata is as close to my home as Prythian gets. And the Winter Court… we rarely ever had snow in Hightower, even in winter."
+
+She let a moment pass. Then she went on, lightly, in a voice pitched to carry exactly ten paces.
+
+"I do hope Lady Nerissa wasn't offended, though. It seemed a very short visit for such a long walk across the bridge."
+
+She tilted her head, all innocent curiosity.
+
+"Tell me, Lucien. Is haste a Vanserra trait, or only an eldest son's?"
+
+
+## T67 — Vesper (Eris, Lucien & Caelum — The Twenty-Minute Needle at the Gatehouse & Crossing the Winter Snowline into the Unheated Carriage)
+
+Up by the lead draft-pair, **Caelum**'s russet fox ears flattened violently sideways against his skull.
+
+In one smooth motion, the Master-at-Arms ducked his head behind the wheel-horse's shoulder, coughing hard into his gloved fist while his broad shoulders shook over a trace-buckle that required no adjustment whatsoever.
+
+Beside Brille's stirrup, **Lucien** actually choked on a lungful of damp coastal air.
+
+His scarred jaw dropped half an inch; his bronze-gold mechanical eye whirred wide with an audible *click-zip*, and a strangled noise—half horrified cough, half helpless brotherly bark of laughter—escaped his chest before he managed to clamp a hand over his mouth. In five hundred years under the Forest House roof, not one of the seven Vanserra brothers had ever dared imply in open courtyard daylight that the heir to Autumn was a twenty-minute disappointment in bed.
+
+"I—ah—" Lucien cleared his throat heroically, his russet eye dancing with unholy mirth even as a self-preserving glance flicked toward the lead horse. "I wouldn't know, Lady Aurelie. We rarely compare schedules."
+
+Ten paces ahead on the cobbles, Eris's black gelding shifted a single hoof.
+
+Inside Eris's charcoal-wool coat, the blood hit the back of his collar hot enough to send a thin, betraying wisp of white steam curling off his wet shoulder seam into the sea-mist before he locked it down.
+
+*Vicious little adder,* he thought, his teeth coming together behind closed lips while his dark-gloved fingers stayed dead-still on the reins. He refused to give her the satisfaction of turning his head to defend his stamina in front of his younger brother and his master-at-arms. Yet the sheer brass of her sitting up on Brille with her cheeks still flushed and her forearm prickling under her sleeve—needling him about why Nerissa had been sent packing in twenty minutes when *both* of them knew what her own hand had been doing across the Great Salon when that clock ran out—made his blood hum like a plucked bowstring.
+
+Eris turned his black gelding a neat quarter-turn on the stones, looking back past Lucien's shoulder to let his flat, winter-slate amber gaze rest for two seconds on Aurelie's innocent face.
+
+"Twenty minutes is all it takes when everyone in the room knows what their hands are doing, Lilly," Eris said conversationally, pitching his baritone so smoothly that to Lucien it sounded like a dry dismissal of a court tryst—while aimed straight at the stranded, unfinished ache she had carried out of the South Suite. "Though I appreciate how closely you kept count of the clock across the hall. Mount up, brother. The snowline doesn't wait for Late Summer risers."
+
+He touched his heel to the gelding's flank and led the column out through the northern arch.
+
+***
+
+By mid-afternoon, the warm salt breeze of the Summer coast was a memory.
+
+As the military road climbed out of the river valleys into the jagged granite teeth of the **Winter Court border passes**, the sky turned the colour of bruised iron. Within an hour of crossing the boundary cairns, a howling sub-zero gale swept down off the northern glaciers, driving needles of horizontal sleet and powder snow across the frozen switchbacks.
+
+Two miles above the storm-wrack, **Prince** glided in wide, effortless arcs through the freezing upper air—utterly unbothered by cold that made the mortal horses snort white plumes of frost. Down on the road, Caelum halted the column in the lee of a granite outcrop to tie Brille, Lucien's bay, and Eris's black gelding onto padded lead-reins behind the heavy four-horse *berline*, wrapping himself in oiled wolf-furs before climbing back up to the driver's box.
+
+Inside the carriage cabin, there was **no hearth-stone and no brazier**.
+
+Even dressed in her heavier Autumn velvet gown and wrapped to the chin in a fur-lined winter coat, Aurelie was mortal; within forty minutes above the snowline, the bitter mountain cold had soaked straight through the timber panels, numbing her toes inside her boots and setting a deep, aching shiver into her ribs. Too proud after dawn to ask Eris for so much as a spark, she had asked **Lucien** to ride inside the cabin and keep her company while Eris remained out in the sleet with Caelum to check the pass markers.
+
+"Here—tuck the wool under your knees, Aurelie," Lucien said gently inside the rattling cabin, frowning as he noticed her lips going blue-white and a fine tremor shaking her fingers even inside her cuffs. Without waiting for ceremony, he shifted closer to her on the rear-facing velvet bench, pressing his heavy wool-cloaked shoulder and hip warmly against hers so his natural High Fae body-heat radiated across her frozen side like a bank of banked coals. "By the Mother, you're frozen through. My coat isn't much against a Winter pass, but lean against my arm until—"
+
+The carriage slowed at the crest of the windy ridge.
+
+Outside, the latch clicked. The heavy oak door swung open in a swirling blast of snow and sub-zero wind, and **Eris** stepped into the cabin.
+
+He pulled the door shut behind him with a solid *thud*, knocked the white frost off his riding boots, and settled onto the forward-facing velvet bench directly opposite them—stretching his long legs out into the narrow two-foot aisle while both hands rested over his knee in **dark calfskin gloves**.
+
+His amber eyes took in the rear bench in a single slow sweep: Lucien pressed shoulder-to-shoulder and hip-to-hip against Aurelie under the edge of his russet cloak, and Aurelie shivering hard beside him with her breath pluming white in the trapped cabin air.
+
+Across the aisle, Lucien frowned at his older brother.
+
+"Drop the frost-act and warm the cabin for her, Eris," Lucien said flatly, his golden mechanical eye narrowing. "Your fire runs three times hotter than mine, and she's mortal. Her hands are half-numb already."
+
+Eris didn't lift a finger.
+
+He leaned his shoulders back against the dark velvet squabs as the coach lurched forward into the blizzard, keeping his gloved hands folded idly over his knee while his cool amber gaze settled straight on Aurelie's shivering chin.
+
+"Lady Aurelie was born with a remarkably serviceable tongue of her own, brother—as she demonstrated at the gatehouse at six," Eris said evenly over the howl of the wind outside the frosted glass. "I don't take orders from Summer's observer in my own coach. Should she wish for anything from my hands, she knows how to ask for it herself."
