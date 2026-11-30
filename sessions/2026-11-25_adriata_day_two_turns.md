@@ -1844,3 +1844,63 @@ Instead, his long fingers **spread wide** across the thin velvet over her lower 
 His thumb made one slow, almost imperceptible stroke across the velvet below her navel—sending another heavy, syrupy wave of heat rolling straight down through her hips while Lucien stared fixedly out at the snow three inches from her right shoulder.
 
 "Keep your hands still," Eris added softly, his dark-gold gaze dropping for half a heartbeat to her parted lips before rising back to her eyes, "until the shivering stops completely."
+
+
+
+## T70 — Ruby (30 Nov 22:30 CET)
+
+Lucien moved away from her so suddenly that the cold rushed in along her right side.
+
+Aurelie frowned at him. A moment ago he had been pressed against her arm, talking easily. Now he was staring out of the window as if the blizzard had insulted him, and the tips of his ears were scarlet. Had she said something wrong? Was it the question about his fire?
+
+She tried to follow the thought through and couldn't. It kept slipping away from her. There was a hand low on her belly, and every time that thumb moved, another slow wave of heat rolled down through her and took whatever she had been thinking with it.
+
+She pressed her thighs together under the fur, hard. It didn't help. If anything it made things worse.
+
+*Conversation,* she told herself firmly. *You are a lady in a carriage. Make conversation.*
+
+"Six brothers, and not a single sister?" Her voice came out a little too high, and she swallowed and brought it down. "I suppose that is a great deal to compete against. I had three, and they were all younger than me, and that was quite enough."
+
+She kept her eyes on Lucien's turned shoulder, because looking across the aisle was out of the question.
+
+"If you don't mind my asking. From what I understand, you aren't welcome at your father's court, and you answer to the Night Court now. How did a son of Autumn come to that?"
+
+
+## T70 — Vesper (Eris & Lucien — The Ghost of Jesminda & Eris Frees Her Hands Above the Fur)
+
+Underneath the heavy wolf-fur lap-rug, Eris felt the exact instant Aurelie squeezed her thighs together.
+
+The shift of muscle beneath her thin velvet skirt pressed the warm curve of her lower belly firmer against his bare right palm—and as she refused to look across the aisle at him, fixing her eyes obstinately on Lucien's turned shoulder and forcing her slightly too-high voice to make polite drawing-room conversation, a dark, predatory current of amusement stirred deep in Eris's chest.
+
+*Make conversation all you like, Lilly,* his thumb answered silently, tracing another slow, heavy crescent across the velvet below her navel as she spoke of her three younger brothers. *Your pulse is beating against my palm.*
+
+Then she asked the second question.
+*"From what I understand, you aren't welcome at your father's court, and you answer to the Night Court now. How did a son of Autumn come to that?"*
+
+Inside the rattling cabin, the air changed so sharply it was as if a second blizzard had blown through the oak panels.
+
+Beside her, the scarlet embarrassment vanished from the tips of Lucien's ears, draining away to leave his scarred profile taut and pale in the snow-light. Slowly, Lucien turned his head back from the frosted window.
+
+He didn't look at the wolf-fur blanket. His russet eye and his bronze-gold mechanical eye lifted straight across the narrow two-foot aisle and locked onto Eris's face.
+
+"It's a fairly simple story, Lady Aurelie," Lucien said quietly, every trace of easy courtier warmth stripped from his voice, leaving something old and jagged underneath. "Three centuries ago, I made the mistake of loving a female my father's house considered beneath Vanserra blood. A lesser fae. Beron decided an example was required—so two of my brothers held me on my knees in the dirt while our father took her head."
+
+Lucien's scarred jaw flexed as his gaze stayed pinned on his eldest brother across the aisle.
+
+"And the heir to the Forest House stood ten paces away and watched," Lucien finished softly. "When I didn't thank them for the lesson, Autumn became somewhat cramped for my health. Spring took me in for a few centuries; after the war, the Night Court had work that suited an outcast better."
+
+Across the aisle, Eris didn't flinch.
+
+His face could have been chiselled out of grey Forest House granite—not a flicker of defense, not a breath of the truth he had never once spoken aloud in three hundred years: that if he had drawn steel against Beron in that clearing with four brothers at his back, Lucien's head would have rolled beside Jesminda's in the mud, or that it was Eris's own whispered word to the border guards an hour later that had left the southern pass open for Lucien to crawl into Spring alive.
+
+Instead, looking straight past Lucien at the nineteen-year-old *mortal* girl sitting on the bench between them—a human girl even further "beneath" Beron's blood-laws than a lesser fae, whose scent was currently filling the closed carriage under his bare hand—Eris spoke in a low, lethal drawl.
+
+"The Forest House has very little mercy for attachments a son cannot defend, brother," Eris said coldly. "A lesson I should think neither of us requires repeating."
+
+Above the wolf-fur lap-rug, Eris opened his **bare left hand**—releasing Aurelie's two warmed, uncurled hands and laying them back onto the dark fur of her lap right beside Lucien's knee.
+
+"Your fingers have their colour back, Lilly," Eris murmured, leaning his left forearm idly across his own knee so that, to Lucien's eyes, it looked as though he were withdrawing his reach.
+
+**Underneath the heavy wolf-fur rug, his bare right hand did not move an inch.**
+
+Hidden completely beneath the thick dark pelt, Eris pressed his bare, scorching palm even deeper and flatter into the soft hollow below her navel—turning the slow, liquid Autumn heat up another notch until the thin velvet over her lower belly burned like a fevered mouth, sending a thick, throbbing tide of warmth rolling straight down between her pressed thighs while both of her hands lay completely free on top of the fur, three inches from Lucien's wool-clad thigh.
