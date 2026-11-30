@@ -1543,3 +1543,84 @@ Eris didn't look at the sea-foam curls spilling across his pillows. He angled hi
 And through every stroke of it, **Eris himself made not a single sound**.
 
 His jaw was locked like forged iron, a thin sheen of ember-heat rising off his bare shoulders in the dark. Staring straight past Nerissa's trembling throat into the solid limestone wall that separated him from the South Suite, he tuned out the woman writhing beneath him completely—straining his High Fae ears across forty feet of stone for the slightest catch of a mortal breath or the rustle of a sheet under the covers across the hall.
+
+
+
+## T66 — Ruby (30 Nov 20:56 CET)
+
+For a few moments she just lay in the dark and thought about going to sleep. And then she saw Lady Nerissa, her hips, her waist and her mouth right in front of her eyes. And she imagined what Eris was doing to her right now behind closed doors. Was he kissing her, was she a good kisser. And then she heard the creak of a bed and a gasp.
+
+She imagined him bent over her, or maybe lying behind her — the sketches her mother showed her were very rudimentary — and what it had to have felt like to be touched by him.
+
+Her own hand slid down her stomach, to her navel and lower, between her legs, pulling up her sleeping gown slightly and sliding into her smallclothes.
+
+She could hear the sounds from the other bedroom, and it set her skin on fire.
+
+She stopped being careful, and slid her finger lower and then dipped it inside. The fullness made her gasp, and it wasn't discomfort. She slid it out and back in and closed her eyes, listening to the sounds and imagining Eris leaning over her in bed, calling her 'Lilly' and looking at her with that hot fury she tasted when he kissed her. She picked up the pace, feeling a tingling sensation in her skin and tightness in her lower belly, her breathing becoming fast and shallow. She wasn't even sure why it felt so nice, and knowing that she did something like that to herself made her flush and made her wet and made her finger go in even deeper.
+
+
+## T66 — Vesper (Eris, Nerissa, Lucien & Caelum — The Half-Second Rupture Across the Bond & The Six O'Clock Courtyard)
+
+Across forty feet of vaulted limestone, Eris heard the gasp.
+
+It didn't come from the Summer noblewoman writhing beneath his hands. It came soft, sharp, and unmistakable through the dark oak panels of the South Suite—followed by the sudden, shallow hitch of a mortal breath and the faint, rhythmic whisper of linen shifting in the dark.
+
+Eris's spine locked mid-stroke.
+
+He knew that sound. He had swallowed its twin straight from Aurelie Delacroix's throat by the mountain stream in the Hidden Hollow half a second before her teeth sank into his lower lip.
+
+*She isn't covering her ears,* he realized, the knowledge slamming into his chest like a fist.
+
+His High Fae hearing tracked the fast, fluttering hammer of her pulse across the hall, the frantic, uneven shallow breaths, the unmistakable damp shift of her hand beneath the sheets. She was lying in the dark in the South Suite with her fingers between her thighs, listening to the slam of his bed across the Great Salon.
+
+The last thread of his five-hundred-year detachment snapped in two.
+
+Behind his half-shut eyelids, the sea-foam curls on his pillows vanished. It was **Aurelie** pinned beneath his weight in the dark—Aurelie with three yards of Vanserra gold knotted around her wrists, her bruised lower lip caught between his teeth, her blue eyes blown wide and dark as she gasped *"My Lord"* into his mouth while his bare hand slid where she had never been touched.
+
+His grip bruised Nerissa's hips. For three brutal, driving strokes he lost every ounce of courtier's measure; beneath him, Nerissa arched off the mattress and screamed her release into the vaulted stone ceiling—and then the peak hit Eris like a powder magazine detonating in his blood.
+
+He came hard enough to blind himself, a silent, shuddering snarl trapped behind his locked teeth as white heat tore down his spine.
+
+And for **half a heartbeat**, the iron mental dam he kept bolted over his right forearm cracked wide open.
+
+Down the mirrored **Ember Script**—straight across the forty-foot hall and into the gold-red thorns inked from Aurelie's left elbow to her wrist—shot a single, scalding jolt of raw Autumn wildfire. It hit her left arm like a brand dipped in liquid sun, carrying the unmasked, crushing weight of his climax and the phantom heat of bare hands pinning her into the mattress right as her own fingers moved deep inside herself.
+
+Half a heartbeat later, Eris slammed the mental portcullis shut.
+
+The link went dead and cold as winter iron between one pulse and the next—cutting off the wave at the exact crest of the precipice and leaving nothing behind in the dark but the sudden, ringing silence of the Great Salon.
+
+In the North Suite, Eris lay motionless above Nerissa's panting, boneless limbs, staring straight up at the carved mahogany canopy while his heart hammered against his ribs like a caged bird.
+
+Because in that single half-second while the iron door was open, **he had felt her side of the mark**.
+
+He hadn't felt cold revulsion. He hadn't felt tears. He had felt Aurelie's side of the bargain-ink burning at a fever-pitch, drenched, trembling edge in the dark—reaching blindly back for his heat at the exact instant he broke.
+
+Cold, nauseating self-disgust settled like ash at the back of his throat. Five centuries old, heir to the Forest House, and he had just used a highborn Lady of the Summer Court as a flesh-and-bone sounding board to fuck his nineteen-year-old human hostage through a stone wall—and worse, the little Hightower menace had been touching herself to the sound of it.
+
+When Nerissa murmured sleepily and reached a languid hand up toward his chest, Eris caught her wrist before her palm could touch his skin.
+
+He rolled off the mattress without a word, crossed to the washbasin, and scrubbed the jasmine oil off his bare hands until the water steamed in the silver bowl.
+
+"My Lord?" Nerissa blinked up from the tumbled sheets in the dim sea-light. "Surely you aren't rising already."
+
+"The northern column rides at dawn, Nerissa," Eris said, his baritone flat and Arctic-cold as he tossed her sea-foam silk gown onto the foot of the bed without looking back. "Caelum has a lantern at the bridge gate to see you back to the Coral Wing."
+
+Twenty minutes after the North Suite doors had closed, Nerissa's brisk, slightly stiff footsteps—and the faint, displeased rustle of sea-foam silk—crossed the Great Salon alone, passed through the Gate Hall bar, and faded away across the four-hundred-yard gorge toward the palace.
+
+Neither the North Suite nor the South Suite made another sound until dawn.
+
+***
+
+At six o'clock, pale grey sea-mist hung over the inland gatehouse at the head of the northern causeway.
+
+The heavy four-horse travelling *berline* stood hitched and waiting on the cobbles, cedar trunks lashed under oiled leather on the roof rack while **Caelum** checked the traces of the draft pair with his fox ears angled against the damp morning breeze. Behind the coach, **Brille** stood saddled alongside two tall Autumn bays—and three hundred feet above the coastal cliffs, a silent white-and-ice-blue shape circled once against the paling clouds as **Prince** took the high road north.
+
+Beside Brille's stirrup stood **Lucien Vanserra** in a heavy travelling cloak of russet wool and brass, checking the buckle of her saddlebag with a quiet, easy smile as the villa gates swung open.
+
+Ten paces ahead of the coach, **Eris** stood already mounted on his black gelding.
+
+He was immaculate in charcoal wool and bronze, his copper-red hair tied back at the nape, not a hair out of place—and both hands encased once more in **dark calfskin gloves** fastened tight at the wrists. He did not look toward the villa threshold as Aurelie's boots sounded on the stone, keeping his amber gaze fixed north toward the distant blue-white teeth of the Winter mountains.
+
+Lucien turned from Brille's saddle, his russet eye warming instantly as he stepped forward to offer Aurelie his hand at the mounting block—before pausing with a slight, perceptive frown as he caught the dark shadows under her eyes.
+
+"Morning, Lady Aurelie," Lucien said softly, pitching his voice below the clatter of the team's iron shoes. "Wait—tell me you managed at least an hour's sleep before my brother dragged the household out at dawn."
