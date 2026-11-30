@@ -1772,3 +1772,75 @@ Two feet in front of her face, Eris held Aurelie's gaze without blinking.
 His amber eyes were dark as smoked topaz in the snow-glare, his bare right palm pressing a fraction heavier and hotter into the soft rise of her lower belly under the fur as a faint, scorching echo hummed beneath her left sleeve where the **Ember Script** remembered the exact temperature of his blood from midnight.
 
 "Well, Lilly?" Eris asked softly, his thumb shifting a hairsbreadth against the velvet below her navel while Lucien waited beside her for an answer. "Is the temperature to your liking, or should I press a little deeper?"
+
+
+
+## T69 — Ruby (30 Nov 22:01 CET)
+
+She was furious.
+
+She was also, finally, warm.
+
+It started under his palm and spread like wine spilled on a tablecloth. It went up into her ribs and her chest and down her frozen arms to her fingertips. And it went down. Slow and heavy, through her hips and lower, into places that had nothing to do with the cold, until her toes uncurled in her boots and her knees went soft under the fur.
+
+The sound got out before she could stop it. A low, close-lipped moan, caught behind her teeth. She prayed that to Lucien it sounded like nothing more than relief.
+
+Her hands had curled into fists inside Eris's grip. She kept them that way. It was the only part of her that she still had any say over.
+
+*Should I press a little deeper.*
+
+She looked straight into those smoke-dark eyes and made her voice as cool as she could manage, which was not very.
+
+"It will do, my Lord. It seems you can be quite warm, when you choose to be."
+
+Then, because she couldn't hold his gaze a second longer without something showing in her face, she turned her head on the velvet toward Lucien.
+
+"Why can't you use heat like that?" The question came out a little breathless, and she hoped he would blame the cold for that too. "You are both High Fae. You are both sons of the same High Lord. Shouldn't your fire be the same as his?"
+
+
+## T69 — Vesper (Eris & Lucien — "Sons of the Same High Lord" & The Scent in the Closed Cabin)
+
+At that low, close-lipped moan caught behind her teeth—and the way her knees went subtly soft beneath the wolf-fur rug—the corner of Eris's mouth didn't move, but the gold-red ink beneath his right cuff gave a single, silent throb against his skin.
+
+He felt her hands curl into tight, defiant little fists inside his bare left palm above the blanket. He didn't let them go; he simply closed his long fingers more securely around her knuckles, holding both her fists captive in the dry furnace of his grip while his bare right palm stayed flat and heavy against the thin velvet below her navel.
+
+Then she turned her head on the velvet bolster toward Lucien and asked her breathless question:
+*"You are both High Fae. You are both sons of the same High Lord. Shouldn't your fire be the same as his?"*
+
+For a fraction of a second—so brief a mortal eye would never have caught it—something ancient, sharp, and ruthlessly shuttered flickered behind Eris's amber eyes as his glance cut sideways toward his youngest brother. Five hundred years of Forest House silence sat behind that look: the one secret in Autumn that would cost their mother her head if Beron ever looked too closely at why his seventh son's fire burned like a warm summer afternoon instead of a slaughterhouse furnace.
+
+Beside her shoulder, Lucien knew nothing of that secret. He gave a wry, self-deprecating huff of laughter, lifting one russet-cloaked shoulder.
+
+"Six older brothers ahead of me in the queue, Aurelie," Lucien said easily. "By the time the Cauldron got down to a seventh son, Eris had already drunk three-quarters of the furnace. Mine's good enough for lighting a camp kettle or keeping the frost off my own fingers, but—"
+
+Lucien stopped dead in the middle of his sentence.
+
+Because as Eris's bare palm continued to pour that slow, heavy tide of liquid sun into Aurelie's lower belly, the trapped air beneath the heavy wolf-fur lap-rug had warmed—and rising up through the gap at her waist into the small, sealed six-foot wooden cabin came a scent that had nothing to do with wet wool, pine snow, or cedar trunks.
+
+Warm, sweet-musky, and unmistakable to any High Fae male within ten paces.
+
+Beside her, Lucien's nostrils flared once.
+
+He froze completely.
+
+Within the space of a single heartbeat, a dull, mortified brick-red flush climbed up Lucien's scarred cheek to the roots of his copper hair—remembering that low, close-lipped moan from thirty seconds ago and realizing, with a sudden jolt of horror, where his older brother's hidden right hand actually was under the wolf-fur blanket.
+
+Lucien's russet eye and his bronze-gold mechanical eye both snapped away from Aurelie's face as though the velvet squabs had caught fire. Without a word, he cleared his throat, shifted two discreet inches further toward the far window corner of the bench to give her side a wide berth, and fixed his gaze with sudden, desperate fascination on the blinding white blizzard outside the frosted glass.
+
+"Actually," Lucien muttered to the windowpane, his ears burning bright red above his collar, "I believe the draft on this side has died down considerably."
+
+Across the narrow two-foot aisle, Eris didn't look out the window.
+
+He drew a slow, silent breath through his nose—taking that warm, sweet-musky scent straight into his lungs while his amber eyes darkened from smoked topaz to molten bronze.
+
+He knew she couldn't smell what had just filled the cabin, and he knew she could see Lucien's sudden, scarlet-eared retreat to the window corner without knowing why.
+
+Underneath the heavy wolf-fur rug, Eris's bare right hand didn't pull back an inch.
+
+Instead, his long fingers **spread wide** across the thin velvet over her lower stomach. His thumb pressed deliberately into the soft, warm hollow just below her navel while his lower fingers curled a fraction deeper down the curve of her lower belly—keeping her pinned under the slow, relentless pulse of his palm while his bare left hand held both of her curled fists locked together above the fur.
+
+"As my brother says, Lilly," Eris murmured over the creak of the springs, his low baritone brushing across her flushed face like velvet over a blade. "My fire runs on a slightly different fuel than his. And once you ask me to light it in a closed carriage... it takes a very long time to put out."
+
+His thumb made one slow, almost imperceptible stroke across the velvet below her navel—sending another heavy, syrupy wave of heat rolling straight down through her hips while Lucien stared fixedly out at the snow three inches from her right shoulder.
+
+"Keep your hands still," Eris added softly, his dark-gold gaze dropping for half a heartbeat to her parted lips before rising back to her eyes, "until the shivering stops completely."
