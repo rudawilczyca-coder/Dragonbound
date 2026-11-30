@@ -1699,3 +1699,76 @@ Eris didn't lift a finger.
 He leaned his shoulders back against the dark velvet squabs as the coach lurched forward into the blizzard, keeping his gloved hands folded idly over his knee while his cool amber gaze settled straight on Aurelie's shivering chin.
 
 "Lady Aurelie was born with a remarkably serviceable tongue of her own, brother—as she demonstrated at the gatehouse at six," Eris said evenly over the howl of the wind outside the frosted glass. "I don't take orders from Summer's observer in my own coach. Should she wish for anything from my hands, she knows how to ask for it herself."
+
+
+
+## T68 — Ruby (30 Nov 21:41 CET)
+
+Aurelie had never been this cold in her life.
+
+It wasn't like the chill of an Autumn morning, which woke you up. This cold got inside. It sat in her bones and ached there. Her teeth were chattering so hard that she had bitten the inside of her cheek, she couldn't feel her toes at all, and every few breaths a shudder went through her from her shoulders to her knees that she could do nothing to stop.
+
+High above the pass, Prince was having the time of his life.
+
+*{You should feel this air,}* he told her, and his voice was bright, almost giddy. *{It is so clean. I did not know air could taste like this.}*
+
+*{I'm glad one of us is enjoying it.}*
+
+The cold didn't trouble him in the slightest. The wind was another matter. Twice already a gust had caught him side-on between the peaks and nearly thrown him against the rock face, and in the end he had come down, grumbling, to walk behind the carriage and the led horses with his wings clamped tight and snow settling on his mane.
+
+She was trying to hold on to that picture, a dragon sulking in a blizzard, when the door opened and let the winter in.
+
+*A remarkably serviceable tongue.*
+
+The blood rushed to her face. Her cheeks were already scarlet from the cold, so at least nobody could tell. For a long moment she did nothing at all. She only pressed closer into Lucien's side, gripped his cloak in both numb hands, and looked at the man on the opposite bench as though she could put ice through his chest by wanting it enough.
+
+He looked back. He was perfectly comfortable. There wasn't even snow left on his coat. It had melted off him.
+
+Another shudder took her, hard enough to rattle her teeth. Her fingers were turning white.
+
+She broke.
+
+"Please, my Lord," Aurelie forced out, every word clipped and shaking. "If it would *please* you not to let me freeze to death."
+
+
+## T68 — Vesper (Eris & Lucien — The Gloves Come Off & The Bare Hand Under the Travelling Fur)
+
+*Please, my Lord. If it would please you not to let me freeze to death.*
+
+Across the narrow two-foot aisle, Eris didn't smile.
+
+If anything, the carved planes of his face went stiller as he watched the fierce, shivering hatred in her blue eyes war with the blue-white chill around her lips—and the way her numb white fingers were still twisted into the russet wool of his younger brother's cloak.
+
+She hadn't asked for a brazier. She had asked *him*. In plain words.
+
+"Ambient heat is a waste of magic in a drafty coach, brother," Eris said calmly, never taking his amber eyes off Aurelie's face. "The wind strips it through the floorboards faster than the timber can hold it. Autumn fire works at the core."
+
+Very slowly, in the rattling dimness of the snow-lit cabin, Eris reached down to his wrists.
+
+Two quiet metallic *clicks* sounded over the howl of the pass as he unfastened the gold studs of his **dark calfskin gloves**. He drew the black leather off his right hand first—finger by deliberate finger—then stripped the left, laying the pair of gloves neatly on the velvet squab beside his thigh.
+
+Before Lucien could offer a comment, Eris leaned forward across the narrow aisle between the benches.
+
+He braced one knee between theirs, reached straight across the two-foot gap with his **bare left hand**, and pried Aurelie's stiff, white-knuckled fingers off Lucien's russet cloak—enclosing both of her icy hands together inside the scorching, calloused furnace of his bare left palm above the lap-rug.
+
+And at the exact same moment, hidden completely from Lucien's angle by the heavy dark wolf-fur blanket draped across her lap, Eris slid his **bare right hand** underneath the fur.
+
+He didn't stop at her outer coat. Slipping his bare fingers between the fur-lined lapels of her winter coat, he laid his broad, scorching-hot High Fae palm **flat and heavy against her lower stomach**—right below her navel, separated from her bare skin by nothing more than the thin layer of her Autumn velvet gown.
+
+It was the exact hollow of her lower belly where her own hand had slid in the dark of the South Suite last night—his thumb resting firm against the inner dip of her hipbone, the lower edge of his palm pressing low and steady just above the apex of her thighs.
+
+"Hold still, Lilly," Eris murmured.
+
+He didn't spark a visible flame. Instead, he opened the damper on the deep, banked furnace inside his blood and poured a slow, heavy, penetrating tide of pure **Autumn ember-heat** straight out of his bare palm and through the thin velvet into her womb.
+
+It wasn't the dry heat of a hearth-fire. It was liquid, radiating sun-warmth that soaked straight through the cloth into the frozen core of her lower belly—spreading downward in a slow, relentless wave through her hips and deep between her thighs while his bare left hand wrapped both of her freezing wrists above the fur like a pair of warm iron manacles.
+
+Beside her shoulder, Lucien let out a quiet breath of relief—completely unable to see beneath the heavy mound of the wolf-fur lap-rug where his brother's right hand was actually resting. To Lucien's eyes, Eris was simply leaning across the aisle holding her frost-numbed hands under the edge of the blanket.
+
+"There," Lucien said warmly, keeping his cloaked shoulder tucked against Aurelie's arm to shield her from the window draft while glancing across at his brother with reluctant approval. "That's more like it. Give it two minutes, Aurelie—Eris has always burned like a forge stove once he actually bothers to take the damper off. Can you feel it reaching your fingers yet?"
+
+Two feet in front of her face, Eris held Aurelie's gaze without blinking.
+
+His amber eyes were dark as smoked topaz in the snow-glare, his bare right palm pressing a fraction heavier and hotter into the soft rise of her lower belly under the fur as a faint, scorching echo hummed beneath her left sleeve where the **Ember Script** remembered the exact temperature of his blood from midnight.
+
+"Well, Lilly?" Eris asked softly, his thumb shifting a hairsbreadth against the velvet below her navel while Lucien waited beside her for an answer. "Is the temperature to your liking, or should I press a little deeper?"
