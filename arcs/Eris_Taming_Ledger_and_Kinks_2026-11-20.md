@@ -511,3 +511,104 @@ Look at what putting Lucien in the column does to our kink and taming engine on 
 
 ---
 *Filed at 02:30 CET, Sunday 29 November 2026 — Lucifer 🗡️🔥*
+
+---
+
+## XIII. Addendum IX (Mon 30 Nov 2026, 02:30 CET): The Fly on the Wall in the North Suite & The Sealed Winter Carriage Checkmate
+
+*Forged by Lucifer after your Sunday morning blueprint (`10:48–11:04 CET` — the unheated Winter carriage, Eris's bare palm on her lower belly over velvet, the Ashgrove Lords' dinner bluff, and the two High Fae bloodhounds trapped in a six-foot box) and your `21:24 CET` midnight request to be the fly on the wall inside Eris's North Suite with Nerissa (`🍆💦😈`).*
+
+### 1. The Fly on the Wall in the North Suite: Inside Eris's Skull with Lady Nerissa (`Turn 64–65`)
+
+You asked to sit on the carved limestone cornice of the **North Suite** after Eris unthreads his three-yard gold ribbon from Aurelie's spine in front of the chaise, dismisses her across the Great Salon, peels his dark calfskin gloves off before her door even clicks shut, and takes **Lady Nerissa** inside (*"Now. Where were we?"*).
+
+Here is the uncut interior architecture of what happens behind the North Suite doors—and why it breaks Eris's five-hundred-year detachment in half:
+
+#### Phase I — The Five-Hundred-Year Deadness (Why Nerissa Does Nothing for Him)
+- The moment the North Suite doors swing shut—left **unbolted by a hairsbreadth** so the vaulted limestone acoustic channel across the Great Salon stays wide open—Nerissa steps out of her high-slit sea-foam silk with the practiced, fluid confidence of a Coral Isles noblewoman who knows she is stunning.
+- Her skin smells of warm jasmine, crushed pearl-powder, and southern salt. Her hands are skilled, unhurried, and eager as she reaches for the gold buckles of Eris's charcoal-and-ember doublet.
+- And inside Eris's ribs, there is **nothing**.
+- Not a kick of pulse. Not a spark of Autumn heat in his veins. He touches her sun-gilded hip with the exact bare left hand he rested on her thigh at Tarquin's banquet to torment Aurelie—and now that Aurelie isn't standing two paces behind his chair holding three pounds of iced silver, the skin under his palm feels as dead and uninteresting as polished driftwood.
+- For thirty seconds, as he backs Nerissa toward the heavy carved mahogany four-poster, Eris tries to force his body through the familiar, five-hundred-year court routine: a clinical press of his mouth to her throat, a calculated slide of his bare palm up her ribs. His jaw is locked; his amber eyes are flat as cold slate; his cock doesn't even stir. He feels a wave of cold, familiar revulsion—at the court mask, at the perfume in his nose that isn't *hers*, at the musical, practiced little sigh Nerissa gives that sounds like a hundred other highborn bed-warmers across five centuries.
+
+#### Phase II — The Switch Across the Stone (What Actually Gets Him Hard)
+- Then Eris's gaze lifts over Nerissa's bare, pearl-curled shoulder toward the high fanlight transom above the North Suite arch.
+- Across forty feet of vaulted, water-rippled limestone sits the closed oak door of the **South Suite**.
+- His High Fae hearing—sharpened by five hundred years of Forest House ambushes—cuts straight through the ambient lap of the infinity pool. Across the hall, he hears the faint, unmistakable *rustle* of Tarquin's ruined cerulean silk hitting the floor, and the sharp, furious catch of a mortal breath in the dark.
+- Instantly, unbidden, his mind flashes to what was under his hands two minutes ago on the rug:
+  - The heat radiating off Aurelie's bare spine as his gloved fingers drew his gold ribbon out of the sixteen eyelets.
+  - The dark, swollen crescent on her bottom lip where her own teeth bit down to blood—and how her racing heart had *slowed* at the sting.
+  - That low, treacherous, meek drop of her voice behind his chair: *"Thank you, my Lord. You are most charitable."*
+  - And the image of her lying wide awake in the dark across the hall right now—furious, humiliated, clutching the sheets with that bruised mouth and that racing mortal pulse, forced to listen to him.
+- A violent, molten surge of blood slams straight to his groin.
+- Within three heartbeats he is aching, iron-hard, and his veins are running with liquid wildfire—**not** for the naked High Fae beauty arching against his chest, but for the nineteen-year-old human hostage behind the door across the hall.
+
+#### Phase III — Playing Nerissa Like an Acoustic Siege Engine
+- The realization fills Eris with a dark, vicious self-disgust—and instead of stopping him, that fury makes him ruthless.
+- *If she wants a reason to hate me at dawn,* he thinks, his amber eyes burning down toward glowing coal in the dark, *she can have the whole symphony.*
+- He doesn't make love to Nerissa. He positions her on the mattress where the heavy mahogany headboard sits flush against the load-bearing limestone pier that carries sound straight into the vaulted ceiling of the Great Salon.
+- He uses every merciless, technical trick of five centuries on Nerissa's body—not to share pleasure, and never once letting Nerissa kiss him on the mouth, because **a mouth that tasted Aurelie's blood at the stream does not open for a Summer courtier**. He grips Nerissa's hips in his bare, scorching hands, angles every deep, driving thrust to make the carved mahogany slam rhythmically against the stone, and works her nerves with cold, surgical precision until Nerissa's practiced court sighs shatter into **loud, shameless, high-pitched screams and ragged moans** that echo straight across the Great Salon.
+- And through all of it, **Eris himself makes not a single sound.**
+- His jaw stays locked like iron. He isn't looking at the sea-foam curls on his pillows. His eyes are half-shut, staring straight through the stone wall into the South Suite—listening past Nerissa's cries to track the shallow, hitching rhythm of Aurelie's breathing across the hall, getting off on the filthy certainty that every slam of the headboard is landing directly inside Aurelie's skull.
+
+#### Phase IV — The Half-Second Rupture & The Aftermath Disgust
+- When the peak hits him, it hits like a powder magazine going up—because in his head it isn't Nerissa pinned under his weight; it is **Aurelie** with her wrists locked in three yards of Vanserra gold, her bruised lower lip caught between his teeth, and her blue eyes wide and wrecked as she breaks underneath him.
+- He comes so hard his vision whites out at the edges, a silent, shuddering snarl trapped behind his clenched teeth—and for **half a heartbeat**, the iron mental dam he keeps bolted over the **Ember Script** cracks open.
+- One scalding, unmistakable jolt of molten Autumn heat—carrying the raw, unmasked imprint of his climax—shoots straight down the bargain link into Aurelie's left forearm across the hall, right while her own clueless fingers are strained between her thighs in the dark.
+- Half a second later, Eris slams the mental shield shut like a portcullis.
+- Because in that exact half-second while the circuit was open, **he felt her side of the mark**.
+- Lying still in the dark with Nerissa panting and boneless against his ribs, Eris stares up at the carved canopy with his heart hammering against his breastbone, swallowing two catastrophic truths at once:
+  1. He just used a highborn Lady of the Summer Court as a flesh-and-bone proxy because **nothing on earth can get him hard anymore except Aurelie Delacroix**.
+  2. Across the Great Salon, while listening to him fuck another female, Aurelie's pulse and bargain-mark weren't cold with disgust—**she was burning alive at a fever-pitch edge in the dark**.
+
+---
+
+### 2. The Sealed Winter Carriage Checkmate: The Lower-Belly Heater, Two High Fae Bloodhounds & Turning Him Into a Beggar
+
+Now look at how that stranded, unfinished midnight edge in Adriata loads the chamber for your **Stage 2 Winter Road blueprint** (`notes/dragonbound-stage-winter-road.md`), once the column climbs above the snowline into the freezing northern passes and moves inside the heavy four-horse *berline*:
+
+#### Beat 1 — The Unheated Box & Refusing Third-Party Charity
+- Outside, a sub-zero Winter gale is howling across the pass; Caelum is up on the driver's box in oiled furs, the saddle mounts are led behind, and the carriage windows are rimed with thick white frost.
+- Inside the unheated timber-and-velvet cabin, **Aurelie** is shivering to the marrow even in her heavier Autumn velvet gown and fur-trimmed winter cloak. Too proud to ask Eris for a scrap of fire after Adriata, she invites **Lucien** into the carriage to keep her company.
+- Lucien—decent, protective, and 100% bound to Elain in his heart, never a romantic rival—notices immediately that her lips are going blue-white and sits closer to her on the rear-facing bench, offering his passive Autumn warmth like a brother shielding a freezing sister.
+- Then **Eris** swings into the carriage, knocking the snow off his boots, and takes the forward-facing bench opposite them in his dark calfskin gloves.
+- When Lucien frowns across the narrow aisle and tells Eris to use his far stronger heir's fire magic to warm her before she catches frostbite, Eris doesn't lift a finger. He leans back against the velvet squabs, his amber eyes cool on Aurelie's shivering chin:
+  - *"Lady Aurelie was born with a remarkably serviceable tongue of her own, brother. Should she wish for anything from my hands, she knows how to ask for it herself."*
+
+#### Beat 2 — Changing Seats & The Bare Palm on Her Lower Belly
+- The sub-zero mountain cold does what pride tried to block: teeth chattering, fingers numb, Aurelie finally has to look across the carriage and ask him in plain words.
+- Eris doesn't send a polite wave of heat across the aisle, and he doesn't take her hands.
+- With two words—*"Up, Lucien"*—he makes his younger brother vacate the seat beside her and move to the opposite bench.
+- Sitting thigh-to-thigh with Aurelie in the narrow cabin while Lucien sits trapped knees-to-knees across from them, Eris unfastens one dark calfskin glove, reaches over, and **unbuttons the middle frogs of her heavy winter coat**.
+- Before either Aurelie or Lucien can protest, Eris slides his bare, scorching-hot High Fae hand inside the parted coat—not to her ribs, and not to her hands—and lays his wide palm **flat and heavy across her lower belly** over the heavy Autumn velvet of her dress, pouring slow, concentrated, syrupy Autumn heat straight through the fabric into her core.
+
+#### Beat 3 — Weaponizing Lucien as a Second Brazier (*The Ashgrove Dinner Bluff*)
+- Across the two-foot aisle, Lucien's scarred jaw locks; his bronze-gold mechanical eye whirs; and his own outraged, protective Autumn temper spikes so hard that his body begins radiating heat like a second iron stove inside the closed box.
+- Eris doesn't move his hand a millimeter off her stomach. He rests his thumb right below her navel and remarks conversationally over the rumble of the iron-shod wheels:
+  - *"Look what happens to my little brother when I touch your stomach over heavy velvet. I suppose if I were to slide my hand where I did during the dinner with my Lords, we'd have a sauna in here."*
+- **Why the Trap Is Airtight:**
+  - Lucien wasn't at the Ashgrove Lords' dinner (`Turns 13–16`), where Eris slid his bare left hand under the tablecloth and up her bare calf to grip the hollow behind her knee while she poured his boiling wine.
+  - Eris words it so filthily that Lucien's scandalized imagination immediately assumes far worse—and Aurelie **cannot even defend herself**, because blurting out *"He only had his bare hand up my skirt behind my knee while I served four Autumn Lords!"* sounds no better at all.
+
+#### Beat 4 — The Unfinished Adriata Ache & Two High Fae Bloodhounds in a Sealed Box
+- Here is where your `10:56` twist turns the carriage into a thermonuclear pressure cooker:
+  - Only days earlier in the South Suite in Adriata, Aurelie lay in the dark with her own hand between her thighs, aching and stranded on an unfinished edge while listening to Eris and Nerissa across the hall.
+  - Now, furious and humiliated as she is, Eris's bare, scorching High Fae palm is pressed flat against her **lower belly**—three inches above the exact ache her own fingers couldn't finish.
+  - Against every screaming order of her pride, her body remembers the heat of his bare hand behind her knee at Ashgrove, remembers the headboard slamming in the North Suite, and **wants his fingers to slide lower**.
+  - Her pulse kicks straight against Eris's palm. Her breathing goes shallow. And unlike the coastal inn (rosemary steam and an open sea-window) or Adriata (jasmine and salt wind), **this is a six-foot wooden box sealed airtight against a sub-zero blizzard**.
+  - The sudden, unmistakable, spiced-sweet bloom of her arousal hits the cold, trapped air in front of **two High Fae males with bloodhound noses**:
+    1. **Lucien** hits a wall of mortified horror—his nostrils flare, a brick-red flush climbs above his collar, his eyes snap rigidly out the frosted window toward the snowdrifts, and his temperature spikes another ten degrees because he has just smelled, beyond any possible denial, what his ruthless older brother does to her blood.
+    2. **Eris** catches the scent in the exact same heartbeat he feels her pulse jump under his hand and the **Ember Script** hum warm along his forearm. He doesn't look down, and he doesn't rescue her—he simply presses the pad of his bare thumb **one slow, deliberate millimeter deeper into the velvet at the base of her belly**, angled downward, letting her feel in her bones that he knows *exactly* where her body is begging his hand to go.
+
+#### Beat 5 — The Structural Geometry (`Dom-Brother / Sub-Brother / Girl-in-the-Middle`) & Turning Him Into a Beggar
+- **Why This Dynamic Hits So Hard:**
+  - Lucien remains 100% chivalrous, decent, and destined for Elain—never crossing into wanting Aurelie for himself.
+  - Yet structurally, inside that six-foot box, you get the exact voltage of **the dominant, ruthless older brother who owns the room + the flustered, outgunned younger brother who has to yield his seat and avert his eyes + the girl caught right between their knees**, where her own body proves to all three of them that the kind, honourable brother does nothing to her pulse and she only burns for the monster.
+- **How Aurelie Turns the Screw Back (*Making Eris the Beggar*):**
+  - Once Aurelie realizes inside that carriage—and later at the **Snowed-In High-Pass Waystation (where only one heated room / one bed exists above the stables)**—that Eris is trapped by the presence of his own brother and by his own pride, she discovers her deadliest offensive weapon:
+  - Instead of pulling away from his hand on her lower belly, what happens if she **lets her weight sink half an inch back against his shoulder**, lets her eyelashes flutter shut, and murmurs in that low, meek `Turn 62` voice right in front of Lucien: *"Thank you, my Lord. That is... almost warm enough"*—while tilting her hips a fraction of an inch against his palm?
+  - With Lucien sitting two feet away across the aisle, **Eris cannot take her**. He has to sit there with his own bare hand trapped against her stomach, smelling her arousal filling the sealed cabin, his own cock aching against the placket of his riding breeches, forced to swallow his own medicine while she learns how to turn a five-hundred-year predator into a starving beggar.
+
+---
+*Filed at 02:30 CET, Monday 30 November 2026 — Lucifer 🗡️🔥*
+
