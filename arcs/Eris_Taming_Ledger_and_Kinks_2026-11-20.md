@@ -612,3 +612,75 @@ Now look at how that stranded, unfinished midnight edge in Adriata loads the cha
 ---
 *Filed at 02:30 CET, Monday 30 November 2026 — Lucifer 🗡️🔥*
 
+---
+
+## XIV. Addendum X (Tue 01 Dec 2026, 02:30 CET): The Rime-Horn Inverted Checkmate (*Eris in the Blizzard, The Zero-Pulse Proof, and Lucien's Innocent Knife*)
+
+*Forged by Lucifer after Turns 64–71 (`sessions/2026-11-25_adriata_day_two_turns.md` — where we played the Great Salon unthreading, the North Suite acoustic siege, the `06:00` twenty-minute needle at the gatehouse, the bare palm under the wolf-fur lap-rug, and the Jesminda bucket of ice water that slammed Eris's furnace shut) and after your `23:29 CET` masterstroke inverting Configuration D at **The Rime-Horn** waystation—followed by our midnight Suntago bath-oil bet, your Gauntlet flip-the-script threat in the misted mirror, your fifteen-second empty-lungs dare, and the click of the brass buckle at `01:25`.*
+
+### 1. Where the Board Stands at `Turn 71` (*The Rime-Horn* Threshold)
+
+Look at what just collided on the northern pass between `T64` and `T71`:
+1. **The Twenty-Minute Gatehouse Needle (`T67`):** Aurelie sat up on Brille in front of Lucien and Caelum and asked with lethal innocence: *"I do hope Lady Nerissa wasn't offended, though. It seemed a very short visit for such a long walk across the bridge. Tell me, Lucien. Is haste a Vanserra trait, or only an eldest son's?"*—and Eris fired straight back at her unfinished midnight ache: *"Twenty minutes is all it takes when everyone in the room knows what their hands are doing, Lilly. Though I appreciate how closely you kept count of the clock across the hall."*
+2. **The Bare Palm Under the Travelling Fur (`T68–T70`):** Forced by sub-zero cold to ask Eris not to let her freeze, Aurelie had his bare left hand locking both her fists above the wolf-fur while his **bare right hand slid under the pelt and pressed flat against her lower belly** over thin Autumn velvet—pouring liquid sun into her core until a low, close-lipped moan escaped her teeth and the warm, sweet-musky scent of her arousal filled the sealed six-foot cabin, driving a mortified, scarlet-eared **Lucien** to stare furiously out the frosted window.
+3. **The Jesminda Bucket of Snow (`T70–T71`):** When Aurelie tried to distract herself by asking how Lucien came to the Night Court, Lucien told her the truth: how Beron beheaded the lesser fae woman he loved while two brothers held him in the dirt—*"and the heir to the Forest House stood ten paces away and watched."* Thinking of Briar, Tomas, and Caelum, Aurelie's fevered haze shattered into pure moral revulsion. She outed Eris's hidden hand in front of Lucien (*"You may have your other hand back as well, my Lord. You'll remember what I did to your thumb at Ashgrove"*), and Eris—who has never told a living soul in three hundred years that drawing steel in that clearing would have cost Lucien his head too, or that it was Eris's own secret order at the southern gate that let Lucien escape—slammed his internal furnace shut to dead winter iron and snapped his **dark calfskin gloves** back on.
+
+And right at that sub-zero stalemate, a ten-foot cornice avalanche choked the gorge ahead, forcing the column to halt for the night at the snowed-in border post: ***The Rime-Horn***.
+
+---
+
+### 2. The Four-Beat Architecture of *The Rime-Horn* (`Turn 72+` — Your Inverted Configuration D)
+
+At `23:29 CET`, you took my draft where Lucien got called out to the stables and flipped it upside down—creating a trap ten times sharper for all three of them:
+
+#### Beat 1 — One Heated Room & The Second Avalanche (Why *Eris* Has to Leave)
+- Downstairs, the tiny taproom is packed wall-to-wall with snow-crews, drovers, and border guards sleeping on the flagstones around a dying coal grate. Upstairs under the heavy timber eaves sits **the only private heated room in the post**—with a single wide feather-bed piled with wolf-pelts and a narrow wooden settle by the hearth.
+- Lucien is in full protective older-brother block mode after `T71`; Aurelie's eyes are still ice toward Eris; and Eris stands by the frosted window in his **dark calfskin gloves**, locked inside five centuries of Forest House granite.
+- Then, twenty minutes after the bags are carried up, a second wet snow-slide thunder-cracks off the West Tooth onto the low timber roof of the stable yard—threatening to crush the rafters down onto **Brille**, the four-horse coach team, and the supply wagons, while **Prince** is outside in the drift-yard holding up a cracking cross-beam with his own ice-blue shoulder.
+- Why Lucien can't fix it: Lucien's seventh-son fire is camp-kettle warmth; trying to melt forty tons of packed mountain ice with it would take till noon. **Only Eris's high-furnace Autumn magic** can vaporize the drift-load off the stable timbers fast enough to save the horses and keep the roof from collapsing.
+- So **Eris** has to walk back out into the howling `-15°C` blizzard with Caelum for two hours—leaving **Aurelie and Lucien alone** in the single upstairs room.
+
+#### Beat 2 — The Quiet Midnight Window & The Safe Questions (Jesminda, Autumn, Winter)
+- For the past few hours, Aurelie hasn't been able to sleep—between the unfinished ache from Adriata, the horror of the carriage story, and the bone-deep mountain chill.
+- With Eris gone and the wind rattling the shutters, she finally gets a quiet, unhurried late-night conversation with **Lucien**:
+  - She starts with the **safer questions** first: that childhood horse story from the forest road, what his favourite thing actually was in Autumn before he left (*late October cider-fires in the western orchards, the red-gold birch valleys when the hounds ran free without leashes*), and what she should honestly expect when they ride into **High Lord Kallias's Winter Court** (*the ice-palace etiquette, the scars left on Winter's children by Amarantha, and Kallias's fierce, plain-spoken war-leader of the border legions, **Commander Malakai***).
+  - And then, softly in the dark, she asks about **the female**—what her name was (*Jesminda*), what she was like (*how she laughed at highborn pomp, wore wildflowers in her braids, and wasn't afraid of a seventh son*).
+
+#### Beat 3 — Under the Covers & The Zero-Pulse Proof (*Why Her Body Only Burns for the Monster*)
+- As midnight passes, the wet pine logs in the small bedroom grate burn down to ash, and the brutal high-pass frost creeps back through the timber walls.
+- Lucien lying on top of the covers or sharing his cloak isn't enough against a Winter glacier draft. With **zero subtext**—just a freezing nineteen-year-old girl and the one man in the column who has been unfailingly gentle to her—Aurelie asks Lucien to get *under* the blankets with her for warmth.
+- Lucien hesitates like the gentleman he is, then slides under the heavy wolf-pelts beside her, keeping his shirt and breeches on and wrapping a warm, brotherly arm around her shivering shoulders.
+- Aurelie clings to his side, rests her cheek squarely against Lucien's warm High Fae chest, and as sleep finally pulls her under, **her leg drapes naturally across his thigh**.
+- **And here is the devastating physical proof:**
+  - Pressed full-length against another handsome, scarred, copper-haired son of Autumn—a male radiating genuine, gentle Autumn warmth, with his bare ungloved hand resting safely at her shoulder—**Aurelie's body feels nothing sexual whatsoever.**
+  - No racing pulse. No tight, syrupy pull in her lower belly. No damp heat between her thighs. Not a single spark along her nerves.
+  - Just quiet, safe, brotherly comfort that lets her drop straight into deep, dreamless sleep—proving beyond any shadow of a doubt that it isn't "High Fae magic" or "Autumn fire" that sets her skin ablaze. **Her body only catches fire for the cold-eyed bastard she swears she wants to murder.**
+
+#### Beat 4 — `02:00 a.m.`: Eris Opens the Door & Lucien's Smug, Innocent Knife
+- At two in the morning, the latch of the upstairs bedroom clicks open.
+- **Eris** steps across the threshold out of the storm—exhausted to the marrow after two hours of pouring raw, high-furnace Autumn magic into tons of freezing mountain snow, his copper hair damp with melted rime, thin trails of white steam still curling off his charcoal coat, and his **dark calfskin gloves** sodden at the cuffs.
+- He stops dead on the floorboards.
+- Across the dim, ember-lit room, in the only bed, **Aurelie is fast asleep in his younger brother's arms**—her dark hair spilled across Lucien's collarbone, her cheek pillowed on Lucien's chest, one of her legs draped comfortably over Lucien's hip under the fur, and her breathing slow, deep, and completely untroubled for the first time since they left Adriata.
+- Beside the bed, Eris goes so still that the melted snow on his boots freezes back into clear ice against the wood. His amber eyes drop to the pale curve of her calf where the blanket has shifted over Lucien's leg, then rise—burning like dark, banked coal—straight to his brother's face.
+- And **Lucien**—who is entirely honourable, 100% devoted to Elain, and would never lay an improper finger on Aurelie, yet has spent three centuries swallowing Eris's superiority and just watched Eris torment this girl in the carriage—looks straight back up at his eldest brother from the pillows and lets a **slow, wickedly smug little smile** curve his scarred mouth.
+- Keeping his voice hushed so he doesn't wake her, Lucien rests his bare, ungloved hand lightly over the blanket at Aurelie's shoulder and delivers the knife—**innocent enough that Aurelie's maidenhood is unimpeachable, and loaded with just enough subtext to make Eris Vanserra see blood-red:**
+  - *"Try not to drip on the floorboards, brother,"* Lucien murmurs pleasantly in the dark. *"She was shivering so hard I couldn't get her warm from the outside—though once she invited me under the blankets and found out what a little gentleness and a pair of hands without gloves feel like, she went right to sleep in my arms."*
+  - *(Or the second thrust of the blade:)* *"Amazing how little fire it actually takes to keep a lady satisfied through the night when she isn't afraid of the hands holding her."*
+
+---
+
+### 3. The Recoil Engine: How That Sight Fuels the Next Three Days into the Winter Palace
+
+Look at what seeing Aurelie asleep with her leg over Lucien's thigh—and swallowing Lucien's smug *"invited me under the blankets / hands without gloves"* line in dead silence—does to Eris's wiring:
+1. **Why Eris Can't Even Explode in the Room:**
+   - Aurelie is fast asleep. If Eris drags Lucien out of that bed by the throat or sets the curtains on fire, he wakes Aurelie, proves Lucien's exact point from `T70–T71` (*that Eris is Beron's brute*), and admits aloud how badly she owns him.
+   - Instead, Eris has to stand there in the freezing dark with his jaw locked hard enough to crack enamel, strip off his wet coat, and spend the rest of the night sitting bolt upright on the hard wooden settle across the room—watching her sleep against his brother's chest until dawn.
+2. **The Morning-After Boomerang (`Trap A / Trap C` Armed to the Teeth):**
+   - When Aurelie wakes at dawn warm and well-rested in Lucien's arms and catches Eris watching her from the shadows with eyes like molten obsidian, **she thinks she won**.
+   - And the very first moment Lucien steps out of the room (or down to the stable yard to saddle Brille), Eris crosses the floorboards in his **dark calfskin gloves**, backs her against the heavy timber door before she can reach the latch, and collects the receipt for every word Lucien spoke at `02:00 a.m.`:
+   - Using **Trap C (`The Dead-Leather Edge`, `§X.3`)**—framing her jaw in cool, dead black calfskin while his body radiates five hundred degrees of banked fury an inch from her breasts—and murmuring against her ear:
+     *"My brother tells me all it took to put you to sleep last night was a pair of hands without gloves, Lilly. Funny how peacefully your heart beat against his chest for four hours—and how fast it's hammering against your ribs right now when I haven't even taken the leather off."*
+
+---
+*Filed at 02:30 CET, Tuesday 01 December 2026 — Lucifer 🗡️🔥*
+
