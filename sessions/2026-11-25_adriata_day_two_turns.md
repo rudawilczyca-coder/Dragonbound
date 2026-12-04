@@ -1966,3 +1966,6 @@ Outside the frosted glass, the howling whiteout was broken by the dim, swinging 
 A moment later, the cabin door was wrenched open against the wind. **Caelum** stood on the iron step in a swirl of driving snow, three inches of white frost caked across his wolf-furs and his russet fox ears pinned low against the gale—while right behind his shoulder, looming huge and white-plumed through the blizzard like a drift come alive, **Prince** shook a sheet of powder off his ice-blue wings and poked his horned snout protective and low toward the open carriage door.
 
 "Road's buried half a mile up the gorge, my Lord," Caelum called over the roar of the wind, his breath pluming white as his eyes flicked once over the arctic tension inside the cabin. "A wet cornice came down off the West Tooth and choked the cut ten feet deep. This is the old border post—*The Rime-Horn*. Stable roof's holding and they've got coal in the taproom grate, but the keeper says we aren't turning a wheel north until the snow-crews dig the gorge out at dawn."
+
+---
+*(Continued in `sessions/2026-12-04_the_rime_horn_turns.md` starting at `T72`.)*
