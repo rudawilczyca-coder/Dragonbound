@@ -118,3 +118,94 @@ Inside the small eaves-chamber, the sudden quiet was filled only by the crackle 
 Beside the hearth, Lucien let out a long, slow breath, his hand dropping away from his wet cloak. Turning back toward Aurelie in the warm orange glow, some of the rigid steel went out of his shoulders, leaving him looking tired, wry, and startlingly human.
 
 "Charming to the last syllable," Lucien murmured quietly, tossing another dry split of pine onto the coals before leaning one hip against the rough stone mantel at an easy, respectful distance from her stool. "Go on and get those wet boots near the fender, Aurelie. With how much snow just came off that ridge, even Eris's furnace is going to be out in that yard for the next two hours."
+
+
+## T73 — Ruby (05 Dec 02:14 CET)
+
+The cider was hot enough to sting her tongue, and she drank it anyway. It went down like a swallowed coal. The fire warmed her knees and the front of her skirt, but the cider warmed her from the inside out, and for the first time since the carriage her hands stopped shaking.
+
+She sat on the stool Lucien had pushed toward the fender and held the mug in both hands. She did not look at the window.
+
+Then the mountain boomed, and the floor shook, and the horses began to scream.
+
+She was on her feet before the fist hit the door.
+
+{Prince!}
+
+{I am fine, Little One.} He sounded perfectly calm, and a long way off. {I am not in the barn. The horses did not like me. One of them tried to climb the wall. So I left, and I found a cave. It is a few miles north of you, and it is a very good cave.}
+
+Her knees went weak with relief. She put a hand on the mantel.
+
+{You might have told me.}
+
+{You were drinking something. You were enjoying it. I could tell.}
+
+Behind her the brothers were arguing about shovels and tie-beams. She heard the words "the lady's mare" and held the mug tighter. There was nothing she could do for Brille from up here except stay out of the way.
+
+{Are you warm enough?}
+
+{I am very comfortable.} A pause. {I am hungry, though. If the storm clears before morning I may hunt.}
+
+{Nothing with a brand or a bell on it. We're guests here, or near enough.}
+
+{I heard what he said about pity,} Prince added. {I still think I should have bitten him.}
+
+{Goodnight, Prince.}
+
+The door shut hard on the last of it. She turned in time to see the latch drop. Eris was gone, and his boots were already on the stair.
+
+A little later white-gold light came through every chink in the shutter and lit the rafters like noon. Then came the steam.
+
+Lucien said two hours. He said something about her boots as well. She did not sit down.
+
+She looked at him instead, leaning on the mantel with the firelight on the scarred side of his face. He looked tired. He had looked tired since the carriage, and that was her doing.
+
+"Do you hate him?" she asked.
+
+She asked it simply, as she might have asked whether he took sugar.
+
+There was a knock before he could answer. She was already standing, so she went. The keeper's boy stood on the landing with a bundle against his chest and snow melting in his hair.
+
+"From the master-at-arms, my lady. Out of your trunk. He said you'd want dry things."
+
+"Thank you. Tell him I'm grateful."
+
+The bundle was a wool gown, a shift and stockings, all dry and still cold from the roof rack. Caelum had thought of the stockings. She could have cried.
+
+She shut the door and turned back to the room with the bundle in her arms, and stopped.
+
+There was a bed. There was a settle, high-backed, but not high enough. There was a hearth, a stool, and a kettle. The room was fourteen feet across, and there was no screen in it.
+
+There was only Lucien, by the fire, with her question still between them.
+
+
+## T73 — Vesper (Lucien — Where Beron Ends, Dry Wool & The Closed Latch)
+
+Lucien did not make her say it.
+
+His russet eye went once from the folded linen and wool held against her chest to the low pine back of the settle, then across the bare fourteen-foot sweep of floorboards between the bedstead and the grate. A small, rueful crease touched the unscarred corner of his mouth—taking the measure of a border room built for timber-drovers who slept in their boots.
+
+He pushed his shoulder off the mantel without haste. Before leaving the hearth, he hooked the braided stool half a foot closer to the fender with the toe of his boot, then reached to the foot of the bedstead, pulled one of the dry grey wolf-pelts loose, and dropped it flat across the pine boards in front of the fire so she wouldn't have to stand barefoot where her wet hem had been dripping.
+
+Picking up his damp russet cloak and riding gloves from the end of the settle, he slung the wool over one forearm and walked unhurriedly past the bedstead toward the door—putting the width of the room between them before he answered her.
+
+Outside the pegged shutter, a silent, white-gold glare flared again from the stable yard below, striping the rafters and the bronze-gold ring of Lucien's mechanical eye like stark noon before dying back into orange pine-light and the muffled hiss of steam.
+
+Lucien stopped with one scarred bare hand resting on the iron latch. He looked back at her face—not her wet skirts—and answered as plainly as she had asked.
+
+"For three hundred years I've told myself yes," Lucien said quietly. "In that clearing—yes. Enough to choke on it. If my brothers had dropped my arms and left steel in reach that afternoon, one of us wouldn't have walked out of those trees."
+
+His thumb shifted once against the cold iron catch.
+
+"It stays simple enough when there's a court or two between us. Harder in the same room." A dry, humorless shadow crossed his scarred mouth. "When I was small enough at the Forest House that the middle four hunted me down the east corridors for sport, Eris used to stroll out of his study, skin the lot of them with his tongue for scuffing the carpets or spoiling his quiet, and walk back inside without once looking down to see if I was bleeding. Never a kind word. Never a hand off the flagstones. Just an excuse that happened to leave me in one piece."
+
+Sleet rattled hard against the timber shutter as the wind shifted down the pass.
+
+"Then he puts on our father's signet, stands ten paces off while an innocent female loses her head, and binds a nineteen-year-old human girl in iron ink because her dragon fits his arithmetic," Lucien said, his voice steady and very tired over the crackle of the pine. "So some nights I hate him clean through, Aurelie. Most nights lately, I'm just tired of trying to work out where Beron ends and Eris begins."
+
+He lifted the iron latch an inch, letting a thin ribbon of cool landing air—and the faint, savory smell of mutton broth coming up the stairs from the taproom kitchen—slip into the room.
+
+"Drape the stockings over the stool for a minute before you pull them on," Lucien added more gently, angling his shoulder toward the doorway. "If Caelum dug them out of the roof trunk, they'll still have frost in the wool. I'll stretch my legs on the landing and intercept that broth before the boy knocks again. Take your time—just rap once on the wood when you're warm."
+
+He stepped out onto the stair-landing and drew the heavy oak door firmly shut behind him until the latch clicked home.
+
