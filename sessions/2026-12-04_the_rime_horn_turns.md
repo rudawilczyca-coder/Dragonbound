@@ -343,4 +343,59 @@ Turning halfway onto his side with his back squarely blocking the thin needles o
 "Say the word if it's ever too hot or too little," Lucien murmured softly into the dark. "I've got the draft-side, and I won't budge until morning unless you tell me to. Come get warm, Aurelie."
 
 
+## T76 — Ruby (06 Dec 21:49 CET)
+
+She did not move at first.
+
+It was one thing to hold the covers open. It was another to cross the last hand's-breadth of sheet, in the dark, toward a male who was not her betrothed and not her captor and had asked her for nothing at all.
+
+Julian would understand, she told herself. Julian has never been this cold in his life.
+
+The warmth reached her before she had decided anything. It came across the gap slowly, the way a kitchen warms in the morning. Cedar and woodsmoke. Nothing in it pulled at her. Nothing in it asked a price. She had forgotten heat could be like that.
+
+Her feet went first, because her feet had no pride. Then her knees. She moved an inch and waited, and moved another, and he stayed as still as he had promised. The draught that had been needling her neck all night was gone. His back had taken it.
+
+In the end the cold decided. She tucked her hands up under her chin and closed the rest of the distance, until her forehead rested against the linen of his shirt and his arm lay on the pillow above her head. She did not take the arm. She was warm for the first time since Summer, and that was enough.
+
+The shivering stopped a little at a time. The wind kept on at the shutter. Once the white-gold light came through the chinks and crossed the rafters, and she shut her eyes until it had gone.
+
+She thought about the clearing. She had been thinking about it since the carriage. He had told her all of it but one thing, and for some reason Aurelie felt like she needed to know.
+
+It was easier in the dark. She did not have to watch his face, and he did not have to arrange it.
+
+"What was her name?" she asked quietly. "The Fae you loved?"
+
+
+## T76 — Vesper (Lucien — Jesminda's Name in the Dark)
+
+Beneath her forehead, the steady rise of Lucien's chest paused halfway through a breath.
+
+He didn't stiffen, and his arm on the pillow above her crown didn't shift so much as a finger's width to crowd the space she had chosen. Only his heartbeat gave him away through the coarse linen of his shirt—one heavier, slower stroke against his ribs, like a man stepping down in the dark onto a stair he had forgotten was there.
+
+For a few quiet seconds the only sound in the chamber was the wind combing dry snow across the roof-shingles and a faint pop of cooling ash in the grate.
+
+"Jesminda," Lucien said.
+
+He spoke it low enough that the word barely stirred the air under the wolf-pelts, carried more through the bone of his chest than out into the room. Once it was out in the dark, the tight hitch behind his ribs loosened on a long, quiet exhale.
+
+"I didn't say it in the coach," he murmured after a moment, his voice rough-edged and unguarded without a candle lit between them. "I never say her name in front of my father's blood. In the carriage I was angry, and I threw how she died across the aisle at Eris like a paving-stone. I hated myself for it before Caelum even got the door open."
+
+Above her head, the faint tick of his mechanical eye sounded once in the dark as he stared past her toward the dim grey seam of the wall.
+
+"She would have boxed both my ears for turning her into a court tragedy," Lucien said softly, and there was the ghost of an old, crooked fondness in the sound. "She came from the willow-fens down by the west river—country lesser fae, reed-weavers and farriers who paid their tithe in iron nails and river-osier and didn't give a copper bit which High Lord's crest was stamped on the receipt. First time I ever saw her, I was nineteen and rode a lamed courser into her father's ford covered in ditch-mud to the chin. Tried tossing two gold Vanserra marks into the dirt so nobody would laugh at how badly I'd blown the horse."
+
+His chest lifted a fraction under her brow with a silent, dry breath that wasn't quite a laugh.
+
+"She picked the second coin straight out of the mud, bounced it off my breastbone, and told me her family shod horses, not guilty consciences. Made me stand there in my wet cloak holding the horn lantern for an hour while her brother worked the bellows."
+
+Outside in the yard, no white-gold light answered through the shutter-chinks this time—only the distant, heavy *whump* of loosened snow sliding harmlessly into a cleared trench down by the stables, muffled by two walls of mountain timber and the thick drift banked against the eaves. Under the wolf-pelts, the pocket of cedar-and-woodsmoke heat held steady around her knees and folded hands.
+
+"She smelled like crushed water-mint and forge-soot," Lucien said quietly into the dark. "Had a laugh you could hear across three hedged pastures, and she called me *Seventh* whenever I started talking like the Forest House—said six tries ahead of me clearly hadn't taught my father how to raise a sensible male, so somebody down in the valley had better try."
+
+He fell quiet for a breath, his forearm resting motionless and open along the bolster above her hair, taking the last stray thread of cold off the headboard without ever closing around her.
+
+"Three hundred years, and everybody in seven courts knows how Beron ended it," Lucien whispered, so low the wind on the shutter nearly took the words. "Hardly anyone ever asks who was standing in the sun before that morning. Thank you for asking her name, Aurelie. Get some sleep—the dark's quiet now."
+
+
+
 
