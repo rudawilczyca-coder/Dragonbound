@@ -209,3 +209,138 @@ He lifted the iron latch an inch, letting a thin ribbon of cool landing air—an
 
 He stepped out onto the stair-landing and drew the heavy oak door firmly shut behind him until the latch clicked home.
 
+
+## T74 — Ruby (06 Dec 20:47 CET)
+
+She stood for a moment with the bundle in her arms, looking at the shut door.
+
+Most nights lately, I'm just tired. She had asked a simple question and got an honest answer, and it was not simple at all.
+
+{He left you the fur,} Prince observed.
+
+{I noticed.}
+
+{And the stockings.}
+
+{I noticed that too. Go to sleep.}
+
+She hung the stockings over the stool as she had been told. Then she stood on the wolf-pelt in front of the fire and fought her way out of the velvet. Her fingers were clumsy with cold and the wet laces had swollen tight. The gown came off at last and the shift after it, and for a few seconds there was nothing between her and the draught from the shutter. She had never dressed so fast in her life. Dry shift, wool gown, and the stockings last. They were only a little warm from the fire, and it was still the best thing that had happened to her all day.
+
+She spread the wet velvet over the back of the settle, where it could steam. It was the best use she could think of for that settle.
+
+Without her cloak the cold came straight through the wool. She crossed to the door and rapped once on the wood. She was in the bed before the latch lifted, boots off, gown on, with the pelts pulled up to her chin.
+
+The furs were cold too. They would warm, given time. She lay on her back and shivered and looked up at the rafters. The white-gold light came and went across them. He was still out there, melting a mountain.
+
+"For what it's worth," she told the rafters, "I don't think he knows either."
+
+Her teeth knocked together. She waited until they stopped.
+
+"It's possible there is no Eris other than what your father made him into. I hope that's wrong. I wouldn't put money on it."
+
+She turned her head on the pillow, far enough to find him.
+
+"So. Tell me your favourite holiday in Autumn. Or your favourite meal, I'm not particular." She pulled the furs higher. "Something that was yours and not your father's. I'll trade you. At Hightower we had the Lantern Fleet at midsummer, and my brothers ate honey cakes until one of them was sick. Every year, and a different brother each time. They took it in turns."
+
+She tucked her feet up under the wool.
+
+"Your turn, Lucien. I can't feel my toes, and I'd like something else to think about."
+
+
+## T74 — Vesper (Lucien — The Fender-Stone, Mutton Broth & Press-Night)
+
+Lucien had given her a slow three-count on the landing after her knock before lifting the latch.
+
+He shouldered the heavy oak door open just wide enough to slip inside with a scarred pine tray balanced on one forearm, hooking the door shut behind him with his boot heel before the stair-draft could reach the bed. He had left his damp cloak on a peg outside; two deep clay bowls of mutton-and-barley broth steamed on the tray between a split round of dark rye and a folded square of coarse bread-linen.
+
+He stopped two paces inside the room while she spoke to the rafters.
+
+Outside the shutter, another silent glare of white-gold heat washed across the ceiling beams, catching the bronze ring of his mechanical eye and the thin ribbons of steam rising off her wet velvet on the settle. When her teeth clicked together and stopped, and she laid out her verdict on his brother without softening a syllable of it, a short breath went out through Lucien's nose—not quite a laugh, though the unscarred corner of his mouth tilted sharply.
+
+"Gods help him if you ever take up dice, Aurelie," Lucien said quietly. "Five hundred years of court spymasters, and none of them put it half that cleanly."
+
+His gaze shifted once to the wet velvet draped squarely over the high pine back of the settle. "I see you've also found a better tenant for my bunk. Fair enough. It looks considerably better on the wood than I would."
+
+When she turned her head on the pillow and traded him the Lantern Fleet—three younger brothers taking solemn annual turns making themselves ill on midsummer honey cakes—something genuine and unguarded warmed his russet eye. Seventh in a house of six older brothers, Lucien had never seen two Vanserras take turns at anything that didn't end in a split lip.
+
+"A rotating schedule," Lucien murmured, crossing the floorboards with the tray. "Civilised. My brothers would have poisoned the first plate and billed the survivor for the honey."
+
+He hooked the braided stool over beside the head of the bedstead with his boot and set the tray down within arm's reach of the pillow—close enough that the hot, peppery steam of mutton broth, pearl barley, and wild mountain thyme rose into the cold air beside her face, without forcing her out from under the furs until she was ready.
+
+Picking up the folded square of coarse linen from beside the bread, he stepped back to the hearth.
+
+Lucien crouched on one knee at the edge of the wolf-pelt she had dressed on and lifted one of the flat grey river-stones laid along the iron fender to bank the ash. Turning the stone once between his bare, scarred palms, he let a quiet ribbon of steady amber flame run out of his skin into the slate—not his brother's white-gold furnace, only slow, even seventh-son heat, testing the stone against the inside of his own wrist until it was hot enough to hold warmth for an hour without scorching wool.
+
+He wrapped the heated stone twice in the thick bread-linen, knotted the corners tight, and walked to the empty foot of the bedstead, a good two feet below where her feet were tucked up under the wool.
+
+Lifting just the bottom corner of the pelts against the pine footboard, he slid the wrapped stone onto the cold sheet and dropped the heavy fur neatly back over it to trap a pocket of rising heat.
+
+"Fender-stone in a bread-towel, down against the footboard whenever you want to stretch your legs out to it," Lucien said, stepping back out of her space toward the hearth. "Warm enough to thaw your toes, not hot enough to singe Caelum's stockings."
+
+He braced one shoulder lazily against the warm stone jamb of the mantel and picked up the second clay bowl between his bare hands.
+
+"As for Autumn," Lucien said, blowing once across the broth while sleet rattled hard against the pegged shutter, "every holiday on the High Calendar belonged to my father. Equinox bonfires, the Red Stag Hunt, First Frost—four hours in stiff crimson doublets, seated strictly by birth order while Beron reminded seven parishes who owned the firewood."
+
+He took a slow sip from the clay rim and lowered the bowl, keeping his eyes easy on the jumping pine-flame.
+
+"Mine wasn't on the calendar. Three nights after the Equinox, once my father's tax-clerks had weighed the prime fruit and all the noble carriages rattled home, the lesser-fae orchard hands down in the copper-beech valleys held Press-Night." A real, crooked smile creased the corner of his good eye. "Beron called anything left on the ground windfall for the pigs, so none of my brothers would have been caught dead within a mile of the sheds. I started slipping out the kitchen postern when I was twelve. Down there, if you took your turn hauling on the oak screw-beam until your palms blistered, nobody cared whose blood was in your veins."
+
+He tilted his horn spoon slightly toward her tray.
+
+"Around midnight, after the last press-cloths were wrung dry, they'd rake the white beech-coals flat in the trenches and bury broad slate-stones under the ash. The bakers took coarse salt-rye dough—nothing dainty about it—and folded it thick around smoked bacon, sharp cave-cheese, and tart windfall russets with cracked black pepper. Baked them right on the hot slate until the bottoms charred black and the cheese and apple-juice boiled out through the seam."
+
+Outside in the yard, another silent flash of white-gold glare striped the rafters and faded back into orange hearth-light and the distant hiss of steam.
+
+"You had to eat them standing up in the frost with soot on your thumbs, blowing on the crust so you didn't blister the roof of your mouth, and wash them down with hot, cloudy sweet-must dippered straight out of the copper vat before it ever touched a cask," Lucien said softly. "When I was fifteen and my fire had barely settled, I tried showing off for the press-master's daughters by hurrying six slates at once. Turned two dozen pasties into black clinkers hard enough to shoe a mule. They banned me from touching anything sharper than a wooden mash-paddle for three autumns running."
+
+He lifted his bowl half an inch toward the mound of wolf-pelts.
+
+"Not quite midsummer honey cakes on a harbour," Lucien said, "and what's on that stool is only post-house mutton and barley—but it's hot, Aurelie, and there isn't a drop of my father's wine in the room. Drink a little of it once your fingers work."
+
+
+## T75 — Ruby (06 Dec 21:24 CET)
+
+Aurelie drank the broth then, slowly, sliding as little of the wolf pelt and the duvet off as she could. The warmed stone definitely helped, and her body started warming up she pocket of air under the fabric, but it was still much too cold for her. 
+"The Press-Night sounds better than honecakes and lanterns. It sounds like the kind of celebration that people do out of the need for closeness, and not out of duty."
+
+They exchanged some words later, trading small stories, and Aurelie asked Lucien about the Autumn Court and about his childhood years. Finally she moved slightly to the other side of the bed and opened the covers for him.
+
+"I'm still cold, Lucien. Please, I don't mean anything untowards, but if I could only... Warm myself with your body..."
+
+
+## T75 — Vesper (Lucien — Cedar-and-Ember, The Snuffed Tallow & Under the Wolf-Pelts)
+
+Her verdict on Press-Night had lingered quietly in the small room long after the clay bowls were empty.
+
+"Nobody kept a tally of who poured and who drank," Lucien had agreed softly into the rim of his cup, his good eye resting on the pine-flame. "In the Forest House, even standing near a grate had a tariff attached to it."
+
+As the hour crept past midnight, the storm over the pass stopped gusting and settled into the worse thing: a steady, iron-hard northern draw that sucked the heat straight up the stone flue. With the last three logs on the grate burned down to collapsing red ribs of ash and the split-wood basket empty until morning, white rime began feathering along the iron nails of the shutter-hinges.
+
+Sitting cross-legged on the hearth-pelt in his shirtsleeves to hoard what warmth the stones still held, Lucien had traded her the parts of Autumn that didn't belong to Beron's court clerks—how the western copper-beech valleys smelled of crushed russets and wet slate after an October squall; the bold hill-foxes down by the mill-stream that used to steal bacon rinds straight off the huntsmen's boots while his older brothers were still asleep; the narrow, sun-baked herb court behind his mother's south wing where rosemary grew thick through cracked flagstones and nobody was allowed to bring a sword.
+
+Then the bed-furs rustled behind him.
+
+When Lucien turned his head over his shoulder and saw her shifted back against the cold inner timber wall, holding the heavy edge of the duvet and wolf-pelts open in a hand that hadn't quite stopped trembling, he went completely still.
+
+In the low crimson glow of the dying coals, the bronze-gold iris of his mechanical eye gave a single whisper-soft click, widening to meet the shadow. Nothing in his scarred face misread her—no courtly smirk, no flicker of presumption. Still, he paused for a quiet three-count on the hearthstone, glancing once toward the latched oak door and the damp velvet gown still steaming faintly across the high pine back of his settle before looking back at her pale face above the fur.
+
+"There's nothing untoward in not wanting to freeze on a Winter pass, Aurelie," Lucien said quietly, keeping his voice plain and easy so she wouldn't have to carry an ounce of stiffness for asking. "That grate's down to ash, and a shingle roof at this altitude would chill High Fae marrow by three in the morning—let alone yours."
+
+He rose without hurry, stacked their two empty clay bowls onto the pine tray, and set it down out of the way beside the doorpost. Stopping by the mantel-shelf, he pinched the smoking stub of the tallow candle between a scarred thumb and forefinger.
+
+The yellow wick-glow winked out in a thin thread of tallow-smoke, dropping the fourteen-foot chamber into deep red ember-dark—broken only a heartbeat later when a silent, distant pulse of white-gold light from the stable trenches below washed faintly through the frosted shutter-chinks, striped the overhead rafters once, and vanished back into the wind.
+
+Standing beside the footboard in the dark, Lucien unbuckled his sword-belt and laid the scabbard carefully across the braided stool beside Caelum's wool stockings. He toed off both heavy riding boots on the floorboards, left his dark breeches and high-collared linen shirt fastened cleanly to the throat, and stepped to the open side of the bedstead.
+
+Lifting the wolf-pelts just high enough to keep the freezing room-air from rushing into the pocket she had warmed, Lucien eased down onto the outer edge of the feather mattress and drew the heavy furs firmly back down behind his shoulders.
+
+For the first few seconds he kept a respectful hand's-breadth of sheet between them so the chill clinging to the outside of his linen wouldn't shock her through her wool gown. Then, with a slow, measured breath, he let his banked seventh-son warmth loosen beneath his skin.
+
+It didn't hit the air like his brother's blistering white-gold furnace, and it carried none of Eris's sharp, dangerous bite of roasted chestnut and hot iron. It came up under the heavy wolf-pelts like an old stone bread-oven an hour after the loaves are pulled—steady, dry, and unhurried, smelling faintly of split cedar, clean woodsmoke, and the clove cider from the hearth.
+
+Turning halfway onto his side with his back squarely blocking the thin needles of glacier draft from the shutter, Lucien rested his bare, ungloved right forearm open and still along the pillow—close enough that the steady heat off his chest and ribs filled the narrow hollow between them, leaving every last inch of the distance hers to choose.
+
+"Say the word if it's ever too hot or too little," Lucien murmured softly into the dark. "I've got the draft-side, and I won't budge until morning unless you tell me to. Come get warm, Aurelie."
+
+
+
