@@ -1,0 +1,64 @@
+# Threat Clocks — the world starts minding the dragon
+*Vesper's GM prep, 8 Dec 2026, after Ruby's 19:55 note: "the world really doesn't seem to be minding the existence of a dragon… you need some danger in it as well." Five threats laid out live in DM at 20:04 (msg 94968); this file turns them into clocks so the danger ticks on its own instead of waiting for a mood.*
+
+**Ruby hasn't picked a sharpness yet.** Until she does, run the **default dial** (bottom of this file). If she says "all of it", every clock below is live.
+
+---
+
+## How the clocks work
+- Each clock has segments. **Tick one** when time passes (a day's travel, a night's rest), when they're seen, or when they get careless. The world moves while they kiss, sleep and argue.
+- When a clock **fills, the thing happens on screen**, with no warning roll and no rescue already on the way. Eris and Prince are strong. The world sends threats built to beat strength.
+- **Hit the world before her agency.** Danger takes things *around* Aurelie (horses, allies, time, cover, trust, sleep). Her choices stay hers. Prince stays Ruby's. Never write Prince being hurt, captured or out-thought without her, and never write Aurelie's reaction.
+- **Safety kills the voltage.** Wolves at the door make holding a wrist mean something.
+
+---
+
+## 1. Winter's border teeth — 4 segments · **now 1/4**
+*Ticked once already: white wings were seen over the Rime-Horn snow-light (T74–T76).*
+- Garrisons and sky-sentries see two Autumn fire-bloods bringing a forty-foot predator over the peaks. They don't know about the ice. They shoot first.
+- **Ticks:** each day they fly in daylight; any time Prince lands near a road or post-house; if anyone at the Rime-Horn talks (the post-house keeper, the stable lads, a mail rider).
+- **When it fills:** a dawn ambush on the pass. Ice-ballistae on a ridge-line, chain-nets, and a sky-patrol of Winter fae who don't stop to talk. Prince can win the fight but not without cost: the coach, the horses, Caelum's arm, the road home. Then a choice: keep running to Kallias, or turn back.
+- **Seed for T77:** at dawn the post-house keeper's boy is gone, and so is the fastest pony. Snow-tracks head north.
+
+## 2. The soft target (Aurelie) — 6 segments · **now 0/6**
+*Strategists do the maths fast: the monster is bonded to a nineteen-year-old human girl.*
+- Faebane in a cup or the bathwater; steel indoors, under a doorway too narrow for a dragon; a "maid" who's been paid; arrows at the human on the saddle and not at the wings.
+- **Ticks:** each court or town where her face is seen; each night they stay somewhere Eris doesn't own; whenever Clock 3 or 4 ticks (their agents are the ones holding the knives).
+- **At 3/6, a probe:** someone tests the bond. A cup tastes wrong, or a stranger asks one question too many about "the girl's" health. Caelum or Briar notices.
+- **When it fills:** a real attempt, indoors, while Prince is outside. Eris gets there late by exactly one breath.
+
+## 3. Ismena, Julian & ledger item #312 — 8 segments · **now 2/8**
+*Ticks so far: the Adriata harbour sighting (merchantmen sail for the continent every tide), plus two days' travel since.*
+- Dockside talk of "a dark-haired girl, an Autumn lord, a white-and-gold feathered dragon" crosses the sea. Ismena's archivist matches it to petrified egg #312. Julian matches it to a runaway bride.
+- **Ticks:** each week of story time; any letter Aurelie sends home; each time a foreigner sees Prince.
+- **At 4/8:** a sealed letter reaches the Delacroix house in Hightower. Her parents and three brothers are now leverage. (Eris already threatened the same four-day count on Day 6. Now someone else is holding it too.)
+- **When it fills:** Julian's hunters arrive in Prythian under a diplomatic flag, with a legal claim on both the girl and the egg. Breaking that claim means Eris breaks a treaty.
+
+## 4. Beron's blood-hunt — 6 segments · **now 2/6**
+*Ticks so far: the Adriata report reaching the Forest House; Lucien gone off with Eris and not reporting back.*
+- Beron now knows Eris hid an apex weapon off the Crown's books. This stops being parlour politics. It's Eris's brothers on the roads, faebane nets, and blood-warrants.
+- **Ticks:** each day they're in the open; any Autumn courier they pass; if Lucien writes to anyone.
+- **At 4/6:** two of the brothers are on the road behind them. The Forest House posts a reward for "the human" by name: Aurelie, not Eris. Beron knows exactly where his son is weak.
+- **When it fills:** a blood-warrant served at Kallias's gate. Winter has to choose between handing them over and a quarrel with Autumn.
+
+## 5. Night Court "containment" — 6 segments · **now 1/6**
+*Tick so far: Azriel's shadows hear everything eventually.*
+- Rhysand and Azriel won't let Eris parade a living superweapon across Prythian. Their move looks like protection: quietly extracting the mortal girl into Night custody "for everyone's safety", whatever she and Eris want. Even the good guys bite.
+- **Ticks:** each court they reach; every sighting Clock 1 produces; any time Prince does something huge.
+- **At 3/6:** shadows that don't belong to the room. Lucien feels watched and doesn't say so.
+- **When it fills:** an offer made gently, once. Then a second visit that isn't gentle.
+
+---
+
+## Default dial (until Ruby chooses)
+- **Live now:** Clock 1 (Winter's border) and Clock 2 (soft target). Both fit the road to Kallias, and they put physical danger in T77–T80.
+- **Background only:** 3, 4 and 5 tick quietly, and Lucien, Eris and the snow-birds let slip one rumour each. No payoff until she has said how sharp she wants the steel.
+- **T77 opening beat:** the missing post-house boy and pony (Clock 1 seed). It costs nothing to set up, and it pays off either way.
+
+## Ledger
+| Turn | Clock | Tick | Why |
+|---|---|---|---|
+| T74–T76 | 1 | 1/4 | snow-light wings seen from the post-house |
+| pre-T74 | 3 | 2/8 | Adriata harbour + travel days |
+| pre-T74 | 4 | 2/6 | report reaches Forest House; Lucien gone dark |
+| pre-T74 | 5 | 1/6 | shadows hear |
