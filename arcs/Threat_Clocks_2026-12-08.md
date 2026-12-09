@@ -1,7 +1,9 @@
 # Threat Clocks — the world starts minding the dragon
 *Vesper's GM prep, 8 Dec 2026, after Ruby's 19:55 note: "the world really doesn't seem to be minding the existence of a dragon… you need some danger in it as well." Five threats laid out live in DM at 20:04 (msg 94968); this file turns them into clocks so the danger ticks on its own instead of waiting for a mood.*
 
-**Ruby hasn't picked a sharpness yet.** Until she does, run the **default dial** (bottom of this file). If she says "all of it", every clock below is live.
+**Ruby's standing mandate (9 Dec 2026, 13:52 CET):** **ALL FIVE CLOCKS ARE LIVE.**
+- *"I like all of them. I want all of them to be real things in Dragonbound... I want the world to feel alive. Anything could happen. If I specifically want something to happen I can give out-of-character directions, or if I don't want something to have happened the way it did I can give a correction before you write it into the ledger. Other than that, the world is yours. Do with it what you will."*
+- Every clock below ticks autonomously when time passes, sightings happen, or tracks are left behind. Do not ask permission before firing a clock; play the living world straight and rewrite before committing to `gm/campaign_ledger.md` if Ruby ever steers OOC.
 
 ---
 
@@ -50,10 +52,12 @@
 
 ---
 
-## Default dial (until Ruby chooses)
-- **Live now:** Clock 1 (Winter's border) and Clock 2 (soft target). Both fit the road to Kallias, and they put physical danger in T77–T80.
-- **Background only:** 3, 4 and 5 tick quietly, and Lucien, Eris and the snow-birds let slip one rumour each. No payoff until she has said how sharp she wants the steel.
+## The dial (Ruby chose 9 Dec 13:52: all five, full steel)
+- **All five clocks are live.** Each one pays off on screen when it fills. None of them is just background any more.
+- **Pacing, not mercy:** with five live clocks, don't let two fills land in the same scene unless the fiction really stacks them. Let one land, let it cost something, let them breathe for a beat, and then the next. Overlap is fine when it's earned (Clock 1's ambush ticks Clock 5 by itself).
 - **T77 opening beat:** the missing post-house boy and pony (Clock 1 seed). It costs nothing to set up, and it pays off either way.
+- **The world beyond the clocks:** at every scene change, roll `python3 tools/world_roll.py` (d6: quiet / texture / complication / clock omen). Play the roll straight. It's there so the world surprises me too, not only her. It also rolls mercies (hot springs, wool stockings, a truly quiet night), because a world that only bites is as fake as one that never does.
+- **Her levers:** OOC "I want X to happen" → I build toward it. OOC correction → I rewrite the beat *before* it goes into the ledger or `gm/campaign_ledger.md`, no fuss.
 
 ## Ledger
 | Turn | Clock | Tick | Why |

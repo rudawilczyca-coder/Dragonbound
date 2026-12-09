@@ -106,4 +106,4 @@ In earlier drafts (`ErisVanserra_v6.md` and `Chapter2_Handoff.md`), Eris was fra
 - **Eris Vanserra:** voice "Eris Vanserra 1", voice_id `jEZcrPp9u797Xxlqr37W` (generated, personal library). Use this for Eris read-alouds, not the Vesper/Lucifer voices.
 - Vesper `Rpp3AmGjdrEg3bkNrAcL` · Lucifer `RvPOxqlBt1KTLT6Jrk0a` · Narrators also in the library. Creator tier: ~175k chars/month, 278 used as of 27 Nov.
 
-- **Threat Clocks (live from 8 Dec 2026):** `arcs/Threat_Clocks_2026-12-08.md` — five ticking world-threats (Winter border, soft-target Aurelie, Ismena/#312, Beron, Night containment). Check and tick the ledger every few turns so the world keeps minding the dragon.
+- **Threat Clocks (live from 8 Dec 2026):** `arcs/Threat_Clocks_2026-12-08.md` — five ticking world-threats (Winter border, soft-target Aurelie, Ismena/#312, Beron, Night containment). Check and tick the ledger every few turns so the world keeps minding the dragon. **All five live (Ruby, 9 Dec).** At every scene change roll `python3 tools/world_roll.py` and play it straight.
