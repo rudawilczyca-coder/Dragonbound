@@ -416,52 +416,46 @@ Then she was asleep.
 
 ## T77 — Vesper (Eris — Ten Past Two, The Far End of the Settle & Sixty-Eight)
 
-She was asleep before he could have answered. That was a mercy, because Lucien had no answer ready.
+Eris had heard all of it through the door.
 
-*You've waited three hundred.* He lay with his eyes open in the dark and turned it over. It was a kind way to put it, and he was not sure it was true. Waiting was a thing a male chose. He had only never found the place where the road picked up again.
+*You deserved a better road than this one, Lucien.* Then the part about three hundred years, slurred with sleep. Then nothing but her breathing.
 
-And she had apologised to him. She was the one who had been made to take this road, she had been cold to the bone for two days, and she had said sorry to him for the company on it. Nobody in the Forest House had apologised to him for anything in five centuries.
+He pressed the latch down and went in.
 
-*You'd have liked her too,* he told the dark, and did not say which of them he meant.
+The room was colder than the landing. The grate was grey ash and there was rime on the hinge-nails of the shutter. His eyes needed no light. There was one bed, and his brother was in it, in his shirt, with his back to the draught. Against his brother's chest lay a spill of chestnut hair. Under the wolf-pelts one of her knees had come up and hooked over Lucien's thigh, the way a child sleeps, or a wife.
 
-His arm went numb to the elbow somewhere in the fourth hour. He left it where it was.
+Eris stopped two paces inside the door. Meltwater ran off his coat hem and ticked on the boards. Around his boots it stopped ticking and went white.
 
-The storm blew itself out before light. The wind stopped first, and then the shutter stopped ticking, and a thin blue seam of snow-light came through the chinks and lay across the rafters where the white-gold had been. There was rime on the hinge-nails. Under the wolf-pelts it was warm as a bread oven.
+Lucien's eyes were open. The bronze one caught what glow was left in the ash. He did not move the arm on the pillow. He looked up at his eldest brother, and slowly he smiled.
 
-Down in the yard a shovel rang on stone.
+"Try not to drip on the floorboards, brother," he said, hardly above a breath. "She was shivering too hard to warm from the outside. Then she asked me in under the furs, and found out what a pair of hands without gloves feels like." He glanced down at the top of her head. "Went straight to sleep. Amazing how little fire it takes, when a lady isn't afraid of the hands."
 
----
+Eris said nothing.
 
-**Eris** had not been to bed. He stood in the open end of the stable with his coat off and his sleeves pushed back, soot to both wrists, and the snow at his boots had melted in a clean ring three feet wide. The east rafters were shored with two wagon-poles. Every horse was on its feet.
+There were several things he could do, and he counted them. Every one of them woke her, and she would wake to find him exactly what Lucien had called him in the carriage. So he did none of them. He shut the door behind him without a sound. Lucien had not asked whether the horses lived. Eris noted that too.
 
-Caelum came across the yard with a pail in each hand and his ears flat with tiredness.
+He crossed to the settle. Her gown was spread over the back of it, still damp, arranged with some care so that nobody could sit there. He looked at it for a moment. Then he sat at the far end, upright, with a foot of bench between himself and her hem, and laid his gloved hands on his knees.
 
-"Roof'll hold till it's mended, my Lord. Winter's wardens flagged from the upper cut at first light. Road's open by noon."
+He did not relight the fire. It would have warmed the room, and she had already been warmed.
 
-"The mare?"
+He could hear her heart from there. He counted it for a full minute, as he would have counted a column of figures. Sixty-eight. He counted again an hour later and it had not changed. Four hours in a male's arms, in a bed, in the dark, and her pulse sat as level as a village church clock.
 
-"Eating."
+He knew what that pulse did in a closed carriage with his hand under the lap-rug.
 
-Eris looked at the long line of the inn roof. The eaves-chamber shutter was dark, and no smoke came from that end of the chimney-stack.
+So did she. That was the interesting part, and some time before dawn he stopped being too angry to see it.
 
-"And upstairs?"
+*At least she knew love before she died.* She had said that into his brother's shirt. And she had been sorry for Lucien, for the hardship of sitting across from him.
 
-Caelum set one pail down. He took his time over it.
+He entered it. He entered all of it.
 
-"Fire went out around one. Nobody came down for wood."
+Lucien slept in the end. Eris did not. The wind dropped around four. A thin blue line of snow-light came through the shutter around six, and by half past it lay across the bed.
 
-Eris said nothing. His face did not change at all. The ring of bare cobbles round his boots went on widening, quietly, until meltwater ran into the drain.
+Lucien woke like a soldier, all at once. He eased his arm free and got out from under the pelts an inch at a time, and tucked the fur down behind her so the cold would not get in. He pulled on his boots and buckled his sword-belt. At the door he looked back, at the bed and then at the settle, and gave his brother a small, satisfied nod.
 
-Then he took his gloves from his belt and put them on. Two clicks.
+"Sleigh-runners," he murmured. "Caelum will want a hand."
 
-"Have the keeper lay the taproom. Three places." He turned back toward the horses. "Take her the hot water first. And knock, Caelum. She is to be woken like a guest."
+The latch dropped. His boots went down the stair.
 
----
+Eris did not get up. He sat as he had sat all night, coat buttoned and gloves on, and listened to the breathing in the bed. It was coming up shallow now. She was nearly awake.
 
-Three soft raps on the oak, low down, the way a man knocks when he would rather not be heard.
-
-"Hot water on the landing, my lady." Caelum's voice came rough through the wood. "Storm's done. Road opens at noon. Lord Eris has breakfast laid below." A pause. "Three places."
-
-Lucien had not moved. He breathed out once, slowly, and the smell of cedar smoke stirred under the furs.
-
-"You've time," he said, very quietly, to the top of her head. "Let him wait on a bowl of porridge for once in his life."
+He began to count.
