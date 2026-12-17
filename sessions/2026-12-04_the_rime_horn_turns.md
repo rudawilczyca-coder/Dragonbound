@@ -397,5 +397,71 @@ He fell quiet for a breath, his forearm resting motionless and open along the bo
 "Three hundred years, and everybody in seven courts knows how Beron ended it," Lucien whispered, so low the wind on the shutter nearly took the words. "Hardly anyone ever asks who was standing in the sun before that morning. Thank you for asking her name, Aurelie. Get some sleep—the dark's quiet now."
 
 
+## T77 — Ruby (17 Dec 21:16 CET)
+
+*Jesminda.*
+She said it over to herself once, silently, so that she would have it right.
+It changed the story. In the carriage there had been a clearing and a blade and a female with no face. Now there was a girl standing in a ford with mud on her hands, throwing a gold coin at a lord's son. Aurelie liked her at once. That made it worse.
+It was a strange thing, to feel so close to someone three hundred years dead. A farrier's daughter from the fens, with no magic to speak of and no crest. She had looked a Vanserra in the eye and told him what she thought of him. Aurelie knew something about that. She knew what kind of house it was to do it in, too.
+"She was right about the coin," she said into his shirt. "I would have liked her."
+She was quiet for a while. The wind had dropped, and nothing came through the shutter now.
+"I'm sorry the High Lord made you travel with him. You have had to sit across from Eris for days, and then I asked you that question in front of him." She shook her head a little against the linen. "You deserved a better road than this one, Lucien."
+The warmth was getting into her bones at last. Her feet were warm. Her hands had uncurled without her noticing. Her thoughts were coming slower, and she let them.
+"At least she knew love before she died," she mumbled. It was not quite what she had meant to say, but she was too sleepy to mend it. "And she stays alive in your heart. I don't know about Fae, but most human men wouldn't wait even a year before remarrying. You've waited three hundred."
+Somewhere a few miles north her dragon was asleep in a cave he was very pleased with. She could feel him at the edge of her mind, slow and content.
+One thought was still sharp. *Your favourite tragedy.* Eris had said that to his brother's face, about her.
+*He is going to apologise to Lucien,* she promised herself. *I'll make him, if it's the last thing I do.*
+Then she was asleep.
 
 
+## T77 — Vesper (Lucien, Eris & Caelum — Blue Snow-Light, The Melted Ring & Three Places)
+
+She was asleep before he could have answered. That was a mercy, because Lucien had no answer ready.
+
+*You've waited three hundred.* He lay with his eyes open in the dark and turned it over. It was a kind way to put it, and he was not sure it was true. Waiting was a thing a male chose. He had only never found the place where the road picked up again.
+
+And she had apologised to him. She was the one who had been made to take this road, she had been cold to the bone for two days, and she had said sorry to him for the company on it. Nobody in the Forest House had apologised to him for anything in five centuries.
+
+*You'd have liked her too,* he told the dark, and did not say which of them he meant.
+
+His arm went numb to the elbow somewhere in the fourth hour. He left it where it was.
+
+The storm blew itself out before light. The wind stopped first, and then the shutter stopped ticking, and a thin blue seam of snow-light came through the chinks and lay across the rafters where the white-gold had been. There was rime on the hinge-nails. Under the wolf-pelts it was warm as a bread oven.
+
+Down in the yard a shovel rang on stone.
+
+---
+
+**Eris** had not been to bed. He stood in the open end of the stable with his coat off and his sleeves pushed back, soot to both wrists, and the snow at his boots had melted in a clean ring three feet wide. The east rafters were shored with two wagon-poles. Every horse was on its feet.
+
+Caelum came across the yard with a pail in each hand and his ears flat with tiredness.
+
+"Roof'll hold till it's mended, my Lord. Winter's wardens flagged from the upper cut at first light. Road's open by noon."
+
+"The mare?"
+
+"Eating."
+
+Eris looked at the long line of the inn roof. The eaves-chamber shutter was dark, and no smoke came from that end of the chimney-stack.
+
+"And upstairs?"
+
+Caelum set one pail down. He took his time over it.
+
+"Fire went out around one. Nobody came down for wood."
+
+Eris said nothing. His face did not change at all. The ring of bare cobbles round his boots went on widening, quietly, until meltwater ran into the drain.
+
+Then he took his gloves from his belt and put them on. Two clicks.
+
+"Have the keeper lay the taproom. Three places." He turned back toward the horses. "Take her the hot water first. And knock, Caelum. She is to be woken like a guest."
+
+---
+
+Three soft raps on the oak, low down, the way a man knocks when he would rather not be heard.
+
+"Hot water on the landing, my lady." Caelum's voice came rough through the wood. "Storm's done. Road opens at noon. Lord Eris has breakfast laid below." A pause. "Three places."
+
+Lucien had not moved. He breathed out once, slowly, and the smell of cedar smoke stirred under the furs.
+
+"You've time," he said, very quietly, to the top of her head. "Let him wait on a bowl of porridge for once in his life."
