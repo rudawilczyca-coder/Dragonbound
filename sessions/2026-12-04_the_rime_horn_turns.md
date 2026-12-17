@@ -414,7 +414,7 @@ One thought was still sharp. *Your favourite tragedy.* Eris had said that to his
 Then she was asleep.
 
 
-## T77 — Vesper (Lucien, Eris & Caelum — Blue Snow-Light, The Melted Ring & Three Places)
+## T77 — Vesper (Eris — Ten Past Two, The Far End of the Settle & Sixty-Eight)
 
 She was asleep before he could have answered. That was a mercy, because Lucien had no answer ready.
 
