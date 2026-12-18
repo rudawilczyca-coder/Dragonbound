@@ -793,3 +793,85 @@ His bronze mechanical eye gave a faint, quiet click, tracking ahead up the slush
 Reaching down to his pommel-holster, he unhooked a leather-wrapped pewter flask still warm from the post-house taproom, twisted the stopper loose with one scarred, ungloved thumb, and held it out across the foot of space between their saddles—spiced cider steaming faintly in the thaw-breeze.
 
 "We've got ten minutes before Caelum and the pack-team clear that corner," Lucien said quietly, keeping his voice between the two of them and the dripping rock. "Drink something while it's still hot—and tell me straight, Aurelie, before we ride under Kallias's border banners. What else has Eris been holding over your head since Ashgrove that I don't know about?"
+
+
+## T83 — Ruby (18 Dec 16:03 CET)
+
+Aurelie took the flask. It was warm through the leather, and she held it in both hands for a moment before she drank. Spiced cider, the same as last night. It went down as well as it had the first time.
+Then she lowered it and looked at him.
+"Lucien. I rode around that corner so that I would not have to look at your brother for ten minutes. Or hear him. Or think about him." She held up the flask. "This is perfect. The question is not. Don't make me spend my ten minutes talking about him anyway."
+It came out sharper than he deserved. She sighed, and tried again.
+"And don't look at me like that, either. I know that look. I've had it from my nurse, my mother and two of my brothers." She took another swallow. "I picked that fight myself, with my own mouth, in front of everyone. I told him to choose, and he chose. So now I own two velvet gowns and a fur, and every sensible wool thing I had is at the bottom of a ravine. That is not a thing he is holding over my head. That is me being nineteen and stupid on a cliff."
+{I thought it was very well said,} Prince offered, from somewhere high and far off.
+{You are not helping.}
+"If he wants to be petty with my luggage, I can make him pay for it," she said. "I don't need rescuing from it. I'd like a friend who talks to me about something else."
+She passed the flask back across the gap between their saddles so that he would have to take it and drink.
+The wind came down the pass again, and she turned her face into it before she thought. It was warm. Not warm like a fire, but warm like a door opening on a kitchen. An hour ago she had not been able to feel her knees. Now water was running off the ice-wall in bright strings, and Brille's hooves sank to the fetlock in slush.
+"There," she said. "That. Is that usual? It was cold enough to crack iron an hour ago, and now the mountain is melting. We rarely had snow at home, so I can't tell whether I should be grateful or worried."
+She did not wait for an answer. She had ten minutes and she meant to use them.
+"And tell me about Winter. The real one, not the one in the histories. What is the High Lord like? What do I say, and what do I absolutely not say? I would rather hear it from you than be told in front of his whole court that I have it wrong."
+Brille picked her way around a rock. Beside her own hoofprints ran the other set, small and unshod, climbing steadily toward the white notch ahead.
+"You can start with those, if you like," Aurelie said, and nodded at the tracks. "Your eye clicked when you looked at them. It did it at the inn as well. What does it see that I don't?"
+
+
+## T83 — Vesper (Lucien — Dawn Glass, The Snow-Eater, Real Winter & The Blue-Ice Bolt at the Notch)
+
+Lucien held his hand out across the gap until his fingers closed around the warm leather, and for a second the earnest, protective crease between his brows just hung there, caught square in the act.
+
+Then the unscarred corner of his mouth twitched—dry and faintly sheepish—and he let out a short breath into the damp mountain air.
+
+"Nurse, mother, and two brothers," Lucien repeated, tipping the pewter neck to his mouth and taking a proper swallow of the spiced cider as ordered before thumbing the cork back home. "That's foul company to put a man in before noon. Fair enough. Ten minutes, no Vanserras."
+
+He hooked the flask back onto his pommel-strap without looking down, his scarred profile turning north where the lone pony's prints punched steady, narrow cups up the melting slush beside Brille's wider iron-shod marks.
+
+Beside his temple, the tiny gold-and-bronze aperture rings of his mechanical eye shifted with that same soft, dry *tick-click*.
+
+"A friend of mine named Nuan built it for me in the Dawn Court after I lost the original," Lucien said, pitching his voice easy and matter-of-fact over the slush-suck of the horses' hooves and the bright patter of meltwater off the cliff. "Part clockwork, part Dawn crystal. Back at the inn last night, the brass iris was just widening off the snow-glare to read a dark room. Out in the open, it reads two things my right eye can't: distance through white glare, and threads of working magic."
+
+He nodded his chin toward the small, unshod tracks climbing ahead of Brille's shoulder.
+
+"Look at the stride first—you don't need Dawn glass for that part. Sixteen-year-old kitchen lad bolts into a freezing pass three hours before daylight on a stolen pony, you expect choppy prints where the beast shied at black ice, or splayed heels where a frightened boy hauled on the bit in the dark. That pony came up a four-hundred-foot gorge ledge at an even road-trot without checking once."
+
+His bronze iris clicked a fraction narrower on the wet cups filling with grey melt.
+
+"And down inside the print, clinging to the frog of the hoof, there's a thin silver-blue grease of Winter wind-craft. Muffling cantrip—keeps unshod horn from ringing on bare stone past a stable yard or skidding on rime. No taproom pot-boy in the marches knows how to lay scout-silence on a pony's fetlocks. Whoever slept over that threshing bay was one of Kallias's border-ears, left south of the snow-line to watch the post-road. He saw Autumn fire in the yard—or white wings above the ridge—and rode home to report it."
+
+Another long, mild gust rolled down the granite chute like heat let out of a kitchen door. Twenty feet above their heads, a heavy beard of blue icicles gave a wet crack and dropped a ribbon of slush onto the shelf ahead of Lucien's chestnut, making the courser flick one ear.
+
+"Which brings us to your wind," Lucien said, glancing up at the sweating glacier overhang with considerably less affection than she had shown it. "Be grateful for your knees now, and worried inside twenty minutes. Up here they call it a snow-eater—dry air squeezed down the leeward flank of the peaks. Warms a pass thirty degrees in an hour, rots every snow-bridge from underneath, and turns four-ton ice cornices into deadfalls because meltwater greases the rock-seam holding them up."
+
+He eased his courser a half-step closer to the outer drop to give Brille more room along the wet inner granite.
+
+"Happens on its own twice or thrice a winter. Also happens when Winter weather-wardens higher up the massif pull the deep frost upslope to pack a barricade—or clear rime off bow-limbs and windlass cords."
+
+Ahead, the blinding white V of the border notch was less than two hundred yards off now, glaring stark against the cobalt sky. Lucien kept his pace unhurried so he didn't waste a minute of her ten.
+
+"As for Kallias," he went on quietly, "throw out whatever your southern histories wrote about crystal halls full of singing icicles. Kallias spent forty-nine years locked Under the Mountain while Amarantha bled his court white. He came home quiet. He won't posture at you like an Autumn lord, and he won't charm you like Tarquin. He sits very still, spends six words where another High Lord spends sixty, and listens for the lie behind your teeth."
+
+A brief, genuine warmth crossed Lucien's scarred face.
+
+"Watch **Lady Viviane** beside him—his wife. She held Winter's hidden towns together for nearly half a century while Kallias was caged, along with his shield-commanders up on the crags. She's blunt, warm if she decides you aren't a snake, says half the things Kallias is too cold to say out loud, and smells court flattery at fifty paces. If they offer guest-bread and frost-salt at the gate, take it bare-handed before you talk business, keep your sentences plain, and don't flinch if a white bear the size of a hay-wain walks past your skirts—in Winter the great beasts aren't kennel-hounds, they're citizens."
+
+Then the lightness left his mouth altogether.
+
+"Two rules if you want to walk back out again," Lucien said, low and dead serious. "First: **never ask why a palace that size has so few younglings, never make light of children, and do not speak Amarantha's name as if she's an interesting chapter in a book.** Under the Mountain, she murdered twenty-four Winter Court children in a single afternoon to break their parents' uprising. Up here, that didn't happen fifty years ago. It happened yesterday morning.
+
+"Second—when Kallias asks you a question, **answer for yourself, not for Autumn.** Winter and my father's house have three centuries of bad blood frozen between them, and Autumn sat on its hands when those children died. The less you sound like something a Vanserra packed in his baggage, the longer Kallias will actually listen to you."
+
+The twelve-foot granite shelf climbed its final steep pitch into the bright throat of the border col.
+
+On the left, where the weeping glacier wall gave way to fractured black wind-slate beside a frost-split treaty cairn, clung a single stunted bristlecone pine—the last twisted, bark-stripped boundary tree before the vast snowfields of the Winter Court opened north beyond the saddle. The unshod pony's tracks cut straight past its roots and vanished over the white crest.
+
+Ten paces short of the cairn, Lucien's mechanical eye gave a sharp, rapid **double-click**.
+
+His left hand came up at once—flat palm out in a silent soldier's halt, conspicuously never reaching for Brille's bridle—as he checked his chestnut courser dead in the slush.
+
+"Hold her," Lucien breathed.
+
+Two yards ahead of Brille's nose, buried four inches deep into the gnarled grey trunk of the boundary pine **at the exact height of a mounted rider's throat**, jutted a heavy crossbow bolt forged of solid, glass-clear blue ice.
+
+Not a drop of water ran off it. Right in the middle of the warm, dripping thaw-wind, a pale halo of dry sub-zero vapour smoked off its three razor-thin rime vanes, frosting the wet bark white around the split wood. Fresh, dry splinters lay scattered directly on top of the melting slush—driven home less than two minutes earlier, without a horn-call, a shout, or the snap of a bowstring.
+
+Above them, the jagged white ridges framing the notch stood empty and blinding against the sky.
+
+And sixty yards back down the wet granite chute, echoing around the lower rock buttress right on the tenth minute, came the steady, unhurried clink of iron horse-calks and loaded pack-rings clearing the bend—Eris's black stallion rounding the corner first at a measured walk, his winter-gold eyes lifting immediately past both their saddles to the blue-ice quarrel smoking in the tree.

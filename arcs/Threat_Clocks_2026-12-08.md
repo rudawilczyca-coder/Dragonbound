@@ -15,8 +15,8 @@
 
 ---
 
-## 1. Winter's border teeth — 4 segments · **now 2/4**
-*Ticked twice: white wings seen over the Rime-Horn snow-light (T74–T76); at dawn (T81) the post-house keeper's 16yo pot-boy and fastest grey pony vanished three hours ahead up the Winter trace.*
+## 1. Winter's border teeth — 4 segments · **now 3/4**
+*Ticked three times: white wings seen over the Rime-Horn snow-light (T74–T76); at dawn (T81) the post-house keeper's 'pot-boy' (Winter border-ears sleeper) and fastest grey pony vanished three hours ahead up the Winter trace; at the White Stair border notch (T83, `world_roll d6=6`), a silent blue-ice crossbow bolt stood buried four inches deep in the boundary pine at mounted throat-height.*
 - Garrisons and sky-sentries see two Autumn fire-bloods bringing a forty-foot predator over the peaks. They don't know about the ice. They shoot first.
 - **Ticks:** each day they fly in daylight; any time Prince lands near a road or post-house; if anyone at the Rime-Horn talks (the post-house keeper, the stable lads, a mail rider).
 - **When it fills:** a dawn ambush on the pass. Ice-ballistae on a ridge-line, chain-nets, and a sky-patrol of Winter fae who don't stop to talk. Prince can win the fight but not without cost: the coach, the horses, Caelum's arm, the road home. Then a choice: keep running to Kallias, or turn back.
@@ -70,3 +70,4 @@
 | T81 | 1 | 2/4 | post-house keeper's pot-boy & fastest grey pony gone 3h ahead up Winter trace |
 | T81 | 2 | 1/6 | night under unowned post-house roof at The Rime-Horn |
 | T81 | 4 | 3/6 | open-pass travel day north of The Rime-Horn (world_roll d6=5: berline rear axle sheared on White Stair) |
+| T83 | 1 | 3/4 | White Stair border notch (world_roll d6=6): blue-ice crossbow bolt buried at mounted head-height in boundary pine |
