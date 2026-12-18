@@ -15,14 +15,15 @@
 
 ---
 
-## 1. Winter's border teeth — 4 segments · **now 1/4**
-*Ticked once already: white wings were seen over the Rime-Horn snow-light (T74–T76).*
+## 1. Winter's border teeth — 4 segments · **now 2/4**
+*Ticked twice: white wings seen over the Rime-Horn snow-light (T74–T76); at dawn (T81) the post-house keeper's 16yo pot-boy and fastest grey pony vanished three hours ahead up the Winter trace.*
 - Garrisons and sky-sentries see two Autumn fire-bloods bringing a forty-foot predator over the peaks. They don't know about the ice. They shoot first.
 - **Ticks:** each day they fly in daylight; any time Prince lands near a road or post-house; if anyone at the Rime-Horn talks (the post-house keeper, the stable lads, a mail rider).
 - **When it fills:** a dawn ambush on the pass. Ice-ballistae on a ridge-line, chain-nets, and a sky-patrol of Winter fae who don't stop to talk. Prince can win the fight but not without cost: the coach, the horses, Caelum's arm, the road home. Then a choice: keep running to Kallias, or turn back.
-- **Seed for T77:** at dawn the post-house keeper's boy is gone, and so is the fastest pony. Snow-tracks head north.
+- **Seed for T77 (fired T81):** at dawn the post-house keeper's boy is gone, and so is the fastest pony. Snow-tracks head north.
 
-## 2. The soft target (Aurelie) — 6 segments · **now 0/6**
+## 2. The soft target (Aurelie) — 6 segments · **now 1/6**
+*Ticked once (T81): night spent under an unowned post-house roof at The Rime-Horn with forty travellers/ostlers seeing her face.*
 *Strategists do the maths fast: the monster is bonded to a nineteen-year-old human girl.*
 - Faebane in a cup or the bathwater; steel indoors, under a doorway too narrow for a dragon; a "maid" who's been paid; arrows at the human on the saddle and not at the wings.
 - **Ticks:** each court or town where her face is seen; each night they stay somewhere Eris doesn't own; whenever Clock 3 or 4 ticks (their agents are the ones holding the knives).
@@ -36,8 +37,8 @@
 - **At 4/8:** a sealed letter reaches the Delacroix house in Hightower. Her parents and three brothers are now leverage. (Eris already threatened the same four-day count on Day 6. Now someone else is holding it too.)
 - **When it fills:** Julian's hunters arrive in Prythian under a diplomatic flag, with a legal claim on both the girl and the egg. Breaking that claim means Eris breaks a treaty.
 
-## 4. Beron's blood-hunt — 6 segments · **now 2/6**
-*Ticks so far: the Adriata report reaching the Forest House; Lucien gone off with Eris and not reporting back.*
+## 4. Beron's blood-hunt — 6 segments · **now 3/6**
+*Ticks so far: the Adriata report reaching the Forest House; Lucien gone off with Eris and not reporting back; open-road push up the White Stair (T81).*
 - Beron now knows Eris hid an apex weapon off the Crown's books. This stops being parlour politics. It's Eris's brothers on the roads, faebane nets, and blood-warrants.
 - **Ticks:** each day they're in the open; any Autumn courier they pass; if Lucien writes to anyone.
 - **At 4/6:** two of the brothers are on the road behind them. The Forest House posts a reward for "the human" by name: Aurelie, not Eris. Beron knows exactly where his son is weak.
@@ -66,3 +67,6 @@
 | pre-T74 | 3 | 2/8 | Adriata harbour + travel days |
 | pre-T74 | 4 | 2/6 | report reaches Forest House; Lucien gone dark |
 | pre-T74 | 5 | 1/6 | shadows hear |
+| T81 | 1 | 2/4 | post-house keeper's pot-boy & fastest grey pony gone 3h ahead up Winter trace |
+| T81 | 2 | 1/6 | night under unowned post-house roof at The Rime-Horn |
+| T81 | 4 | 3/6 | open-pass travel day north of The Rime-Horn (world_roll d6=5: berline rear axle sheared on White Stair) |

@@ -626,3 +626,102 @@ His winter-gold eyes lifted across the cold room, hard and level as cut amber.
 Reaching inside the breast of his coat, he drew out the folded slip of the post-house reckoning, flicked it open in one gloved hand while the snow-wind stirred the dark red hair at his collar, and dropped his gaze to the figures.
 
 "Your boots are still by the bedpost," Eris said without looking up, "and the room isn't getting warmer now that you've redecorated it. Fourteen minutes."
+
+
+## T81 — Ruby (18 Dec 02:27 CET)
+
+Aurelie was heaving hard, and by the time she opened her eyes, Eris was already walking towards the door to answer the boots on the stairs.
+She felt... Empty. And tired, like she didn't sleep even a minute. She slowly lowered her hands, looking at the window and the destruction.
+*Did I just...?*
+{Yes you did, Little One. I told you to stop. You could feel you tapping into me and could not stop you.}
+Her hands started shaking, and she honestly didn't know whether it was cold, adrenaline crash, or both.
+{How...?}
+{I don't know. I suppose nobody in this world knows. In all the millennia before, there had never been a dragon who hatched for a mortal. So we need to figure out how this works on our own. And I'd suggest... As far from the Vanserra heir as possible.}
+Aurelie shivered violently, which forced her to go to retrieve her travel gown. She took great care not to look at Eris.
+{Agreed on that.}
+"This won't happen again." She muttered, taking the clothes into her hands and going back to the opposite corner of the room as if it changed anything. She pulled her sleeping gown with unsteady, shaky hands and pulled the dress on. The fabric was ice-cold after the night, and she'd rather freeze than ask Eris to warm it for her. She pulled on her boots and walked out of the room, not sparing him a glance.
+
+She didn't even have to say anything to Lucien. As soon as she entered the small common area, he pressed a bowl of warm porridge into her hands and pulled her into a hug, warming her up with his seventh son warmth. She thanked him and ate and then refused to ride in the carriage.
+"I'll be much better off with something warm and alive between my legs." She announced, and though she blushes slightly as soon as she realized the double meaning, she didn't retract her words or her will. 
+Truth was, the carriage was almost as cold as the outside, and at least that way she didn't feel like cargo being transported.
+
+
+## T81 — Vesper (Eris, Lucien & Caelum — Warm and Alive, The Missing Pony & The Cracked Axle on the White Stair)
+
+Upstairs, Eris had not moved a finger from the reckoning while she pulled frozen wool over violently shaking bare shoulders three paces from an Autumn fire-blood rather than spend one syllable asking for warmth; for half a heartbeat the rigid set of her spine had looked like his own in a mirror he despised, and it had turned him two degrees colder. He had left her mutter unanswered and sat motionless until her boots faded down the boards.
+
+Two minutes later, he came down the narrow pine staircase clasping his heavy dark travel cloak at the throat, dropped two silver marks onto the grey-bearded post-keeper's counter for the ruined casement without breaking stride, and halted on the bottom tread just as Aurelie's voice carried clear across the low-beamed taproom.
+
+*I'll be much better off with something warm and alive between my legs.*
+
+By the iron grate, Lucien—still holding her empty wooden porridge bowl in one bare hand, his seventh-son heat hanging warm in the air around her shoulders—missed half a breath. A dull copper flush crept up the scarred side of his neck to the tips of his ears as he cleared his throat sharply behind his knuckles.
+
+Four paces away by the iron-bound yard door, Caelum went very still over the buckle of his winter sword-belt, one russet fox ear angling back a fraction while his gaze fixed with sudden, admirable devotion on a knot in the ceiling timber.
+
+At the foot of the stairs, Eris rested one black-gloved hand on the scarred pine newel post. Through the stair-gap ten seconds earlier he had seen his brother's bare hands ease off her back by the hearth, porridge steam and seventh-son cedar wrapped straight around her while she kept her shoulder turned from the landing; the dry, scalding snap of it behind his breastbone was already buried under six inches of winter glass.
+
+Lucien recovered first, setting the bowl onto the stone mantel and shaking his head quickly. "Aurelie, the wind up on the White Stair drops twenty below before mid-morning. Even with a fleece pad on Brille, inside an hour you won't feel your knees—"
+
+"Give her the mare, Caelum," Eris said from the bottom step.
+
+His voice was level, conversational, and cut across the quieted room without lifting half a tone.
+
+Lucien turned sharply toward the stairs. "Eris, she was shaking hard enough to rattle the spoon five minutes ago. Six leagues in an open saddle in high-pass frost—"
+
+"The lady was quite clear about what she wants between her legs this morning, brother," Eris replied evenly, drawing his left riding cuff smooth over his wrist while his smoked-topaz eyes rested flat and unhurried on the pink high across Aurelie's cheekbones. Not the ghost of a smile touched his mouth. "And Brille's back has the distinct virtue of being hers to manage. Put a double wolf-pelt over her hunting saddle. If her fingers freeze off the reins before noon, she knows where the coach door is—and how to ask for it."
+
+He did not wait for Lucien's answer, pushing open the heavy oak door into the blinding snow-glare of the courtyard.
+
+Outside, the storm had scoured the sky down to hard, aching cobalt. Below the eaves—where an ostler had swept a glittering drift of upstairs diamond-glass into the trodden straw—the black-lacquered *berline* stood hitched to its steaming four-horse team, iron-shod ash sleigh-runners pinned beneath the undercarriage. Out of the uncollapsed stable doors stepped Brille, blowing two long plumes of white vapour into the sub-zero sun, her copper-bay coat gleaming under a thick sheepskin saddle-pad and her dark ears pricking straight toward Aurelie the instant she cleared the stone lintel.
+
+While Lucien moved to Brille's stirrup with a tightly banked scowl toward the head of the column, Caelum walked his dapple-grey gelding alongside Eris's massive black stallion near the north gatepost—close enough across the crisp, sound-carrying snow for both Aurelie and Lucien to catch every low word.
+
+"Keeper's pot-boy is missing," Caelum murmured, eyes narrowed against the glare up the northern gorge. "Sixteen. Slept in the hay-loft over the threshing bay. So is the house's fastest grey mountain pony."
+
+Eris swung up into the black stallion's saddle in one fluid motion and gathered the dark leather reins. "How old?"
+
+"Three hours, give or take," Caelum said quietly, nodding toward a shallow trough of wind-filled hoof-prints cutting past the buried milestone beyond the gate. "Left while you were still up on the stable ridge. Single unshod pony, heading straight up the Winter trace."
+
+For two heartbeats Eris looked north toward the jagged white notch of the border peaks, the hairline glass-nick high on his right cheekbone frozen dry in the razor wind.
+
+"Put two lengths ahead of the fore-team on the upper switchbacks," Eris told Caelum quietly, turning the stallion's shoulder out through the gate. "Watch the ridge-glare, not the road."
+
+***
+
+Two hours north of *The Rime-Horn*, the timberline died behind them.
+
+The road narrowed into the White Stair: a twelve-foot shelf of wind-planed granite hacked into the sheer flank of the border peaks, walled on the left by overhanging blue glacier-ice and falling away on the right in an unfenced four-hundred-foot drop of frozen scree and black gorge shadow. Up in the wind-tunnel between the summits, the cold bit like bare steel; rime silvered Brille's breastplate and stiffened wool and fur alike, though the blood-bay mare moved steady and hot-flanked beneath her sheepskin saddle, winter iron calks ringing sharp on the packed crust.
+
+Ahead, the four carriage draughts leaned hard into their breast-collars to haul the *berline* around the tight third switchback, sleigh-runners hissing over wind-slab.
+
+Halfway through the turn, the rear runner dropped off packed snow onto a buried rib of blue-black glacier ice.
+
+*CRACK.*
+
+The gunshot snap of cold-brittle wrought iron slammed off both rock walls of the gorge at once.
+
+Beneath the *berline*'s rear boot, the heavy forged axle-tree sheared clean through at the hub-collar. Two tons of lacquered oak and iron-banded trunks lurched violently toward the cliff-edge with a shriek of twisted runner-straps; the broken rear corner crashed down onto the granite shelf scarce four feet from the drop, slewing the wheel-horses sideways in a tangle of kicking iron hooves and screaming leather.
+
+"Hold the near-wheeler!" Caelum barked, already out of his dapple-grey's saddle and diving for the plunging lead-bar while two Ashgrove outriders and Lucien vaulted down into the churned snow to haul the panicked team inward from the brink.
+
+Inside thirty seconds they had the four heaving draught-horses backed flat against the safe ice-wall and wooden chocks hammered under the front runners. Loose snow-dust drifted out over the four-hundred-foot void into thin blue air.
+
+Caelum straightened from beneath the canted rear transom, brushing powdered rime off his knee. In his palm lay a jagged crescent of sheared grey iron, glittering and crystalline across the fracture from the deep frost.
+
+"Rear axle-tree's snapped clean through at the collar," Caelum reported flatly. "Runner-truss bent under with it."
+
+At the near-wheeler's foaming bridle, Lucien blew out a white plume, frost thick in his copper lashes as he looked back at the crippled carriage. "If we pull the bolts and sister the shaft with the spare ash pole, Eris, your fire can forge-weld the collar back together. Pitch a wind-cloth under that overhang till the iron tempers slowly, and we're rolling again by tomorrow's first light."
+
+Seated motionless on his black stallion six paces up the shelf, Eris looked once at the sheared iron in Caelum's hand, then up toward the blinding white notch at the crown of the pass.
+
+"A stable-boy left the post-house five hours ahead of us on a fast pony," Eris said over the wind, calm as if they were standing on an Ashgrove gravel sweep. "Camp on this ledge running a high-furnace forge until dawn, brother, and we'll be explaining an Autumn smoke-plume to twenty Winter border-bows before breakfast."
+
+Lucien's scarred jaw tightened. "Leave the coach here and we lose every warded wall and half the baggage, with forty miles of open glacier ahead before Frost-Hollow—"
+
+"Pull the linchpins, Caelum," Eris cut across him without raising his voice, backing the black stallion half a pace clear of the baggage boot. "Cut the four draughts out of the traces and rig them with the spare pack-pads. Once they're clear, pry the empty box over the lip so it doesn't cork the road behind us. Whatever doesn't strap onto four pack-backs in ten minutes goes into the gorge with it."
+
+Caelum didn't argue by so much as an eyelash; his hunting knife was already bare, slicing clean through the frozen trace-tugs while the guard-sergeant wrenched open the canted rear trunk-boot.
+
+Only then did Eris turn his head in the saddle, his winter-gold eyes sliding across the narrow, wind-scoured ledge to rest on Aurelie astride Brille.
+
+"Congratulations, Lilly," Eris said evenly over the hiss of spindrift, already turning his stallion's shoulder toward the unhitched draught-team. "You got your wish. No more cargo box between here and Kallias's gates—just forty miles of open saddle, and whatever fits behind a cantle. Best tell Caelum inside ten minutes which half of your trunks you don't mind feeding to the ravine."
