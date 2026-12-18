@@ -559,3 +559,70 @@ Out on the stair-landing, a hurried boot scuffed the boards; an outrider's knuck
 Eris did not cross to the latch, and he did not pick up her boots where she had left them by the bedstead. His gaze flicked once from her stockinged feet on the freezing pine boards to the sleep-tangled spill of chestnut hair over her wool shoulder, then turned deliberately back toward the bright frosted pane, giving her only his profile.
 
 "Put your boots on and pin your hair," he said to the glass. "If you're waiting for me to excuse myself onto the landing like my youngest brother while you find your coat, you'll freeze where you stand. Seventeen minutes, Lilly."
+
+
+## T80 — Ruby (18 Dec 01:54 CET)
+
+"I— you—!"
+Aurelie clenched her hands into fists and she could feel her body vibrating with barely leashed fury. She felt as if something in her swelled and grew and filled every muscle and vein and pore.
+{Little One, I'm not sure what you're doing, but I suggest you stop,} Prince's voice came to her mildly alarmed and muffled but the thud of her heart and rush of blood in her ears.
+She wanted him gone. She wanted that satisfied little smirk gone from his face. She wanted Eris Vanserra somewhere far, far away. 
+"Go —"
+Aurelie felt that *thing* in her push against her body as if it was physically too small to contain it.
+" — to —"
+She imagined herself pushing Eris through that window into whatever laid beyond — a ravine or a chasm, because she forgot it was just a courtyard —  and him falling to his death. She could feel her hands pushing on something and she moved them up on instinct, and *pushing*.
+" — HELL!"
+Aurelie yelled, pushing Eris with both hands, her eyes squeezed shut. Only, Eris was still on the other side of the bed, so her hands met air. And then, whatever was bubbling in her so readily, spilled over and into her hands in a shockwave that threw Eris on the window, shattered the glass and shook the mortar and brick in the wall behind him.
+
+[OOC: FYI, it's not a new idea. I've had Prince's magic slowly leaking to Aurelie written in the Dragon lore a while back, there just wasn't any good moment and she kept wearing the faebane bracelets around Ashgrove so it was stumped over there. The mechanics of it are similar to Eragon / Fourth Wing where now it's mostly bursts or very small 'lesser magic' things but she can learn to control the smaller lesser magic and once he imbues her on purpose later she gets her 'signet' ^^ ]
+
+
+## T80 — Vesper (Eris — Cracked Mortar, Scorched Lead & Fourteen Minutes)
+
+Eris had no ward up against her. Five hundred years of High Fae instinct knew every threat in a room by its scent and thread, and the girl across the bed was nineteen, mortal, and twelve feet away.
+
+The air between them did not burn or flash. It compressed—thick and deafening as a cathedral bell struck from the inside—and hit him square across the ribs before he had turned half an inch from the pane.
+
+His shoulder blades slammed backward into the brick window-embrasure hard enough to drive the breath against his teeth. Behind his head, the frosted diamond-glass blew outward in one bright, violent spray; lead cames tore shrieking from their frame, old lime-mortar cracked in a white fan up the brickwork behind his shoulders, and a spinning triangle of broken pane clipped high across his right cheekbone on its way into the sun.
+
+For two heartbeats, the eaves-chamber held nothing but white grit drifting down through a sudden gale of sub-zero mountain air—and then, two stories below, the musical crash of glass hitting cleared cobblestones, horses rearing hard in their iron traces, and men shouting across the yard.
+
+Slowly, Eris drew his shoulders half an inch off the cracked brick.
+
+Powdered mortar slid down the dark wool of his coat. High on his cheekbone, a hairline razor-nick welled a single bright bead of red against the winter-pale line of his skin. He did not touch it, and he did not drop into a crouch.
+
+His smoked-topaz eyes were fixed across the rumpled bed on Aurelie's raised, empty hands—and on the bare pale wrists beneath them, four days stripped of Ashgrove's faebane.
+
+That had not been Cauldron magic. Five centuries of Fae nerve-endings knew the difference on impact: no court thread, no spell-weave, just raw, pre-Treaty mass with the exact crushing weight of the white beast miles north in the rocks—spilled straight through a human girl's palms. An ice-cold ledger line wrote itself instantly behind his eyes, chased by something much darker and hotter in his blood that he throttled before it could draw a single breath: the ink on her arm had choked *hate*, and her answer had been to try to put him through a second-story wall.
+
+Down in the taproom stairwell, heavy boots hit the bottom treads at a dead sprint—two pairs, taking the wood three steps at a time.
+
+Eris did not look away from her yet. With complete, unhurried deliberation, he reached one gloved hand back to the splintered pine mullion beside his ear and let a single sharp tongue of white-gold Autumn heat lick across the torn wood and twisted lead. Frosted timber blackened with a snap; woodsmoke and the acrid unmistakable reek of *his* fire rolled straight across the icy draft.
+
+Only then did he walk four unhurried paces to the oak door, catching the heavy panel on his booted toe an instant before Lucien wrenched the iron latch up from the landing.
+
+The door checked at a six-inch wedge, Eris's mortar-dusted shoulder filling every inch of the sightline into the room.
+
+"What the hell did you just do?" Lucien demanded on the top step, breathless, his bare hand half-closed on his belt-knife as the freezing cross-draft and the smell of scorched pine hit his face. His russet eye cut sharply to the bead of blood on Eris's cheek. "Aurelie—"
+
+"Frozen casement," Eris said flatly into the gap, not yielding half an inch of the threshold. "Gave way when the frost let go. Tell the ostler to put a glazier on the reckoning—and take yourself back to the traces. She's dressing, brother, unless your manners died on the way downstairs."
+
+One step below Lucien on the narrow stair, Caelum halted. His russet fox ears angled forward a fraction; his quiet eyes went once, very briefly, to the white dust of crushed brick-mortar clinging to the *back* of Eris's charcoal shoulder, then dropped without a flicker of expression. He laid two fingers lightly against Lucien's sleeve.
+
+"Team's tangled in the fore-traces, Lucien," Caelum said evenly. "Come on."
+
+Lucien's scarred jaw worked once, furious, before Eris shut the oak panel cleanly in his face and dropped the iron bar-latch back into its keep.
+
+He did not cross the room toward her. Walking past the foot of the bed without sparing her side of the floor a glance, Eris stepped over to the high-backed pine settle beside the dead grate—out of the worst of the freezing wind pouring through the empty window frame—brushed a flake of white mortar off his cuff, and sat down.
+
+Only once he was seated did he touch one black-gloved knuckle to his cheekbone, glancing mildly at the thin dark streak of his own blood on the calfskin before resting his forearm over his knee.
+
+"Two stories onto packed cobbles and stable straw," Eris remarked to the leather. "Not a ravine. If you intend to kill me before breakfast, Lilly, look out the window first."
+
+His winter-gold eyes lifted across the cold room, hard and level as cut amber.
+
+"Lucien thinks my temper took that pane out. So do twenty men in the yard. Keep your mouth shut downstairs and let them keep thinking it—unless you'd like every spy between here and Kallias's gates asking how a human girl threw an Heir of Autumn into brickwork without touching him, and faebane iron bolted back onto your wrists before noon."
+
+Reaching inside the breast of his coat, he drew out the folded slip of the post-house reckoning, flicked it open in one gloved hand while the snow-wind stirred the dark red hair at his collar, and dropped his gaze to the figures.
+
+"Your boots are still by the bedpost," Eris said without looking up, "and the room isn't getting warmer now that you've redecorated it. Fourteen minutes."
