@@ -459,3 +459,54 @@ The latch dropped. His boots went down the stair.
 Eris did not get up. He sat as he had sat all night, coat buttoned and gloves on, and listened to the breathing in the bed. It was coming up shallow now. She was nearly awake.
 
 He began to count.
+
+
+## T78 — Ruby (18 Dec 01:18 CET)
+
+Aurelie started surfacing when she felt a sudden cold and then warmth but another texture of it. She wasn't even aware, but having Lucien close soothed her. It was the lack of his heat and heartbeat that pulled her from sleep.
+She opened her eyes, and blinked. The room was dim, even though sun shone outside — it had only one small window to let the sunlight in.
+"Lucien?"
+She asked, not moving a muscle, dreading the moment when she'd have to pull away the covers and face the cold.
+{Someone's been pretty snug with a Vanserra tonight.} Prince commented somewhat snarkily.
+{Someone's apparently missed breakfast.} She sent back through the bond.
+
+
+## T78 — Vesper (Eris — Ninety-Four Seconds, Cold Calfskin & Past One-Thirty)
+
+"Downstairs," Eris said.
+
+His voice came from the dim corner by the dead grate, level and unhurried, without a trace of sleep in it.
+
+For three seconds after she spoke his brother's name, nothing in the eaves-chamber had stirred—not the grey ash on the hearthstone, not her travel gown stiffened cold across the back of the settle, not the single narrow shaft of morning snow-glare slanting through the small window onto the boards.
+
+*Lucien.*
+
+First word out of her mouth. Still curled in the warm hollow his brother had left in the mattress, wolf-pelts drawn up to her chin, calling for him in a soft, half-woken murmur as if she expected an ungloved hand to answer. Something ugly and scalding kicked once behind Eris's breastbone. He despised it on impact and locked it down under five centuries of Forest House iron. Not a flicker of it reached his face, and beneath his right cuff his side of the bargain mark stayed shut as cold slate.
+
+"Ninety-four seconds ago," he added from the far end of the bench. "Something about sleigh-runners."
+
+In the quiet under the rafters, he heard the exact instant her heartbeat registered who was in the room. The slow, sleep-warm rhythm beneath the wolf-pelts stumbled once and bolted.
+
+Eris uncrossed one boot from the other and stood.
+
+His charcoal riding coat was still buttoned to the throat, stiff at the cuffs where last night's meltwater had dried on the wool; two paces inside the door, a thin wafer of white ice still glazed the pine board where he had first stopped at ten past two. He crossed the fourteen-foot chamber in three unhurried strides and halted beside the carved bedpost, looking down into the nest of dark grey pelts that still smelled faintly of seventh-son cedar and woodsmoke.
+
+He did not pull back the furs. He did not spare a spark of Autumn heat for the chill in the air.
+
+Slowly, he reached down and laid the flat of one gloved thumb against the bare side of her throat, just beneath the angle of her jaw.
+
+The dark calfskin was cold as cellar stone from four hours in an unheated room. Beneath the dead grain of the leather, her carotid slammed fast and hard—once, twice, climbing while he counted. Inside the glove, his own palm remembered the thin Autumn velvet over her belly in the coach an hour south of this pass; he gave the memory nothing and kept the leather light as a scale-weight against her pulse.
+
+"Four hours, Lilly," Eris murmured, conversational as an auditor reading back a column of figures. "I sat on that bench for four hours and listened to your heart beat against my brother's chest. Sixty-eight beats a minute. Steady as a village church clock."
+
+He slid the cold black leather half an inch lower along the bare line of her throat, letting her feel her own pulse hammering straight into the seam of his thumb.
+
+"He had quite a bit to say at two in the morning about how little fire it took," Eris went on quietly. "Told me all you needed to go straight to sleep in his arms was a pair of hands without gloves. Yet he's been down those stairs less than two minutes, I haven't used a spark of magic, I haven't taken the leather off—and you're already past one-thirty."
+
+His smoked-topaz eyes dropped for half a beat toward the mound of wolf-pelt covering her left forearm, then came back to hers, cool and faintly contemptuous.
+
+"Shall I call him back up here so you can explain the arithmetic to him?" Eris asked softly. "Or would you like to wake the ink on your arm and try telling me to my face that your heart is only racing because you're afraid of me?"
+
+He did not linger on her skin for the answer. After three measured beats, Eris lifted his gloved thumb cleanly from her throat, stepped back out of reach toward the small window, and stood with both dark-gloved hands resting loosely at his belt while the bright snow-glare from the yard cut across one side of his jaw.
+
+"The runners go under the coach in twenty minutes," he said, looking down into the cleared courtyard beneath the stable roofs he had burned bare in the dark. "Get out of my brother's dent in the mattress before Caelum sends up for the bags."
