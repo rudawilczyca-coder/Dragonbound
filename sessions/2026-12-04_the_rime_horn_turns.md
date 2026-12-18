@@ -875,3 +875,63 @@ Not a drop of water ran off it. Right in the middle of the warm, dripping thaw-w
 Above them, the jagged white ridges framing the notch stood empty and blinding against the sky.
 
 And sixty yards back down the wet granite chute, echoing around the lower rock buttress right on the tenth minute, came the steady, unhurried clink of iron horse-calks and loaded pack-rings clearing the bend—Eris's black stallion rounding the corner first at a measured walk, his winter-gold eyes lifting immediately past both their saddles to the blue-ice quarrel smoking in the tree.
+
+
+## T84 — Ruby (18 Dec 21:38 CET)
+
+She halted Brille a second before Lucien's hand would have done it for her. The mare neighed and trotted in place, swinging her rear slightly to the sides but stopped.
+{Prince?}
+That was her first thought. It was always her first thought, from the moment she woke up to the second she fell asleep.
+{I'm here Little One. Sky's clear. Do you need me?}
+{No, stay away.}
+{Just so you're aware, I'll have to fly through the same pass you're clearing. The peaks on both sides are to high and steep. So I will stay back, but I'll be close.}
+He didn't say anything more, and before Aurelie could reply, she could feel the bond in his side going quiet as if the dragon needed focus.
+She glanced over her shoulder at Eris.
+{What is—?} She never finished the sentence.
+
+
+## T84 — Vesper (Clock 1 Filled 4/4 — The Sky-Weir, The Sheared Cornice & White-Gold Steam on the White Stair)
+
+High up on the western crag, an iron ward-spike rang once against frozen granite—sharp and bright as an anvil struck in thin air.
+
+No horn blew. Nobody shouted for a toll or a name.
+
+Sixty yards south, directly above the lower rock buttress Eris's stallion had just cleared, the sweating blue seam of the glacier overhang split with a report like cannon-fire. Twenty tons of melt-greased ice cornice sheared loose from the mountain flank at once and dropped straight onto the rear switchback.
+
+The whole granite shelf shuddered underfoot. Behind Caelum and the pack-string, a wall of jagged blue glacier slammed down across the twelve-foot ledge, burying the southern trail from cliff to brink under a twenty-foot dam of shattered ice. Caught at the tail of the file, the fourth pack-draught—loaded with the camp-canvas and ration sacks—took the sliding edge across its hindquarters; iron calks shrieked once on wet stone before horse, harness, and baggage pitched backward over the eastern lip into the four-hundred-foot gorge.
+
+In the exact same heartbeat, the blinding snow-glare along both ridges above the notch tore open.
+
+From hidden firing-pits cut behind the East and West crests, twin torsion-arms slammed home with the flat, heavy *thwack-crack* of siege timber.
+
+Beside Brille, Lucien's Dawn-crystal eye clicked rapidly—*tick-tick-tick*—tracking the white streak dropping out of the eastern sun a fraction of a second before mortal sight could separate it from the sky. He wrenched his chestnut courser hard left across Brille's exposed outer flank and flung his bare left forearm overhead.
+
+A curved shield of copper-gold flame snapped open two feet above their saddles in the same instant a four-foot ballista javelin of solid blue glacier-ice hammered dead center into the ward.
+
+The shaft detonated like an exploding chandelier. Concussive frost-spray drove Lucien deep into his stirrups, peppering his russet cloak with smoking splinters and slicing a bright red line open across his scarred left cheek; beneath him, his panicked courser reared hard on the slushy brink, one iron-shod hind hoof kicking loose black slate straight out over four hundred feet of empty air before coming down trembling on the stone.
+
+Sixty yards back down the chute, a raking cross-volley of smaller, silent ice-quarrels hissed down off the western crag through the white dust of the rockfall.
+
+Throwing his dapple-grey sideways against the wet inner granite to keep the terrified lead pack-horse—Aurelie's cedar velvet case strapped tight across its pad—from bolting over the precipice, Caelum jerked violently in the saddle. A heavy blue-ice bolt punched clean through the thick muscle of his left bow-arm just below the shoulder, sub-zero vapour smoking off blood-soaked wool. His unstrung longbow clattered into the slush; his russet fox ears pinned flat to his skull without a sound escaping his teeth as his right hand whipped a hunting knife free and slashed the snapped trace-rope still dragging toward the drop.
+
+Ahead of him, Eris's black stallion reared once against the roar of the collapsed glacier, eyes rolling white, and hit the slush nailed straight under Eris's knees.
+
+Eris did not look back at the buried road, and he did not draw steel.
+
+Catching the middle finger of his right calfskin glove between his teeth, he stripped his right hand bare.
+
+Three more razor-vaned ice quarrels dropped whistling out of the western glare into the bottled chute. Eris raised two bare fingers—and thirty feet above the trail, the air did not flare orange; it went soundless, blinding white-gold. All three ice-bolts vanished mid-flight in sharp cracks of expanding vapour, turning instant melt into a roaring, superheated curtain of white steam that boiled up the wet cliff face and swallowed the western crossbows' sightline down into the rock-cut.
+
+Through the rising scald of fog and screaming horses, Eris's winter-gold eyes hadn't wasted half a second on the vanished road south. They had hit two things in the same instant: the copper-bay mare pinned ten paces short of the notch beside his brother's bleeding shield—and, twenty feet above the treaty cairn, lit stark for one heartbeat by the white-gold flash of his own fire, **three heavy frost-iron chain-nets** stretched taut from crag to crag across the narrow V of the sky, weighted with barbed blue-ice grapnels.
+
+*Not outlaws, and not a border parley. A dragon-weir—strung across the only pass low enough between the peaks, waiting invisible against the glare for forty feet of white wings to thread the funnel.* Beneath his wet cuff, his side of the script stayed locked as cold iron while sixty yards of slick granite separated his saddle from hers; the black, venomous spike of being herded into another man's kill-box pared his voice down to bare steel.
+
+High above the boiling steam-bank, heavy iron ratchet-pawls began clacking fast on both ridges—*clack-clack-clack-clack*—hidden Winter crews already winching the twin torsion-ballistae back toward full draw while pale, frost-cloaked figures shifted along the high eastern snow-lip with weighted harpoon-spears.
+
+Right at Brille's stirrup, Lucien hauled his shaking chestnut a foot back off the crumbling gorge-edge with one bleeding hand, his bronze eye blazing bright Dawn-gold as it tilted straight up at the netted sky-gap ahead.
+
+"Sky-chains!" Lucien shouted over the hiss of boiling meltwater, blood running hot down his scarred jaw while he held his wavering flame-ward slanted above both their heads. "Across the top of the notch—they've netted the pass for him!"
+
+Up the sixty-yard chute through the swirling white steam came the hard, driving ring of iron calks at a plunging canter—Eris forcing the black stallion straight up the wet granite shelf with the reins in his gloved left fist and pale gold heat smoking off his bare right knuckles, wounded Caelum and the four outriders driving the three surviving pack-horses tight against the rock wall behind him.
+
+"Road back is buried, Lilly!" Eris's voice cut flat and lethal up the corridor through the clacking windlasses overhead. "Turn your beast back before he hits that iron, or Winter drops him into the gorge—and put that mare over the cairn!"
