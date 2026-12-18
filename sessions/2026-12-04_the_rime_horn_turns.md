@@ -510,3 +510,52 @@ His smoked-topaz eyes dropped for half a beat toward the mound of wolf-pelt cove
 He did not linger on her skin for the answer. After three measured beats, Eris lifted his gloved thumb cleanly from her throat, stepped back out of reach toward the small window, and stood with both dark-gloved hands resting loosely at his belt while the bright snow-glare from the yard cut across one side of his jaw.
 
 "The runners go under the coach in twenty minutes," he said, looking down into the cleared courtyard beneath the stable roofs he had burned bare in the dark. "Get out of my brother's dent in the mattress before Caelum sends up for the bags."
+
+
+## T79 — Ruby (18 Dec 01:35 CET)
+
+She wanted to push his hand away.
+She wanted him to squeeze.
+And that second urge was what made her pulse spike so much, so Aurelie had not issue in replying.
+"Afraid? Of you?"
+She sat up, the anger rising in her throat helping in ignoring the bit of cold as the furs slid from her arms to her lap. Goosebumps broke on her arms, but she didn't seem to notice.
+"You're really blind, aren't you? What should I be afraid *of*? That you'd **not** touch me? Good riddance, apparently there's males in this world more than happy to fill in that gap. That you'll humiliate me? Please, you tried that for a month and where did that get you?"
+She threw away the rest of the covers and got out of bed on the other side of it than where Eris stood next to the window.
+"I loathe you. I despise you. I h—"
+A flash of light on her bare arm and her mouth clamped on her own. Apparently, whatever she felt for him, it couldn't be categorized as *'hate'* anymore.
+"You watched your father murder someone your brother loved. So don't tell me where my pulse goes the moment I see you, because it certainly is not fear."
+
+
+## T79 — Vesper (Eris — The Four-Letter Word, Ten Paces Off & Seventeen Minutes)
+
+In the dimness on the far side of the bed, the molten gold-red flare lit her bare forearm like a struck match and died.
+
+Beneath Eris's right cuff, hidden under dark wool and linen, his own mirrored script answered with a single hot, silent throb against his skin—the shared accord waking to enforce its law.
+
+For half a heartbeat, Eris's gloved hands went dead still at his belt.
+
+*I loathe you. I despise you. I h—*
+
+Loathe had passed. Despise had passed. And the third word—the one clean, reliable currency Eris Vanserra had banked on from every brother, courtier, and hostage for five hundred years—had just been ruled a lie by Autumn's own blood-and-fire ink. It did not land in him like triumph. It landed like a stair missing in the dark: one sharp, cold jolt behind his ribs at a column of figures refusing to add up, chased half a second later by the ugly, black-blooded heat of *males in this world more than happy to fill in that gap*. Under the dark calfskin, his fingers tightened once against his belt buckle hard enough to creak the leather before he forced them slack.
+
+Not a breath of either reached his face. He did not move from the window, letting the wide width of the rumpled feather-bed sit squarely between them.
+
+"I did," Eris said.
+
+Quiet. Flat. Not a syllable of context, and not an inch of defense.
+
+"Ten paces off. Clear morning. Didn't move a boot."
+
+His smoked-topaz eyes dropped unhurriedly to her bare left forearm—where goosebumps stood sharp across her pale skin around the darkened swirl of script—and rose back to her mouth.
+
+"You heard every word of that in the carriage yesterday, Lilly. You went to sleep on it against my brother's shirt. And three seconds ago, standing there with his version fresh on your tongue, the ink on your arm still choked on a four-letter word."
+
+A thin, humorless slant touched one corner of his mouth, all edge and no warmth.
+
+"As for where a month got me," Eris murmured, "it got me an honest piece of accounting. You just spent four hours wrapped around one of those obliging males, and your pulse never broke seventy. Keep testing the gap between here and Kallias's gates if it comforts you. Any High Fae within ten paces will smell the difference inside three minutes—just as Lucien did in a closed coach yesterday when my hand didn't even get past your velvet."
+
+Out on the stair-landing, a hurried boot scuffed the boards; an outrider's knuckles rapped once against the heavy oak panel—*"Fore-runners pinned, my Lord! Team's going in the traces!"*—before clattering back down toward the taproom.
+
+Eris did not cross to the latch, and he did not pick up her boots where she had left them by the bedstead. His gaze flicked once from her stockinged feet on the freezing pine boards to the sleep-tangled spill of chestnut hair over her wool shoulder, then turned deliberately back toward the bright frosted pane, giving her only his profile.
+
+"Put your boots on and pin your hair," he said to the glass. "If you're waiting for me to excuse myself onto the landing like my youngest brother while you find your coat, you'll freeze where you stand. Seventeen minutes, Lilly."
