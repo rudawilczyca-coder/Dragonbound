@@ -1085,3 +1085,319 @@ Watching the six-foot-four northern warlord down the bridge of his nose with pur
 His winter-gold eyes flicked upward for a single dry, unsparing beat toward the white-and-ice-blue shadow banking overhead with Aurelie slung horizontal in four taloned paws, then dropped back to Malakai across the drift.
 
 "Assuming he intends to set her down before she freezes to his claws."
+
+
+## T87 — Ruby (19 Dec 14:33 CET)
+
+Aurelie screamed again when one of the talons pierced her sking.
+{If you'd only went on my back...}
+{LET ME GO!}
+The dragon beat his wings and rose higher, circling over the scene. He needed to know that putting his human down was safer than keeping her up with him, and the sight of a snow bear almost his size didn't make him more sure of that. But he could feel her being in pain and knew something wasn't right with her body, more than just his talons drawing blood. 
+{They wanted to put a net over my wings, like I was a fish dragged out of the bay.}
+He stopped beating his wings and let both of them drop to the ground. He set Aurelie down as gently as she could, but she whimpered in pain and fell to her knees between his forepaws anyway.
+The dragon fixed his cat-like eyes on the Fae male in front of him. He didn't need Aurelie to translate. Instead, he took one step forward and swung his head straight in front of the male, opening his jaws and roaring, spit and the smell of carcass from two days ago landing squarely on Commander Malakai. He refused to become a murderer, but he was far from pleased. If Aurelie wasn't in so much pain, she'd have probably noticed that it was the same exact treatment Prince gave Eris after they killed the bog hounds. As it was, she was pressing her hand to her side, feeling that each new breath was more painful than the last.
+
+
+## T87 — Vesper (Commander Malakai, Eris & Lucien — The Kneeling Wolf, The Folded Pelt & The Price of Refusing the Spine)
+
+The blast of forty-foot lung-power flattened the loose powder for ten yards in a white ring around Malakai's boots.
+
+Thirty feet behind him, the iron-grey destrier sat back hard on its haunches with rolling eyes; all six white-cloaked ski-lancers dropped instinctively into half-crouches with steel lance-points twitching upward, and the hay-wain-sized white war-bear sank onto its massive elbows with an answering bass rumble vibrating deep in its throat.
+
+Malakai didn't give a quarter-inch of snow.
+
+He took the full gale square in the face—ink-black hair whipping straight back off his shaved temples, heavy charcoal mantle snapping like a mainsail in a squall, warm strings of dragon-spit and the thick, rank copper stench of two-day-old carrion plastering his dark beard and silver-studded gorget. His boots stayed rooted in the drift. Neither of his open, ungloved palms shifted a hair's-breadth toward his twin sword-hilts.
+
+Before a single ski-lancer could bring an iron shaft level, Malakai shot his left arm out sideways—two blunt fingers snapped flat toward the snow—freezing all six riders and the bristling white bear dead in their tracks.
+
+When the echo finished rolling off the glacier walls above the notch, the Winter commander opened his eyes. Slowly, he drew the back of one broad, wind-chapped wrist across his wet beard, sniffed once at his own sleeve, and let out a short, rough huff that lifted one corner of his mouth.
+
+"Two days dead, by the smell of it—and half-chewed," Malakai rumbled right into the heat still steaming off those jaws, not an ounce of courtly flinch in him. "We keep fresher venison than that down at the timber-line, sky-brother."
+
+Then—right in front of his own lancers, four shaken border pikemen, and two mounted sons of Autumn—the six-foot-four First Spear of Winter sank smoothly onto one armored knee in the deep powder.
+
+Bowing his dark head clear of the golden horns, he rested both empty, ungloved forearms open across his raised thigh in the ancient northern compact given only to sovereign beasts of the high ice.
+
+"Take the shout. You're owed it," Malakai said to the dragon first, plain as quarry-stone. "Three tons of chain hung over an open pass is a dog's welcome for wings of the old peaks. My sentries strung that weir for an Autumn fire-wyrm—nobody living under Kallias's roof has seen your coat outside the bone-halls in five hundred winters."
+
+Twenty paces back, high in the saddle of the black stallion, Eris had felt the talon go in before her scream ever reached the ground.
+
+Up in the sun-glare, a sharp, hot needle of mortal puncture had slammed straight against the shut iron door beneath his black calfskin cuff—and now, down in the trampled slush between those white-and-ice-blue forelegs, every shallow, hitched breath she pulled hit the back of that lock like a thumb pressed steadily into cracked glass.
+
+Worse was what sat directly in front of her.
+
+Eris watched six feet of northern warlord wipe two-day-old carcass spit off his beard—the exact point-blank benediction her beast had blown into Eris's face over dead bog-hounds in the hollow—and drop onto one knee in his own territory's snow with a crooked grin. Something ugly and scalding twisted behind Eris's breastbone, swift enough to make his gloved fingers tighten half an inch on the leather rein: first her oversized lizard bruised her ribs over granite and put his own claw through her skin because she refused his spine, and now Kallias's stray mastiff was kneeling six feet from her knees without asking leave. He strangled the heat stone-cold before a trace of it touched his mouth.
+
+Ten yards to the east, Lucien hit the slush out of his stirrup at a run, looping both sets of reins around a jutting granite horn. "Lilly—your side—"
+
+"Caelum first, Lucien," Eris cut across the snow.
+
+He didn't raise his voice, and he didn't move out of the saddle—both gloved hands resting at complete, unhurried leisure over the high black pommel. "That quarrel through his arm is Winter ice-craft. Pull the shaft before the frost-rot takes the joint, or my Master-at-Arms loses his bow-arm while you walk into forty feet of teeth that won't let you reach her anyway."
+
+Lucien checked hard mid-stride, snow spraying off his boots. His bronze mechanical eye clicked once toward the rock throat—where white rime was already creeping outward across Caelum's blood-soaked wool sleeve beneath pinned russet fox ears—and with a bitten-off curse under his breath, Lucien pivoted hard back toward the pack-horses.
+
+Out in front of the dragon's planted forepaws, Malakai lifted his head off the bow—and those pale glacier-blue eyes dropped past the white breast-scales straight onto Aurelie kneeling in the churned drift.
+
+Nothing of a courtier's leer touched his face, and nothing of an Autumn lord pricing an asset. A field commander's steady, unblinking read went straight to the pinched white line around her mouth, the shallow catch of her chest, and the dark mortal red seeping past her fingers onto wet cloth.
+
+Staying down on one knee so he neither crowded the dragon's guard nor towered over a hurt woman, Malakai lifted two slow, telegraphed fingers to the heavy silver buckle at his throat. Unclasping his dry charcoal wolf-fur mantle, he folded it once so no loose hem whipped in the wind and slid the thick fur bundle across the crusted snow to the outer edge of the white talons—well short of reaching between them.
+
+"That isn't just a talon-nick under your palm, lady," Malakai said directly to her—low and steady, bypassing Eris as though the heir of Autumn were another pine stump on the ridge. "You took bare stone under the ribs before he lifted you. Keep kneeling in pass-wind with wet wool freezing to blood and shock sets in fast. My watch-hold sits two miles down the northern trace—hot hearths, dry pelts, and a legion bone-setter who won't flinch if your companion takes the courtyard wall."
+
+Only then did Malakai's glacier-blue eyes cut upward past the dragon's white wing-joint toward Eris's saddle. "Your wheel-road south is under twenty tons of glacier, Vanserra, and she doesn't sit a horse down this grade with stove-in ribs. Either she rides his back, or I have my lancers lash a runner-sledge."
+
+Eris didn't spare the folded wolf-pelt on the snow so much as a downward glance.
+
+Sitting motionless against the white glare, he looked straight past the kneeling warlord's broad shoulder at Aurelie doubled between the massive forelegs—winter-gold eyes cold, dry, and unsparing on the blood darkening her fingers.
+
+"A cracked rib off the cairn slate, and a hole of your own dragon's making because you fought climbing onto his spine," Eris observed evenly across the drift, every syllable plain, certified truth under the iron beneath their sleeves. "Remarkable economy, Lilly. Four Winter pikemen walked out of an ambush without a scratch on them, and you managed to bleed on both sides of the border by yourself."
+
+His gaze shifted half an inch to Malakai—flat as counted silver. "Have two of your men bring the runner-sledge to the edge of the apron and step back from it, Commander. Whatever travels under my seal moves inside my sight, and your hands stay clear of her."
+
+Then those cold amber-gold eyes dropped back to Aurelie kneeling between the white forepaws, leaving the folded northern wolf-fur lying untouched in the snow three feet in front of her knees.
+
+"Take your hand off the wool long enough to see how badly he pierced you, Lilly," Eris said calmly from the saddle. "Screaming at your beast in mid-air doesn't mend broken bone—and either you let Winter bind your ribs onto a sledge for two miles, or you climb onto the back you just refused before a splintered rib punctures your lung in the slush."
+
+
+## T88 — Ruby (19 Dec 15:34 CET)
+
+Aurelie would have probably snapped back at Eris, if breathing wasn't something she needed to devote most of her focus to. She registered the furs and the males speaking at her and around her. 
+{You won't climb my back.}
+It was a statement, more than a question and her heart ached at the sound of regret in her dragon's voice. But even the thought of him taking off again made her want to vomit, and no assurances on the dragon's part would change that.
+For a moment all was silent between them, and the conversation went on around them.
+And then Prince looked at Malakai, pulled his long neck up and took two steps back, leaving Aurelie clear in front of him.
+He watched the male, and his tail swung slowly to the sides, raking up snow and sludge.
+{Tell him he can take you on his saddle. I won't have you ride that dumb beast and I won't have you be dragged on the ground like a kill.}
+Aurelie took a shaky inhale and exhale, letting go of her side and looking down. The cut was long but shallow, at least as far as she could tell. And it was not the cut that hurt her. She suspected she might have fractured or broken a rib when she fell from Brille.
+"He says — *a breath* — you can take — *a breath* — me — *two breaths* — in your saddle." She said, looking up into Malakai's blue eyes.
+
+
+## T88 — Vesper (Commander Malakai, Eris, Lucien & Caelum — The Wolf's Saddle, Stirrup to Stirrup & Stone Doorways Ahead)
+
+Nothing in Malakai's windburned face crowed at winning an argument over an Autumn lord's head.
+
+Still down on one armored knee in the trampled drift, the First Spear of Winter looked straight past Aurelie's wet shoulder first—meeting the glacier-azure cat-slit eyes towering above her while that golden tail-blade raked slow, warning arcs through the slush behind her heels. Malakai inclined his dark head once, deep and unhurried: a northern sky-warden taking custody of a charge under the watch of open blades.
+
+"On my shield, sky-brother," Malakai rumbled plainly. "Not a jar between here and the gate."
+
+Two low, sharp whistle-notes between his teeth brought the iron-grey destrier plodding calmly forward out of the lancers' line. When his nearest pike-sergeant took half a step in to hold the bridle, Malakai checked the soldier dead in his boots with one flat flick of his chin—*nobody's hands near her but the ones the dragon just cleared.* Three paces off the white-and-ice-blue flank, the war-trained mountain charger stopped in knee-deep powder; at a low northern word from Malakai's throat, the massive horse folded one iron-shod foreleg into the drift, bowing its tall sheepskin-lined war-saddle down to chest-height while the hay-wain-sized white bear padded silently around to the windward side, cutting the freezing pass-gust off Aurelie's soaked back like a wall of living fur.
+
+Malakai reached out, lifted the folded charcoal wolf-fur mantle off the snow, and shook the loose crystals clean of its hem.
+
+"Leave your ribs loose and don't pull breath to help me, lady," he told her low and steady before a finger came within reach of her wet wool. "Let me take all of the weight."
+
+He settled the thick, dry wolf-pelt wide across her shivering shoulders first—heavy enough to shut the mountain wind out at once, still holding the dry cedar-smoke and cold-iron warmth of his own frame, keeping the heavy silver clasps turned clear of her torn side. Then one broad, ungloved forearm slid smoothly beneath her knees and the other locked behind her upper back and unhurt shoulder, avoiding the bruised cage of her ribs altogether as he rose out of the snow in a single, unstrained lift.
+
+Stepping smoothly astride the bowed destrier without handing an ounce of her weight onto the pommel, Malakai brought the great horse upright underneath them in one long, rolling surge. He settled her sideways across his lap with her uninjured flank braced solid against the wool-padded leather over his breastplate and her hurt ribs turned outward—completely free of armor or saddle-horn—bundling the charcoal wolf-fur up to her chin while his right forearm curved behind her back and hip like an iron guard-rail so every heavy stride hit his body before a tremor of it could reach her chest.
+
+Twenty paces back by the rock throat, a sharp hiss of seared frost rose behind the pack-horses where Lucien snapped the fletching off the blue-ice quarrel, thawed the freezing rot out of Caelum's torn muscle with one grim press of Dawn-fire, and drew the shaft clean while Caelum kept his russet fox ears pinned flat without letting a single sound past his teeth.
+
+Out on the apron, Eris hadn't shifted an inch out of his saddle.
+
+He had watched forty feet of white scale step back to open the lane for Winter's butcher, and he had heard every broken breath she spent looking up into northern blue eyes to ask for another male's horse.
+
+*Five seconds after his direct order across the drift—and she wouldn't climb her own monster's spine, wouldn't touch a Winter sledge, and let Kallias's six-foot-four stray wrap her to the throat in his pelt and haul her across his thighs.* Beneath Eris's buttoned black calfskin cuff, the shut iron lock took the sudden drop of pass-wind off her skin as another male's dry fur closed around her neck; behind his breastbone, something ugly, black, and scalding surged hard enough to turn five yards of snowfield to boiling ash. His gloved fingers didn't tighten a hair's-breadth on the leather rein. Not a wisp of heat escaped the seam of his cuff.
+
+Touching one heel lightly to the black stallion's flank, Eris walked his mount forward across the churned slush at complete, unhurried leisure until his left stirrup drew dead level with the iron-grey destrier's massive shoulder.
+
+Gathering his heavy leather rein in his free left fist, Malakai met the Autumn heir's winter-gold stare flat across three feet of thin air—not an ounce of apology in him.
+
+"Her sky-brother gave the saddle, Vanserra," Malakai said evenly over the horses' steaming necks, his broad right arm holding its steady, unmoving cradle behind Aurelie's back. "And your seal doesn't splint fractured bone. Ride off my stirrup if you want her inside your sight."
+
+Eris didn't raise his voice a fraction, looking straight at the bare, scarred throat above Malakai's silver-studded gorget.
+
+"Your ridge-crews threw her off her mare, Commander, and you just put bare hands under Autumn's mark to carry the damage," Eris replied, every quiet syllable flat and cold as counted silver. "One bad stride between this cairn and your bone-setter's table, and Kallias answers for a breached envoy—after I collect the arm holding her."
+
+One corner of Malakai's dark beard shifted half an inch—immovable as quarry-granite. "Stand in line behind the dragon if I jar her, fire-blood."
+
+Eris's cold amber-gold eyes dropped six inches to Aurelie bundled deep inside the Winter warlord's charcoal wolf-fur—taking in the pale pinch around her mouth, the shallow, measured hitch of her ribs, and the heavy northern pelt covering the wet sleeve that hid his molten script.
+
+"Keep warm in the pelt, Lilly," Eris said softly, calm enough over the crunch of shifting hooves that the six white-cloaked ski-lancers wheeling into vanguard ten yards down the slope heard nothing sharper than travel courtesy—while every syllable landed between them as plain, certified truth. "Two miles down that trace the doorways narrow to mountain stone—and forty feet of wings don't fit inside a bone-setter's hall."
+
+He didn't wait on her breath, and he didn't look twice at the hand bracing her shoulder.
+
+Turning his chin straight down the blinding white descent as Malakai clicked his tongue once—setting the iron-grey charger into a smooth, ground-eating walk down the northern snow-trace with the great white bear loping windward off his boot and Lucien falling in behind with riderless Brille, blood-bound Caelum, and the three surviving pack-horses—Eris held the black stallion half a stride off Malakai's right stirrup, leaving the wide Winter drift and the open sky above them clear for her dragon.
+
+
+## T89 — Ruby (19 Dec 15:51 CET)
+
+Prince didn't fly. He could have, and a part of him wanted to, but his rider was right there and she was in pain and he'd first let his wings fall off his body than put that much distance between them.
+As Aurelie focused on every breath and whimpered quietly under the furs, the dragon gave horses a wide enough berth that he wouldn't spook the animals and then stalked forward on his paws, wings folded neatly to his sides. 
+
+They didn't speak a word through the road. Aurelie knew how much it hurt him to see her refuse to mount him. She also knew that while she wasn't afraid of Eris Vanserra, nothing scared her more than the prospect of plummeting to her death from the dragon's back. She knew he claimed he would've caught her. She also knew if he was wrong, there wouldn't be anyone left to say 'I told you so'.
+
+
+## T89 — Vesper (Commander Malakai, Eris, Maren & Lucien — The Blue Glacier Grave, Krag-Varden's Casement & The Shears at the Cuff)
+
+Not a voice broke the descent for the first mile and a half—only the rhythmic, muffled *crunch-creak* of iron shoes and saddle-leather dropping below the high wind-slab, and thirty yards out across the untrodden drift, the deep, heavy hush of four taloned paws ploughing chest-high Winter powder.
+
+Malakai held the iron-grey destrier to a dead-level mountain walk, taking every drop of the grade into his own spine and the iron bar of his right forearm so the sheepskin saddle barely rolled beneath Aurelie's hips. Windward of their stirrup, the great white bear broke the snow-crust shoulder-deep like a living plough; behind them, Lucien led lathered Brille ahead of blood-sleeved Caelum and the three surviving pack-horses.
+
+Half a mile above the first wind-twisted black spruces of the timber-line, the shockwave of the collapsed pass cornice twenty minutes back had sheared a fresh slab of snow-pack off an overhanging moraine bank directly beside the wide outer lane the dragon walked—stripping a twelve-foot face of ancient, glass-clear blue glacier ice bare to the sun.
+
+Locked four feet deep inside that translucent blue wall lay something the mountain had closed over long before the seven Courts had names.
+
+No longer from snout to tail-tip than a yearling mountain colt, a frost-pale wyrmling lay curled nose-to-flank inside the solid glacier like a moth in blue amber—small white-grey scales dulled to river-pearl, two short un-gilded horn-buds above shut lids, and slender feathered-and-membraned pinions tucked tight over a hollow little ribcage that had stopped drawing air centuries, perhaps millennia, ago. Not the massive gold-horned sovereign line stalking past it through the living snow, yet close enough in bone and feather to ache.
+
+Twenty yards ahead on the packed trace, a lead ski-lancer checked on his ash runners, lifting an iron-tipped pole to point toward the newly calved ice-face.
+
+Malakai didn't speak aloud over Aurelie's bent head. One sharp, silent slice of his left hand off the rein sent all six lancers swinging wide toward the inner rocks, leaving the exposed blue wall and the outer drift completely uncrowded beside the dragon's flank. As the destrier paced past on the lower road, Malakai touched two ungloved fingers briefly to his brow and outward toward the blue glacier glass—the wordless northern passing-mark for dead sky-kin—and rode on without breaking stride.
+
+Half a pace off Malakai's right stirrup, Eris caught both sights: the ancient dead thing sealed inside Winter's ice, and every small, bitten-back whimper muffled into another male's wolf-fur three feet from his knee.
+
+*Two miles of mountain grade, and forty feet of sky-predator was wading axle-deep slush on all fours like a kennel-mastiff rather than spread a pinion while she hurt.* Worse—sharper and uglier behind Eris's breastbone—was watching the infuriating geometry of what actually frightened her. She had bared her teeth into his face over Ashgrove mahogany, put cold steel against his ribs by a forest stream, and ridden straight under three tons of falling frost-iron without asking mercy—and what turned her white to the lips was twenty feet of empty air off her own monster's spine. Every shallow, hitched whimper she pressed into Malakai's charcoal pelt scraped straight across the shut iron lock beneath Eris's black glove like hot cinder dragged over raw skin. He kept his chin level down the spruce-line, winter-gold eyes carved from boredom, and gave the heat nowhere to live.
+
+Around a shoulder of black basalt and snow-laden pine, the trace turned between iron-banded stone piers into **Krag-Varden**.
+
+Built straight out of dark mountain granite to outlast avalanches, the watch-hold opened onto a broad, flagged outer ward ringed by flat-topped ramparts wide enough for war-bears and supply sledges, the cold air thick with pitch-pine smoke, mutton tallow, and clean iron. Up along the timber catwalks, twenty Winter garrison soldiers froze dead in their boots as forty feet of white-and-ice-blue scale stalked out of the spruce shadow behind their Commander's horse.
+
+Malakai barked two crisp northern orders before his destrier's hooves struck swept stone.
+
+"Clear the east parapet and bar the hound-pens! Halvard—a fresh elk-haunch out of the ice-vault onto clean stone by the well, and every bow in this ward stays unstrung!" His glacier-blue gaze cut straight to the low, thick-walled granite hall glowing with orange hearth-fire across the flags—its arched mountain-stone doorway **barely seven feet high and four feet wide**, exact to the inch of Eris's warning up on the Stair. "Unpin both storm-shutters on the infirmary casement—all the way back to the wall-hooks!"
+
+Beside that narrow stone lintel—where forty feet of folded wings couldn't have cleared the jamb by half—two troopers threw their shoulders against a six-foot-wide stone-mullioned window set low in the granite wall, heaving both heavy timber shutters wide and latching them flat against the outside masonry so the casement stood completely open at dragon-head height straight from the courtyard flags into the hearth-lit room.
+
+At a low word from Malakai, the iron-grey charger knelt onto one foreleg on the swept stone. Swinging down in one unstrained surge without jarring Aurelie's side, Malakai ducked his six-foot-four frame under the seven-foot granite arch and carried her out of the snow-glare into dry, resin-scented warmth.
+
+Five paces off a roaring stone hearth, a scarred, iron-braided Winter Fae healer in rolled linen sleeves—**Maren**, old enough to have stitched forty-nine winters of border steel without blinking—was already smoothing dry sheepskins across a wide pine table, an iron kettle steaming on the hob beside rolls of boiled linen and a pair of blunt steel shears. Just inside the door, Lucien eased Caelum down onto a timber bench for an orderly to bind the thawed hole through his left bow-arm, Caelum's pinned russet fox ears and sharp amber eyes tracking every boot in the room over his bloodied wool.
+
+Malakai set Aurelie gently down onto the sheepskins, wedging a rolled bolster behind her shoulders so her bruised ribs didn't flatten hard against pine, and tucked his charcoal wolf-fur mantle close around her unhurt side against the cold air pouring cleanly through the wide-open courtyard casement six feet from the table.
+
+"Those shutters stay pinned back to the stone, lady," Malakai told her in that low, unhurried rumble, resting two broad fingers lightly on the pine table-edge well clear of her ribs as Maren stepped up to inspect the blood-stiffened wool at her flank. "Your sky-brother can lay his chin right across that sill whenever he chooses—and Maren sets stove-in ribs cleaner than anyone north of the ice-wall. Speak up if anyone crowds your air."
+
+Three paces back by the hearth-jamb, Eris walked in last.
+
+He hadn't hurried dismounting in the ward, and he didn't cross to the table now. Unhooking the silver clasp of his snow-dusted travelling cloak at complete leisure, Eris leaned one shoulder lightly against the warm dressed granite beside the fire, black-gloved hands resting easily over one another while his cold winter-gold gaze settled flat on Malakai's broad back.
+
+"Your saddle-oath ended at the threshold, Commander," Eris said evenly across the hearth-light. "Step clear of the table and let your healer earn the horse you owe me."
+
+Malakai didn't move for a full beat.
+
+Looking slowly back over one scarred black pauldron, the First Spear of Winter met the Autumn heir's stare with pale glacier-blue eyes devoid of a single drop of court deference—then straightened deliberately to his full height and stepped half a pace back toward the open stone window-arch without leaving the room at all, folding both bare, windburned forearms loosely over his breastplate.
+
+"My hold, Vanserra," Malakai rumbled mildly. "I stand where I please in it."
+
+Beside the table, Maren lifted the blunt steel shears toward the soaked, blood-darkened hem of Aurelie's riding coat. "Easy breath now, girl. Wet wool freezes the flesh underneath—I'm slitting coat and bodice up the seams so we don't haul broken ribs over your head."
+
+Leaning against the warm hearth-stone, Eris didn't shift half an inch.
+
+His cold amber-gold eyes flicked once past Malakai's folded arms to the wide stone casement framed in Winter snow—where forty feet of white scale had just marched two miles on four paws through slush—and dropped, dry and unsparing, onto Aurelie's pale face against the sheepskins.
+
+"Two miles on four paws through axle-deep drift like a led hound," Eris observed softly over the crackle of spruce logs, every quiet syllable plain, certified truth under the iron beneath their sleeves, "because his rider will draw steel on an Autumn prince and stare down twenty tons of falling mountain, yet turns white at the prospect of sitting twenty feet off the snow on his spine."
+
+He tilted his chin a fraction toward the blunt iron shears poised at her hip—and the soaked left sleeve hiding his molten gold-red script from elbow to wrist with Kallias's First Spear standing five feet away.
+
+"Draw your own left arm out of the cuff before she takes the shears to your wool, Lilly," Eris added, calm as counted silver. "Unless you want half a Winter garrison reading my script up your skin while she binds what that fall cost you."
+
+
+## T90 — Ruby (19 Dec 16:21 CET)
+
+She did as Eris instructed her, because she was too tired to argue. She could feel Prince outside, quiet and motionless, uneasy with her pain. 
+"Thank you, for helping us, Sir." She said to Malakai, though every word cost her. "Can you make sure... Lord Vanserra's Master-at-Arms is taken care of as well?"
+
+
+## T90 — Vesper (Commander Malakai, Eris, Caelum & Maren — 'Malakai Does Fine', No Winter Credit & The Eighth Rib)
+
+By the hearth-jamb, her quiet compliance landed stranger than defiance.
+
+Eris had pitched the warning to draw teeth—half expecting the familiar flash of chestnut spite—and instead watched her silently work her left wrist back out of the sodden wool cuff and tuck the bare, scripted forearm out of sight beneath dark northern wolf-fur without sparing him a glance.
+
+For half an unguarded second, as Maren's blunt shears bit cleanly up the opposite seam of the soaked riding coat and peeled freezing, blood-darkened cloth back from pale mortal ribs bruised violet against the firelight, something cold and unwelcome caught behind Eris's breastbone—how little thickness lay between a human heart and mountain granite.
+
+Then she spent the breath she hadn't wasted on him looking straight up at Winter's warlord, calling the six-foot-four bastard *Sir*, and begging northern charity for Ashgrove's own Master-at-Arms three yards from Eris's boots.
+
+*As though Autumn left its soldiers bleeding on foreign floorboards unless she asked another male to play host.* Beneath his black calfskin glove, the shut iron lock went white-hot and vicious; his face by the fire didn't flicker by an eyelash.
+
+Across the floorboards on the low timber bench by the door, one of Caelum's pinned russet fox ears twitched forward half an inch.
+
+"The shaft's out and Lord Lucien burned the frost clean, Lilly," Caelum said evenly through set teeth as Lucien unbuckled a leather saddle-roll beside his knee. "Keep the air in your own chest before the healer takes a wrap to it."
+
+Five feet from the head of the pine table, Malakai had caught both things before the shear-blades finished parting her coat: the way she tucked her left arm blind under his pelt at Vanserra's word—*my script up your skin*, plain enough for any High Fae commander who knew what an Autumn blood-accord left on flesh—and the way she used three ragged, expensive breaths to check on a wounded Lesser Fae bowman at the door.
+
+Without unfolding his arms from his black breastplate, Malakai turned his chin two inches toward the young Winter orderly kneeling by the water-bucket. "Bryn. Hot pine-water to Lord Lucien's bench, dry fleece cloaks out to the four Autumn riders by the horse-trough, and see their mounts rubbed down alongside mine."
+
+"Keep your salve-kit closed while you're at it, trooper," Eris cut in smoothly from the hearth-stone, not lifting his shoulder off the warm granite. "Lucien carries Ashgrove balm in the second pack-pad. My household doesn't drink Winter's willow-bark on credit."
+
+By the bench, Lucien flashed his older brother one brief, tight look over Caelum's bloodied shoulder, bit back whatever sat on his tongue, and nodded once to the startled Winter lad. "Hot water and clean linen's plenty, boy. Much obliged."
+
+At the open casement arch, Malakai didn't dignify Eris's ledger-keeping with so much as an eye-shift. Instead, those pale glacier-blue eyes came straight back down to Aurelie propped against the sheepskins—and one corner of his trimmed dark beard softened a fraction.
+
+"Save 'Sir' for southern lords who count favors, lady," Malakai rumbled low enough to sit easy under the crackle of the spruce fire. "Malakai does fine under this roof."
+
+Outside the wide-pinned stone casement six feet away, cold blue snow-light framed the courtyard flags—clear air and zero iron between the examination table and the massive, motionless white-and-ice-blue presence waiting in the ward.
+
+Beside the table, Maren laid down the blunt shears, folded the wet wool back clear of Aurelie's right flank, and kept the dry wolf-pelt and loose linen chemise respectfully pulled over her left arm and chest. Dipping a clean cloth into the steaming kettle on the hob, the old border healer spoke flat and plain so every ear in the room—and outside the sill—heard what touched her skin.
+
+"Boiled snow-water, pine-resin, and wintergreen salve—nothing poppy-laced, nothing that dulls Fae or mortal blood." Her scarred, warm fingers pressed once, sure and unhesitating, along the bruised lower curve below the shallow four-inch talon-furrow, making the exact read in two seconds. "Claw only scored the surface—clean red, already clotting. Your eighth rib's got a greenstick crack from the stone, not turned inward toward the lung, thank the horse that carried you down."
+
+From the hearth, Eris watched those scarred fingers trace the dark violet bruise across her pale ribcage, winter-gold eyes cold as cut topaz. "Bind it firm enough to ride a runner-sledge at first light, healer. My envoy seal is due at Kallias's winter palace before mid-week, and we aren't keeping court in a pass barrack."
+
+Maren didn't even glance up from sliding a wide, double-folded band of warm boiled linen smoothly beneath Aurelie's back. "Put her on a sledge at first light if you fancy burying her by noon, fire-blood. Two nights flat or that crack shears through into the pleura—now hold your tongue while I set the wrap."
+
+Malakai shifted one unhurried step closer to the head of the pine table—staying clear of Maren's elbows and leaving the window-lane to the courtyard wide open, while resting one broad, scarred, ungloved wrist flat on the timber corner within easy reach of Aurelie's hand.
+
+"Kallias already has a hawk flying down-valley with word of who crossed the Stair, Vanserra," Malakai said evenly without looking up from the table. "Nobody rides out of Krag-Varden tonight in dark snow with broken bone."
+
+Maren gathered both heavy linen tails in her calloused fists, bracing one hip against the table-rail.
+
+"First cinch bites hard for three heartbeats, child, then the rib stops grinding," the healer warned gently. "Empty every drop of air out of your lungs on three—and hang onto the pine or the Commander's wrist so you don't twist."
+
+"One," Maren counted steadily over the hiss of the hearth. "Two—"
+
+Malakai's glacier-blue eyes stayed level and quiet on Aurelie's face, his heavy forearm rooted like quarry-stone on the wood beside her shoulder. "Out slow through your teeth, lady. I've got the table."
+
+
+## T91 — Ruby (19 Dec 16:48 CET)
+
+She saw how Eris stopped the help. Still, Aurelie muttered a quiet 'thank you' as Maren was working on examining her wounds.  She did not like the sound of stalling their journey, but what she liked even less was the prospect of being dead by noon next day. And yet, Eris wanted to out her through that, before the healer interviened. He stopped when she threatened death, but Aurelie was well aware that the prospect if her suffering the road with a broken rib made no impression in him at all. She didn't know why it stung. She still loathed him and still would gladly put a blade between *his* ribs.
+Maren telling her to exhale and grab something pulled her out if her thoughts. Aurelie chose the wrist and fixed her eyes on the ceiling exhaling. 
+She couldn't whine it scream with no air in her lungs. She wouldn't have done it anyway. She clenched her teeth and gripped the wrist and stayed motionless bracing for the wave of pain.
+
+
+## T91 — Vesper (Maren, Commander Malakai, Eris & Lucien — Three Heartbeats of Linen, The Borrowed Wrist & No Winter Guards)
+
+"Three."
+
+Maren didn't inch the wrap tight to torture it out—she planted her hip against the pine rail, hauled both wide boiled-linen tails crosswise in one clean, merciless border-surgeon pull that locked the cracked eighth rib flat against its neighbors, slid a pared ash stay along the outer fold, and drove three broad bone pins home through the overlap before the ribcage could expand.
+
+One heartbeat. Two. Three.
+
+Not a whimper left the sheepskins.
+
+At the head of the table, Malakai felt mortal fingers clamp like drawn wire around his bare, scarred wrist—nails digging white-crescent moons against tendons thick as harness-leather—and heard nothing at all come past her clenched teeth save the dry hiss of an empty throat refusing to break. He didn't shift a fraction of an inch, keeping that heavy forearm anchored solid as quarry-granite under her grip while his glacier-blue gaze held quiet watch on the tight line of her jaw.
+
+Three yards back against the hearth-stone, the cinch hit Eris in the exact same heartbeat.
+
+Beneath his buttoned black cuff, the molten script along his left radius bit sudden and white-hot against the bone—a sharp, phantom-bright echo of compressed mortal rib—at the precise second his cold winter-gold eyes watched her reach straight past the pine rail and lock her fingers around Kallias's general instead.
+
+*Not the table-edge. Him.*
+
+Under his right calfskin glove, Eris's palm went hot enough to blister iron. Outwardly, leaning against the dressed granite in the orange fire-glow, not a muscle in his cheek or throat moved.
+
+"Pinned and seated," Maren announced briskly, easing her weight off the linen tails and laying a warm, resin-dressed pad swiftly over the shallow four-inch talon score below the binding before drawing the dry wool blanket and Malakai's dark wolf-fur smoothly back up to Aurelie's chin. "Shallow breaths into the top of your chest now, girl—let the wrap carry the wall so the crack doesn't grind."
+
+Malakai didn't pull his arm back or make a show of loosening beneath her fingers, leaving his scarred wrist resting right where it lay on the pine corner until she chose her own time with it.
+
+"Not a sound out of her," Malakai murmured low, a flint-spark of genuine northern respect warming the winter blue of his eyes. "Half my young lancers bite clear through rawhide on your first haul, Maren."
+
+"Half your young lancers start howling while the kettle's still cold, Commander," the old healer snorted without heat, rinsing her scarred hands in the steaming basin. She wiped her palms on her apron and jerked her iron-braided chin toward the heavy oak door in the inner granite wall. "She isn't climbing tower steps tonight, and this room catches every draft off the gate-ward when the watch changes. Put her in the west hearth-chamber behind the hob—low bed, thick stone, and a wide casement onto the inner snow-court if that white beast outside wants an eye on her."
+
+"Done," Malakai said at once. "Bryn—light the west grate and take a cup of hot mutton-broth in ahead of us. I'll post two of my own spearmen outside the oak door so the barracks noise doesn't cross the threshold."
+
+Eris pushed his shoulder off the hearth-jamb.
+
+He didn't hurry, and he didn't look like a male raising his voice. Unfolding his black-gloved hands at an unhurried stroll, Eris took two paces past the fire toward Lucien's bench—where Lucien was tying off the last clean Ashgrove bandage around Caelum's thawed left bicep and slipping a dry linen sling over the fox-eared soldier's neck—and stopped cleanly in the lane between the inner oak door and the examination table.
+
+*Twenty garrison troopers had already watched a mortal girl carried hurt under a seven-foot stone lintel where forty feet of dragon couldn't follow, and a messenger-hawk was already beating down-valley through Winter sky.* Every instinct drilled into Eris across four centuries of Autumn knives counted doorways, sight-lines, and whose steel stood outside a sleeping throat—and he would have swallowed broken glass before explaining a syllable of that arithmetic to the pale, furious girl glaring at the rafters.
+
+"Your spearmen can guard their own horse-troughs, Commander," Eris said, his voice level and cold as cut slate. "Caelum takes the inner bench once his arm is slung, Lucien takes first watch by the outer sill, and nothing wearing Winter iron stands post outside whichever door she sleeps behind."
+
+At the head of the pine table, Malakai looked slowly up.
+
+Six feet of fire-lit air stretched taut between the First Spear of Winter and the heir of Autumn—one rooted broad and bare-armed beside the sheepskins with Aurelie's hand on his wrist, the other immaculate in dark travelling wool with smelter-fire locked dead behind black leather.
+
+"Afraid of northern hospitality, Vanserra?" Malakai asked mildly.
+
+"Familiar with border barracks," Eris replied without a flicker of warmth. His winter-gold eyes dropped once—unhurried, surgical, missing nothing—to where Aurelie's fingers had clamped around the Winter warlord's bare wrist, then lifted flat to her ceiling-fixed face.
+
+"When you're quite finished borrowing the Commander's arm, Lilly," Eris added smoothly, already turning half a shoulder toward Lucien's open saddle-pack to inspect a pair of bronze Ashgrove ward-pins without waiting on her breath, "drink what the boy brings before your teeth start chattering. Losing two nights to a Winter cot is tedious enough without a chill slowing my horses on the third dawn."

@@ -22,8 +22,8 @@
 - **When it fills:** a dawn ambush on the pass. Ice-ballistae on a ridge-line, chain-nets, and a sky-patrol of Winter fae who don't stop to talk. Prince can win the fight but not without cost: the coach, the horses, Caelum's arm, the road home. Then a choice: keep running to Kallias, or turn back.
 - **Seed for T77 (fired T81):** at dawn the post-house keeper's boy is gone, and so is the fastest pony. Snow-tracks head north.
 
-## 2. The soft target (Aurelie) — 6 segments · **now 1/6**
-*Ticked once (T81): night spent under an unowned post-house roof at The Rime-Horn with forty travellers/ostlers seeing her face.*
+## 2. The soft target (Aurelie) — 6 segments · **now 2/6**
+*Ticked twice: (1) T81 night spent under an unowned post-house roof at The Rime-Horn with forty travellers/ostlers seeing her face; (2) T89 carried injured into Winter's border watch-hold (Krag-Varden) before twenty garrison troops and healers while forty-foot wings stay outside a seven-foot granite doorway.*
 *Strategists do the maths fast: the monster is bonded to a nineteen-year-old human girl.*
 - Faebane in a cup or the bathwater; steel indoors, under a doorway too narrow for a dragon; a "maid" who's been paid; arrows at the human on the saddle and not at the wings.
 - **Ticks:** each court or town where her face is seen; each night they stay somewhere Eris doesn't own; whenever Clock 3 or 4 ticks (their agents are the ones holding the knives).
@@ -73,3 +73,4 @@
 | T83 | 1 | 3/4 | White Stair border notch (world_roll d6=6): blue-ice crossbow bolt buried at mounted head-height in boundary pine |
 | T84 | 1 | 4/4 (FILLED) | White Stair ambush detonates as Prince approaches the pass: 20-ton glacier cornice buries road south (4th pack-draught lost in gorge), ridge ice-ballista shatters on Lucien's ward, blue-ice quarrel pierces Caelum's left bow-arm, frost-iron chain-nets strung across notch sky-weir |
 | T86 | 5 | 2/6 | White Stair pass crossed in broad daylight: Eris destroys eastern ballista pit with smelter-white fire, Prince spares 4 Winter pikemen & launches airborne carrying Aurelie in all 4 paws as Commander Malakai arrives to lock down the crags |
+| T89 | 2 | 2/6 | Carried injured into Winter's border watch-hold (Krag-Varden) before twenty garrison witnesses (`world_roll d6=4`: ancient dead frost-wyrmling exposed in calved blue glacier-wall along the descent); narrow 7-ft granite doorway separates infirmary table from courtyard (6-ft casement shutters pinned wide open) |
