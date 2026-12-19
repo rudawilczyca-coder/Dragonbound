@@ -1,0 +1,6 @@
+# Keep sealed GM ledger local on the Nest (off GitHub code search for Ember & Ruby)
+gm/
+
+# Python bytecode
+__pycache__/
+*.pyc
