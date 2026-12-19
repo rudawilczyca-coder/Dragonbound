@@ -994,3 +994,94 @@ Behind Eris, Caelum drove the three surviving pack-horses—the cedar velvet cas
 Three paces off the dragon's lowered left wing-joint, Eris held two thousand pounds of rearing, foam-flecked black stallion nailed in place with one gloved fist on the curb-rein while droplets of slagged iron hissed into the slush around the stallion's fetlocks. His bare right hand stayed raised toward the eastern ballista-lip, white heat shimmering off his knuckles; only his winter-gold eyes cut down for a single unsparing beat through the gap behind the dragon's white foreleg—clocking her chest rising in the dark slush, unbroken, wedged under forty feet of furious scale.
 
 "Your beast won't shift a claw while you're lying under his ribs, Lilly!" Eris's voice cut flat and cold over the hiss of cooling iron, not lowering his bare hand an inch from the eastern crest. "Lucien has your mare ten yards clear. Crawl out or climb on his back—and tell him to burn those four off the drift before that eastern ballista looses, because I can't hold the sky and clear your road at once!"
+
+
+## T86 — Ruby (19 Dec 02:35 CET)
+
+Aurelie knew they were shouting. She knew the nets fell, and she knew they had to have missed Prince, because he'd have collapsed on top of her. Beyond that she knew she was wet and alive, and that her hands and knees and face burned. 
+{Are you okay, Little One?} Prince's mental voice was furious, but it made her feel better. He was furious on her behalf. 
+{Yes. I think. Nothing is broken.}
+She got on all fours slowly, then on her knees. She was almost touching his belly with her head. 
+{He wants me to kill them,} he informed her. {They wanted to hurt us.}
+{And yet?}
+{I am not a murderer. They have families and are sentient beings. I will not become him.}
+Aurelie looked up. She couldn't see Prince's muzzle from that angle, but she knew exactly the feeling in his heart. 
+{Get on my back.}
+{No.} She started trying to get up and stand, but something sharp stung in her side. 
+{GET ON MY BACK.}
+{NO!}
+The dragon roared in frustration and took two steps back.
+{Fine, have it your way.} His voice in her head was a deep, frustrated growl. She finally managed to get up, swaying slightly, still doubled over when something pushed her from behind. Or not pushed, grabbed.
+In the span of a heartbeat her feet were yanked from the ground and all her weight hung from two taloned paws holding her torso and two hind paws supporting her legs. 
+She shrieked.
+
+
+## T86 — Vesper (Eris, Lucien & Commander Malakai — The Spared Drift, The Shattered Ballista & The Wolf of the Crags)
+
+Her shriek cracked across the wet wind-slate in the exact instant forty feet of white-and-ice-blue feathered wings snapped wide and drove downward like twin thunderclaps.
+
+A hurricane of freezing spindrift and slush exploded outward from the cairn.
+
+No jet of dragon-fire hit the northern drift. Not a talon touched the four braced legionaries.
+
+Instead, one tremendous downstroke hurled the entire white-and-azure bulk straight up out of the rock throat into the open sky—vaulting ten feet clear over the ducking iron helms with Aurelie slung horizontal beneath his broad breast-scales, caged off the mountain in all four golden-taloned limbs.
+
+Forty feet higher up in the blind eastern pit, her scream and the sudden white flash of rising pinions through the thinning vapour tripped a panicked thumb off the iron trigger-sear.
+
+*THWACK—CRACK.*
+
+The second four-foot javelin of solid glacier-ice screamed down out of the sun-glare, angled straight toward the climbing sweep of the dragon's hindquarters and the dark mud-streaked skirts suspended beneath his belly.
+
+Three paces below on the rearing black stallion, Eris slashed his bare right hand diagonally across the sky.
+
+A flat lance of soundless, furnace-white heat intercepted the ice-spear twenty feet short of the rising tail-blade. Four feet of blue glacier vanished in a concussive clap of scalding mist—and Eris didn't cut the cast off there. The white-gold beam ripped straight on up through the eastern snow-lip, striking the wooden torsion-frame inside its stone pit and blowing timber, bronze ratchets, and packed snow backward into the sky in a burst of black cinders as the crew scrambled diving into the drift.
+
+Driving his heels once into the stallion's flanks, Eris cleared the slagged iron net on the cairn in a single plunging bound onto the wider northern snow-apron—expecting scorched wolf-pelts in front of his hooves.
+
+All four Winter pikemen were still alive.
+
+Knocked to one knee by the freezing gale of the dragon's takeoff, they stared upward past their wavering pike-points with stripped, bewildered faces at forty feet of frost-rimed white feathers climbing unbroken into the cobalt glare of Winter, carrying a shrieking human girl cradled under all four paws.
+
+Beneath Eris's wet cuff, the barred iron door took one hot, incredulous jolt as her boots disappeared upward into open air. *Four enemy pikes corking the road, and her monster leaves every throat intact to haul her off by the ribs like a hawk with a stolen hare—shrieking loud enough to wake half the territory.* Worse was the sharp, ugly snap behind his breastbone at watching two tons of sky-predator lift her clean out of reach over foreign snow. He crushed it flat before a breath of it touched his face, checked the black stallion five paces off the lead pikeman's shaken point, and raised two smoking bare fingers to finish clearing the drift himself.
+
+"HOLD BOWS!"
+
+The roar didn't come from the crags. It rolled straight up the blinding white slope from the north—deep, iron-lunged, and carrying over the hiss of dying steam like rock splitting under frost.
+
+"Lock windlasses on both ridges!" the voice barked again in harsh northern Fae, switching mid-stride into plain Prythian hard enough to ring off the gorge walls. "First crew that looses another shaft answers to my blade!"
+
+Fifty yards down the open Winter snowfield, cresting a wind-carved drift at a hard, spray-throwing gallop from the northern watch-trace, came an enormous iron-grey destrier built like a siege-ram—flanked by six white-cloaked ski-lancers and a **great white Winter war-bear** the size of a hay-wain loping effortlessly shoulder-deep beside his left stirrup. Trailing thirty yards behind their snow-wake on a lathered, blowing grey pony rode the vanished post-house border-ear.
+
+High above, on the western parapet, three drawn crossbows tilted slowly upward and clicked onto safety catches.
+
+Ten yards to the east on the snow-apron, where Lucien held both his bleeding chestnut and lathered, riderless Brille tight by the cheek-straps, his Dawn-crystal eye whirred once, narrowing hard onto the lead rider.
+
+"Kallias's First Spear," Lucien muttered low across his bloody jaw as Caelum and the four Ashgrove outriders urged the three surviving pack-horses—Aurelie's cedar velvet case still lashed fast to the lead pad—out of the rock throat behind Eris's crupper, dark blood dripping steadily off Caelum's left knuckles around the blue-ice bolt jutting through his upper arm.
+
+The rider reined the iron-grey destrier to a dead, snow-ploughing halt thirty paces north of Eris's stallion. Beside him, the massive white bear dropped onto all fours with a low, cavernous huff of frost-breath, black nostrils lifting toward the sky.
+
+Even before he swung out of the saddle, the Winter commander looked built to outlast an avalanche—six-foot-four and broader across the pauldrons than Eris by half an axe-handle, cased in weathered black northern plate with silver-studded trim high along a bare, scarred throat-gorget, a floor-length black wool and charcoal wolf-fur greatcoat strapped across his chest with heavy silver buckles. Wind-tousled ink-black hair fell past his shoulders from a close-shaved undercut above pointed Fae ears; frost rimed a trimmed dark beard, and beneath dark brows burned eyes of **pale, striking glacier-blue**—the exact cold colour of the scales circling against the sun overhead.
+
+The kneeling pike-sergeant slammed a mailed fist to his breastplate. "Commander Malakai—Autumn fire on the Stair! The scout said two Vanserras driving a war-wyrm—"
+
+"I have eyes, Sergeant. Lower those pikes."
+
+Malakai didn't spare Eris a first glance.
+
+Vaulting down off the iron-grey charger into knee-deep powder, he deliberately unhooked his heavy fur mantle a full hand's-breadth clear of his twin sword-hilts. Walking three unhurried paces forward ahead of the great white bear, he stopped in the open drift, turned both empty, ungloved palms outward at chest-height in the ancient northern sky-warden form, and tilted his chin straight up toward the forty-foot white-and-ice-blue dragon suspended in the cold sun with Aurelie held in all four talons.
+
+"Easy, sky-brother!" Malakai called upward, that low, rough-hewn northern rumble carrying clear into the thin mountain air without a trace of courtly performance. "The crags are shut, and the nets are dead! Set your rider down where you choose—no bow on my mountain lifts while your wings are over Winter snow!"
+
+Only then did those pale glacier-blue eyes drop, flat and completely unimpressed, onto the heir of Autumn sitting mounted thirty paces off with white-gold heat still shimmering around his bare right knuckles.
+
+"Put your fire away before you blister your own reins, Vanserra," Malakai said evenly across the churned snow. "My runner rode in reporting two Autumn fire-bloods pushing a scaled weapon through my gate. Nobody told me you were trailing behind an old-ice endling who spares four of my men under fire when he could have taken their heads."
+
+On the black stallion, Eris did not lower his hand a fraction of an inch faster for being told.
+
+Watching the six-foot-four northern warlord down the bridge of his nose with pure, glacial Autumn boredom, Eris reached slowly beneath his left thigh, drew out his black calfskin glove, and slid his bare right fingers back into the leather one seam at a time.
+
+"Four of your men dropped three tons of iron on an envoy's column, cost me a pack-horse over the brink, and put a quarrel through my Master-at-Arms, Commander," Eris replied, every syllable clipped and cold as counted silver as he buttoned the wrist-clasp. "By my ledger, you owe her beast four lives and me a horse."
+
+His winter-gold eyes flicked upward for a single dry, unsparing beat toward the white-and-ice-blue shadow banking overhead with Aurelie slung horizontal in four taloned paws, then dropped back to Malakai across the drift.
+
+"Assuming he intends to set her down before she freezes to his claws."

@@ -44,8 +44,8 @@
 - **At 4/6:** two of the brothers are on the road behind them. The Forest House posts a reward for "the human" by name: Aurelie, not Eris. Beron knows exactly where his son is weak.
 - **When it fills:** a blood-warrant served at Kallias's gate. Winter has to choose between handing them over and a quarrel with Autumn.
 
-## 5. Night Court "containment" — 6 segments · **now 1/6**
-*Tick so far: Azriel's shadows hear everything eventually.*
+## 5. Night Court "containment" — 6 segments · **now 2/6**
+*Ticks so far: Azriel's shadows hear everything eventually; **T86** full daylight clash at the White Stair border pass (20-ton cornice collapse, Eris's smelter-white sky-blasts, and forty feet of white dragon lifting Aurelie over two dozen Winter witnesses & Lucien).*
 - Rhysand and Azriel won't let Eris parade a living superweapon across Prythian. Their move looks like protection: quietly extracting the mortal girl into Night custody "for everyone's safety", whatever she and Eris want. Even the good guys bite.
 - **Ticks:** each court they reach; every sighting Clock 1 produces; any time Prince does something huge.
 - **At 3/6:** shadows that don't belong to the room. Lucien feels watched and doesn't say so.
@@ -72,3 +72,4 @@
 | T81 | 4 | 3/6 | open-pass travel day north of The Rime-Horn (world_roll d6=5: berline rear axle sheared on White Stair) |
 | T83 | 1 | 3/4 | White Stair border notch (world_roll d6=6): blue-ice crossbow bolt buried at mounted head-height in boundary pine |
 | T84 | 1 | 4/4 (FILLED) | White Stair ambush detonates as Prince approaches the pass: 20-ton glacier cornice buries road south (4th pack-draught lost in gorge), ridge ice-ballista shatters on Lucien's ward, blue-ice quarrel pierces Caelum's left bow-arm, frost-iron chain-nets strung across notch sky-weir |
+| T86 | 5 | 2/6 | White Stair pass crossed in broad daylight: Eris destroys eastern ballista pit with smelter-white fire, Prince spares 4 Winter pikemen & launches airborne carrying Aurelie in all 4 paws as Commander Malakai arrives to lock down the crags |
