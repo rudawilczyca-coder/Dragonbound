@@ -1564,3 +1564,78 @@ When Eris spoke, his baritone was quiet as cut slate—picking up the brass gate
 He leaned back an inch into the pine chair, attention cool and unsparing on the spoon paused near her mouth.
 
 "Tomorrow we cross the lake-ice north," Eris added mildly, "once Lilly finishes her elk and decides whether she has any other royal names left to hand the Commander over the broth."
+
+
+## T94 — Ruby (30 Dec 16:18 CET)
+
+Her mouth curved before she could stop it, and her eyes lit. He was whole. He had snow on his shoulders and horse-liniment on his cuffs and nothing worse.
+She had not known she was afraid for him until she wasn't. Ten minutes round a corner on the Stair, at her asking, and she had ridden the pair of them straight into Malakai's trap. Eris had punished people for less. She had half expected to hear he had been sent home, or sent somewhere worse.
+"I'm much better, Lucien, thank you. And I'm so glad Brille is all right. Thank you for looking out for her."
+{You are not mounting that beast. It nearly killed you.}
+{She was frightened, and so was I. Neither of us did it on purpose.}
+Then the brass disc went down on the table, and nobody was looking at her any more. She ate. It seemed the most useful thing she could do. The elk was good and the gravy had not skinned over, and she chewed carefully and breathed carefully and let them talk. Ash-and-cinder. Kennel-craft. His father's hounds inside these walls. She kept her eyes on the platter and kept every word.
+She had managed half of it when Eris turned back to her, and the spoon stopped where it was.
+Royal names. She cringed. He was right, and that was the worst of it. She had said it without thinking, the way she might have named a neighbour.
+Her eyes went straight to Malakai, and they were a good deal wider than she would have liked.
+"You won't tell anyone I asked about her? I shouldn't have..." She had run out of breath, and had to stop for more. "And... will you travel with us to the Winter Palace? Your escort would be a great help, and..." She put the spoon down. "Forgive me for saying it. But out of all the Fae I have met, seeing my companion seemed to surprise and frighten you the least."
+
+
+## T94 — Vesper (Lucien, Commander Malakai & Eris — Northern Oath, The Wyrmling in Blue Glass & Scorched Nutmeg)
+
+Earlier, when her mouth had curved before she could catch it, Lucien had paused half a beat beside the foot of the bed—something quiet and unguarded warming his single russet eye before the ugly business of the brass tally took over the table.
+
+Three paces away in the pine chair, Eris had caught that smile too.
+
+*Eighteen hours under this roof without so much as a civil breath, and one whiff of horse-liniment off his seventh brother lit her whole face up from the pillow.* Behind Eris's ribs, the observation went down like cold vitriol over slag; nothing in his posture shifted by a hair.
+
+Now, across the amber dusk, Malakai took in her wide eyes, the hitch in her shallow chest where her breath ran short, and the horn spoon laid down beside her half-eaten plate.
+
+He didn't offer her a slippery courtier promise. He met her gaze dead level, heavy shoulders squared against the dusk-blue stone of the casement.
+
+"Nothing spoken behind this oak leaves my teeth to any garrison tongue, courtier, or foreign envoy, lady," Malakai told her plainly. "Only two sets of ears in Winter sit above my shield—Kallias and Viviane—and neither of them owes a Continental throne the steam off melted snow. Whatever crown is hunting you across southern water isn't Winter's friend."
+
+One corner of his trimmed dark beard lifted half an inch—not sparing Eris's armchair so much as a glance.
+
+"And I'm riding at your sledge-runner all the way to the Winter Palace whether Autumn enjoys the company or not," Malakai added. "Half that blue-wax writ on Vanserra's knee is my marching order. Nobody brings forty feet of white wings and Forest House blood-hounds across our high ice without the First Spear on the trace."
+
+At her last words—*out of all the Fae I have met, seeing my companion seemed to surprise and frighten you the least*—the hard iron around Malakai's glacier-blue eyes quieted into something older.
+
+"Southern courts only know dragons from tapestries they burned," Malakai said, his low rumble dropping easy under the crackle of the flue. "Up here, the ice keeps what warmer stone forgets. Two miles above this hold yesterday, that cornice-slide sheared the snow off an old moraine bank beside the road. You had your face tucked out of the wind, so you didn't see it—there's a young one no longer than a yearling colt still curled inside the blue glacier wall, white-scaled and feathered down the wing-bone, sealed there since before the Treaty."
+
+Beside the pine table, Lucien's head came up sharply, his single russet eye and golden lens both locking onto the Winter warlord.
+
+Malakai rested one broad, scarred hand flat on his sword-belt. "My grandfather's crag-books called them the old kings of the upper wind, lady—and taught every cub in our border holds that sky-kin don't strike first unless fools throw iron across their air. My ridge-crews threw iron before we saw the color of his feathers. Fearing him for answering would make me a coward twice over."
+
+From the pine armchair, wood whispered once against stone as Eris stood.
+
+He didn't hurry, and he didn't take a single step toward her bed. Picking up his folded black calfskin gloves in his left hand and lifting the quarantined pewter cup of drugged milk by two bare fingers of his right, Eris strolled two paces to the small hearth-grate and tipped the cup cleanly over the red spruce coals.
+
+A sharp, acrid hiss of scorched cream, nutmeg, and bitter faebane flared black and vanished up the chimney-draw.
+
+*All the Commander had to do was hand out wolf-fur and dead mountain stories while someone else carried the blood-accord and five Courts' knives.* Setting the empty pewter mug upside down on the stone hob, Eris slid his left hand smoothly back into black calfskin, then his right, fastening each wrist-stud with unhurried precision before turning half a shoulder toward the bed.
+
+"The Commander left out the rest of his moraine lesson, Lilly," Eris remarked mildly across the fire-glow, cold winter-gold eyes level on hers. "That hatchling in the glacier wall yesterday wasn't sleeping. It died in the ice before its horns gilded—in the exact peaks you're currently thanking him for welcoming your companion into."
+
+By the table, Lucien shot him a flat warning look—"Eris"—while across the floorboards Malakai didn't yield an inch.
+
+"Glacier ice preserves whatever falls on a ridge, Vanserra," Malakai rumbled evenly. "Half our northern records say the white flights nested above the snow-line by choice."
+
+"And every one of them is dead," Eris replied without heat, smoothing the dark leather over his right knuckles—every syllable sworn-clean under the iron beneath his cuff. "Just as the Commander rides beside our runner tomorrow because Kallias's noon writ ordered him to count every breath your beast draws between this gate and the capital—not because you asked nicely over cold elk."
+
+Malakai didn't rise to the bait across an injured woman's bed. Stepping smoothly to the pine table, he scooped the glamour-tainted brass gate-tally off the wood into one broad bare palm, glacier-blue eyes meeting Eris's level across two feet of amber dusk.
+
+"Kallias's writ tells me to watch the Autumn fire-bloods too, Vanserra," Malakai said evenly. "Which starts with finding out who hung your father's grease on my south-gate hook."
+
+Eris didn't even turn his head from fastening his left wrist-stud. "Take that eye of yours down to his gate-house, Lucien, and read the rest of his iron hooks before the night-frost scrubs the weave."
+
+Beside the table, Lucien checked half a beat—glancing once toward Aurelie propped against the bolsters—before the plain tactical truth of it won out. "Get some rest, Aurelie," Lucien said quietly, pulling his damp russet cloak back together at his throat. "Caelum's right outside the oak."
+
+Malakai gave her one steady, unhurried dip of his dark head from the threshold. "Sleep easy, lady. My bear takes the courtyard flags under your window at dark, and the sledge waits on your ribs at first light."
+
+Boots receded into the stone passage, and the heavy oak door settled shut onto its iron latch—taking both buffers out of the room at once.
+
+Silence dropped back over the warm stone chamber, broken only by the dry pop of spruce coals and the thin dusk wind tapping the cracked snow-court casement.
+
+Eris didn't cross a single floorboard toward her bed. Stepping unhurriedly back to the pine table, he drew the tallow-candle closer and unfolded Kallias's northern lake-chart flat beneath his black-gloved fingers, his attention already dropping to the inked ice-soundings without sparing her bolsters a glance.
+
+"Maren comes back at the watch-bell to check those bone-pins," Eris said mildly to the vellum, "which leaves you twenty minutes without an audience to work the Commander's grease into those palms yourself—or explain why a stranger in Winter plate seemed a safer vault for a Continental crown than the script already sitting on your arm."
