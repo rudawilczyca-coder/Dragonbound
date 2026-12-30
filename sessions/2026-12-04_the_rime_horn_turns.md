@@ -1401,3 +1401,95 @@ Six feet of fire-lit air stretched taut between the First Spear of Winter and th
 "Familiar with border barracks," Eris replied without a flicker of warmth. His winter-gold eyes dropped once—unhurried, surgical, missing nothing—to where Aurelie's fingers had clamped around the Winter warlord's bare wrist, then lifted flat to her ceiling-fixed face.
 
 "When you're quite finished borrowing the Commander's arm, Lilly," Eris added smoothly, already turning half a shoulder toward Lucien's open saddle-pack to inspect a pair of bronze Ashgrove ward-pins without waiting on her breath, "drink what the boy brings before your teeth start chattering. Losing two nights to a Winter cot is tedious enough without a chill slowing my horses on the third dawn."
+
+
+## T92 — Ruby (30 Dec 15:45 CET)
+
+It took her a moment to understand that the thing in her hand was a person.
+
+She made her fingers open. They did not want to. There were four white crescents in the Commander's wrist where her nails had been, and they turned red as she looked.
+
+"I'm sorry," she said. There was very little air behind it. "I think I've marked you."
+
+Shallow breaths, the healer had said. Into the top of the chest. Aurelie tried it. It was like breathing through a keyhole, but the rib stayed where Maren had put it, and she would have breathed through a great deal less to keep it there.
+
+Then Eris spoke, and she kept her eyes on the rafters. They had asked nothing of her all day.
+
+"I'm finished, my Lord." A breath. "Don't fret for your horses." A breath. "I'll be sure to mend on schedule."
+
+She had more. She had a good deal more, about spearmen and horse-troughs and whose arm she chose to borrow. But every word cost a breath, and she had counted what she had left. It was not enough to spend on him.
+
+{How does it feel now, Little One?}
+
+{It's bound. It only hurts when I breathe, and I'm told that passes.}
+
+She never found out who carried her. She had meant to walk. She had got as far as one elbow before the room went grey at the edges and the floor tilted, and after that there were arms, and a doorway, and the smell of wolf-fur.
+
+The broth came in a clay cup. She held it in both hands, and the heat stung her scraped palms, and she drank all of it. Not because he had told her to. She had eaten one bowl of porridge since dawn, and her body had opinions of its own.
+
+She had thought the pain would keep her awake. It never got the chance.
+
+It woke her later instead, and went on waking her. She would breathe too deeply in her sleep, or try to turn, and the rib would remind her. Each time the room was different. The fire was low and red, and someone sat on the bench by the door, and she could not tell who. Then the casement was grey, with a white shape beyond the glass.
+
+{I don't want to leave you but...}
+
+{I know. Go and hunt. I'm not going anywhere.}
+
+Then it was full day, and she hurt in places the rib had nothing to do with. The fall had found her shoulder and her hip and the whole length of her neck, and her palms had gone tight as drumskins. There were voices beyond the door. One of them had Eris's cadence. She tried to follow the words and fell asleep trying.
+
+The next time she woke, the light at the casement had gone amber, and she was hungry. That seemed like a good sign.
+
+
+## T92 — Vesper (Caelum, Eris & Commander Malakai — Amber Dusk, The Four Red Crescents & The Nutmeg Cup)
+
+The eastern wall behind the low bed shared stone with the infirmary's great chimney-back, holding a dry, steady heat inside the chamber even with the snow-court casement latched open one hand's-breadth to the dusk air.
+
+Outside the thick leaded glass, late mountain sunset burned copper-amber across empty snow-drifts and dark granite ramparts. Across Aurelie's wool blankets, Malakai's heavy charcoal wolf-fur still lay folded to her chin; her slit, blood-stiffened riding coat was gone, replaced on a wall-peg by clean folded linen and a Winter sheepskin surcoat Maren had left airing near the flue.
+
+At the slight change in her shallow, top-of-the-chest breathing, one russet fox ear pivoted silently on the timber bench by the oak door.
+
+Caelum rose without a creak of leather, his wounded left bicep resting clean inside a fresh linen sling against his chest. Stepping to the small stone hearth-trivet, he lifted a covered iron platter with his good right hand and set it onto the low bedside stool right beside her unhurt left elbow—thin-sliced roast elk loin, soft barley bread steeped in marrow gravy, a horn spoon, and a clay mug of clear broth steaming hot enough to smell from the pillow without forcing her to twist her bound eighth rib an inch.
+
+"Out of Maren's own kettle, Lilly," Caelum said quietly. "Cut small so you don't pull against the pins."
+
+Three paces past the foot of the bed, squarely in the slant amber light of the casement, sat Eris.
+
+He had shed his travelling cloak, dark wool collar hooked neat at his throat, one booted ankle resting unhurriedly over the other knee in a low pine armchair. His black calfskin gloves lay folded flat beside a cracked pale-blue Winter wax seal on the small table at his elbow—and two inches off his bare right hand sat a second vessel that hadn't come anywhere near her stool: a hammered garrison pewter cup, cold cream skin filming over spiced milk that carried the sweet drift of grated nutmeg and, sharper underneath, a faint crushed-almond bite.
+
+*Yesterday, she had spent three rationed breaths telling the rafters she would mend on schedule, levered herself onto one stubborn elbow rather than ask for a hand, and pitched grey-faced before her knees cleared the wool—half a heartbeat too fast for Eris's hand, already lifting two inches off Lucien's bronze ward-pins, to reach her before Winter's six-foot-four butcher scooped her up in wolf-fur first.* Watching that northern pelt rise and fall over her chest eighteen hours later had done nothing to sweeten the afternoon.
+
+A single heavy knuckle rapped once on the oak before Caelum reached the latch.
+
+Caelum checked the narrow slit, stepped silently out to relieve Lucien on the passage bench, and Commander Malakai ducked his dark head under the low stone lintel—bringing a clean breath of courtyard frost with him, outer fur cloak unbuckled from his black pauldrons, long jet-black hair tied back off the shaved undercut at his temples.
+
+He stopped two paces clear of her bedside stool so he didn't crowd her air, pale glacier-blue eyes catching at once that she was awake and looking coherent.
+
+In his broad bare left hand he carried a small turned-birch pot from Maren's shelf—and just above the edge of his black leather bracer, four narrow red crescent-moons still showed plain against the scarred, windburned tendons of his wrist where her nails had locked during yesterday's cinch.
+
+Setting the open birch pot of golden pine-and-marrow salve down beside her platter, Malakai caught the angle of his own marked wrist and let one corner of his dark beard shift a fraction.
+
+"Took deeper from frost-cats, lady," Malakai rumbled evenly, answering yesterday's apology twenty-four hours late as though nobody else sat in the room. "Though if you try walking out on one elbow again before Maren pulls those bone-pins, I won't wait for the floor to tilt first."
+
+His gaze cut once to the open amber sky beyond the snow-court casement, then shifted steady across the floorboards toward the pine table.
+
+"Kallias's hawk beat back up-valley at noon," Malakai said. "His escort meets us on the north shore of Loch Varden two hours after sunrise—six miles straight across blue-black lake ice by runner-sledge, since twenty tons of pass-cornice buried the lower gorge road. The tarn's frozen two feet down and singing with the cold, and Maren clears her for flat runners at dawn if the wrap sits quiet tonight."
+
+"And the three wood-sledges that walked out your south gate?" Eris asked mildly from the chair, not raising his voice or uncrossing his boot.
+
+Malakai's jaw set like quarry-granite. "Ten minutes ahead of my riders at the lower timber-ford. Three seasonal valley laundresses paid off at the market bell—and none of them drew milk from Krag-Varden's kitchen."
+
+Eris turned the quarantined pewter cup one slow quarter-inch by its handle with a bare finger, then lifted his cold winter-gold eyes straight to Aurelie against the bolsters.
+
+*Three hours.* That was all it had taken after forty feet of white wings lifted off the snow-court rampart into the northern cloud-deck—one hired grey shawl walking up to two inches of oak while she lay dead asleep behind it. Behind Eris's breastbone, the cold arithmetic of that seven-foot stone doorway burned uglier than any quarrel on the Stair; not a trace of it reached his mouth.
+
+"Three hours after you sent forty feet of dragon out of this valley so he could hunt, Lilly," Eris said smoothly—every quiet syllable plain, certified truth under the iron resting beneath her left sleeve and his right—"a woman in a valley shawl brought spiced milk to your threshold, asked Caelum whether your head ached terribly with your great white bird so far out of earshot, and left shaved faebane and white poppy steeped under the nutmeg."
+
+His bare fingers left the pewter handle and settled easily along the arm of his chair, winter-gold gaze dropping with cool, unsparing precision from the dark wolf-fur bundled at her ribs to her raw, drumskin-tight palms resting beside the horn spoon and Maren's open pot of salve.
+
+"Faebane doesn't stop a mortal heart," Eris observed evenly. "Whoever spent silver inside the Commander's walls today wasn't trying to bury you—they were timing how fast drugging the girl pulls the beast back out of the clouds, or whether damping your blood slackens my script."
+
+By the deep stone casement mullion, Malakai folded both heavy forearms across his black breastplate, staying planted right where he stood—glacier-blue eyes hard as iron. "Nobody unvetted comes within fifty yards of this wing tonight. My bear sleeps across those courtyard flags until her sky-brother drops back onto the wall."
+
+Eris didn't spare the warlord a glance, lifting Kallias's blue-wax pass-writ back into the amber window-light at complete leisure.
+
+"Eat before the gravy skins over, Lilly," Eris said without looking up from the parchment. "And see whether those palms can manage a spoon and a salve-pot on their own—or tell the room plainly whose hands you intend to borrow tonight."
