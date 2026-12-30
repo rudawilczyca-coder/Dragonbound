@@ -1493,3 +1493,74 @@ By the deep stone casement mullion, Malakai folded both heavy forearms across hi
 Eris didn't spare the warlord a glance, lifting Kallias's blue-wax pass-writ back into the amber window-light at complete leisure.
 
 "Eat before the gravy skins over, Lilly," Eris said without looking up from the parchment. "And see whether those palms can manage a spoon and a salve-pot on their own—or tell the room plainly whose hands you intend to borrow tonight."
+
+
+## T93 — Ruby (30 Dec 16:00 CET)
+
+Faebane and white poppy, under the nutmeg.
+She looked at the pewter cup. It sat two inches from his hand, with a skin on the milk, and it looked like nothing at all. If she had been awake she would have drunk it. She would have thanked the woman for it.
+Fear went through her, small and cold. It was not the kind she had felt under the nets. That had been loud. This was a cup of milk, brought to a door while she slept.
+She sat up. It took a long time, and the rib had something to say about every inch of it, but nobody was going to hand her a spoon while she lay flat like an invalid. When the bolsters were behind her shoulders she waited for the room to hold still. It did.
+"Could that have been someone hired by Queen Ismena?" She took the spoon. Her palm did not like closing around it, and she closed it anyway. "Does her influence reach into the Winter Court?"
+She looked from Malakai to Eris and back as she asked it. One of them would know, and the other could not lie to her.
+"And I can manage my salve, thank you very much."
+She said that to the parchment, since the parchment was all of him that faced her.
+The elk was cut small, as Caelum had promised. She got one piece as far as her mouth, and then she looked round the room properly for the first time. The bench by the door was empty. The casement, the chair, the Commander and his folded arms. Her brows drew in slightly.
+"Where is Lucien?"
+
+
+## T93 — Vesper (Commander Malakai, Eris & Lucien — Two Courts in Five Days, The Noon Argument & The Brass Gate-Tally)
+
+Neither male insulted her by lunging for her elbow while she hauled herself inch by inch up the bolsters.
+
+By the stone casement mullion, Malakai watched the slow, jaw-set climb without unfolding his arms—only reaching sideways once she was upright and gripping the horn spoon to unhook a clean square of soft boiled linen from the peg beside the warm chimney-flue, tossing it lightly onto the dry foot of the wolf-fur within reach of her left hand so she would have cloth for the tallow when she chose.
+
+At the name *Queen Ismena*, those pale glacier-blue eyes narrowed half a degree—clocking a Continental monarch's title out of the mouth of a battered nineteen-year-old human travelling as *Lilly*—though nothing in his voice made a spectacle of the slip.
+
+"Ismena's carracks freeze hull-split fifty leagues south of our pack-ice, lady," Malakai answered straight. "Continental silver buys dock-knives in warm harbours, not valley women above the White Stair in midwinter—and foreign factors don't carry fresh Prythian faebane three hours behind a border clash."
+
+Across the amber window-light, Kallias's blue-wax parchment lowered one unhurried inch onto Eris's knee.
+
+*Two Courts in five days.* First *Delacroix* handed freely across Tarquin's council stone, now *Queen Ismena* dropped straight into the lap of Kallias's First Spear before she had swallowed a mouthful of meat. Worse—for half a silent, unwelcome heartbeat as he watched her drag her own pinned ribs upright and clamp raw, drumskin-tight skin shut around horn rather than owe a pair of hands in the room a favour—she looked like a much younger creature standing straight-backed behind an oak chair at the Forest House, and the recognition turned Eris's blood two degrees colder.
+
+"If your Continental queen had bought that threshold, Lilly, you wouldn't be looking at faebane in a milk-cup," Eris said evenly over the top of the vellum—every syllable plain, certified truth under the iron sleeping along their arms. "She already knows what hatched out of her stone vault, and she has no use for testing Fae blood-wards. Her gold pays for ankle-irons and a closed deck sailing east—though dropping her title in front of Winter's First Spear four days after leaving your family surname in Summer's harbour ledger should save her factors half the legwork."
+
+Then she chewed one piece of elk, looked right past both armchairs and black northern plate toward the empty door-bench, and asked for Lucien.
+
+*One bite between her teeth, a poisoned cup on the pine, and the first shadow in the room she goes hunting for belongs to his seventh brother.* Eris's bare fingers stayed completely slack along the folded crease of the pass-writ.
+
+"Down at the gate-stalls checking your mare's hocks after sitting fourteen hours on cold flagstone outside your door," Eris replied without a flicker. "Which is as close to that bench as he got at noon, after he took one look at the nutmeg cup and tried to argue for turning your sledge south before you woke."
+
+As if summoned on the cue, heavy boots sounded once in the stone passage outside. Caelum rapped a single knuckle against the oak from his post and lifted the latch.
+
+Lucien ducked under the low granite lintel out of the corridor draft, melting snow beading dark across the shoulders of his russet cloak, cold stable-air and horse-liniment clinging to his cuffs. His single russet-brown eye went straight to the bed first—taking in Aurelie propped upright against the bolsters with the spoon gripped in her scraped fist—while his whirring gold mechanical eye tracked the tight set of her bound ribs. For half a beat, genuine relief eased the hard line of his scarred mouth.
+
+"You're sitting up," Lucien said quietly, halting clear of the bedside stool. "Brille took no tendon tear on the Stair—stiff in the near shoulder, eating hot bran mash out of a bucket and trying to nip the ostler."
+
+Then the warmth dropped clean out of his face. Stepping past the bed-foot to the small pine table, Lucien opened his bare palm and dropped a stamped octagonal brass disc onto the wood two inches from the quarantined pewter cup.
+
+To mortal sight it was dull garrison metal stamped with Krag-Varden's south-gate mark. Lucien's golden mechanical eye contracted with a faint, sharp *click*, fixed dead on his older brother.
+
+"Your gate-corporal had three day-tallies hanging on the market-hook from those wood-sledges, Commander," Lucien said, his voice low and tight as bow-wire. "Two are plain valley tin. That third piece still has burnt glamour-grease clinging to the stamp if you have an eye built to read weave."
+
+By the casement, Malakai unfolded both heavy arms in one slow, silent motion, glacier-blue eyes locking onto the brass disc. "What weave?"
+
+Lucien didn't take his gaze off Eris.
+
+"Autumn," Lucien said plainly. "Ash-and-cinder binding. Forest House kennel-craft."
+
+Silence came down across the warm stone chamber like cold iron.
+
+Malakai's head turned slowly, heavy as a shifting glacier-slab, from the brass tally to the Autumn heir sitting barehanded in the copper dusk. "Your father's hounds inside my walls, Vanserra."
+
+Eris didn't rise from the armchair, didn't reach for his folded black gloves, and didn't look away from the tarnished brass disc lying beside the filmed milk.
+
+*Not two weeks behind on the southern highway. Across the snow-line on their heels—close enough to watch forty feet of white wings clear the valley at grey dawn and test the human girl behind the door before noon.*
+
+When Eris spoke, his baritone was quiet as cut slate—picking up the brass gate-tally between two bare fingers, turning it once in the amber window-light, and setting it neatly down beside his folded calfskin gloves before lifting his winter-gold eyes past Lucien's shoulder straight to Aurelie.
+
+"Beron doesn't spend faebane testing his own heir's ink unless his hunters are already on the trace behind us—looking to cut the mortal loose from the tether or prove to Kallias what crossed Winter's pass without Autumn's crown behind it," Eris said softly, every quiet word certified under the script on both their arms. "Which answers your noon argument for you, Lucien. Turn a runner-sledge south down that valley road tomorrow, and you drive a girl in pinned ribs straight into my brothers' nets in a gorge too narrow for forty feet of wings to stoop."
+
+He leaned back an inch into the pine chair, attention cool and unsparing on the spoon paused near her mouth.
+
+"Tomorrow we cross the lake-ice north," Eris added mildly, "once Lilly finishes her elk and decides whether she has any other royal names left to hand the Commander over the broth."

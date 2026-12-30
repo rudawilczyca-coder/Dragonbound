@@ -37,8 +37,8 @@
 - **At 4/8:** a sealed letter reaches the Delacroix house in Hightower. Her parents and three brothers are now leverage. (Eris already threatened the same four-day count on Day 6. Now someone else is holding it too.)
 - **When it fills:** Julian's hunters arrive in Prythian under a diplomatic flag, with a legal claim on both the girl and the egg. Breaking that claim means Eris breaks a treaty.
 
-## 4. Beron's blood-hunt — 6 segments · **now 3/6**
-*Ticks so far: the Adriata report reaching the Forest House; Lucien gone off with Eris and not reporting back; open-road push up the White Stair (T81).*
+## 4. Beron's blood-hunt — 6 segments · **now 4/6 (HOUNDS ON THE TRACE T93)**
+*Ticks so far: the Adriata report reaching the Forest House; Lucien gone off with Eris and not reporting back; open-road push up the White Stair (T81); **T93** Lucien's mechanical eye catches residual Autumn ash-and-cinder glamour ('Forest House kennel-craft') clinging to the third laundress's south-gate brass tally at Krag-Varden — proving Beron's/his brothers' hunters are already across the Winter snow-line on their heels behind the blocked valley road.*
 - Beron now knows Eris hid an apex weapon off the Crown's books. This stops being parlour politics. It's Eris's brothers on the roads, faebane nets, and blood-warrants.
 - **Ticks:** each day they're in the open; any Autumn courier they pass; if Lucien writes to anyone.
 - **At 4/6:** two of the brothers are on the road behind them. The Forest House posts a reward for "the human" by name: Aurelie, not Eris. Beron knows exactly where his son is weak.
@@ -75,3 +75,4 @@
 | T86 | 5 | 2/6 | White Stair pass crossed in broad daylight: Eris destroys eastern ballista pit with smelter-white fire, Prince spares 4 Winter pikemen & launches airborne carrying Aurelie in all 4 paws as Commander Malakai arrives to lock down the crags |
 | T89 | 2 | 2/6 | Carried injured into Winter's border watch-hold (Krag-Varden) before twenty garrison witnesses (`world_roll d6=4`: ancient dead frost-wyrmling exposed in calved blue glacier-wall along the descent); narrow 7-ft granite doorway separates infirmary table from courtyard (6-ft casement shutters pinned wide open) |
 | T92 | 2 | 3/6 (PROBE) | Night & full day asleep under Krag-Varden's unowned roof while Prince flies north at dawn to hunt: bribed valley laundress brings faebane-and-poppy spiced milk to the west door asking how the mortal fares with her white beast out of earshot (caught by Caelum; slipped out on afternoon wood-sledges); `world_roll d6=1` (6-mile crossing over singing blue-black ice of Loch Varden set for dawn) |
+| T93 | 4 | 4/6 | Aurelie drops Queen Ismena's name aloud before Malakai; Lucien inspects the south-gate brass tallies from the wood-sledges with his mechanical eye and uncovers residual Autumn ash-and-cinder glamour ('Forest House kennel-craft') — Beron's/the brothers' hounds are already on the trace south of Krag-Varden, cutting off retreat down-valley |
